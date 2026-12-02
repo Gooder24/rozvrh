@@ -1,5 +1,5 @@
 {
- "vytvorene": "2026-11-24T21:58:14.081Z",
+ "vytvorene": "2026-12-02T15:55:42.100Z",
  "zozbierane": {
   "SŠ": "734 z 734",
   "ZŠ": "2013 z 2013"
@@ -7,8 +7,8 @@
  "celkom": {
   "SŠ": {
    "spolu": 734,
-   "verejný rozvrh": 329,
-   "len zvonenie": 215,
+   "verejný rozvrh": 328,
+   "len zvonenie": 216,
    "nenájdené": 190,
    "predvolene": 2,
    "pokrytie": 542
@@ -23,8 +23,8 @@
   },
   "spolu": {
    "spolu": 2747,
-   "verejný rozvrh": 1463,
-   "len zvonenie": 693,
+   "verejný rozvrh": 1462,
+   "len zvonenie": 694,
    "nenájdené": 591,
    "predvolene": 52,
    "pokrytie": 2104
@@ -224,8 +224,8 @@
    "kraj": "Bratislavský",
    "SŠ": {
     "spolu": 113,
-    "verejný rozvrh": 43,
-    "len zvonenie": 27,
+    "verejný rozvrh": 42,
+    "len zvonenie": 28,
     "nenájdené": 43,
     "predvolene": 0,
     "pokrytie": 70
@@ -240,8 +240,8 @@
    },
    "spolu": {
     "spolu": 299,
-    "verejný rozvrh": 123,
-    "len zvonenie": 77,
+    "verejný rozvrh": 122,
+    "len zvonenie": 78,
     "nenájdené": 99,
     "predvolene": 0,
     "pokrytie": 200
@@ -259,8 +259,8 @@
   },
   "SŠ odborná": {
    "spolu": 385,
-   "verejný rozvrh": 200,
-   "len zvonenie": 103,
+   "verejný rozvrh": 199,
+   "len zvonenie": 104,
    "nenájdené": 82,
    "predvolene": 0,
    "pokrytie": 303
@@ -301,8 +301,8 @@
   },
   "SŠ krajská": {
    "spolu": 397,
-   "verejný rozvrh": 200,
-   "len zvonenie": 119,
+   "verejný rozvrh": 199,
+   "len zvonenie": 120,
    "nenájdené": 78,
    "predvolene": 0,
    "pokrytie": 319
@@ -382,12 +382,12 @@
  },
  "zdrojeZvonenia": {
   "EduPage API (rozvrh)": {
-   "spolu": 1463,
-   "verejný rozvrh": 1463,
+   "spolu": 1462,
+   "verejný rozvrh": 1462,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1411
+   "pokrytie": 1410
   },
   "nenájdené": {
    "spolu": 591,
@@ -414,12 +414,12 @@
    "pokrytie": 107
   },
   "text stránky na EduPage": {
-   "spolu": 52,
+   "spolu": 53,
    "verejný rozvrh": 0,
-   "len zvonenie": 52,
+   "len zvonenie": 53,
    "nenájdené": 0,
    "predvolene": 0,
-   "pokrytie": 52
+   "pokrytie": 53
   },
   "web školy": {
    "spolu": 12,
@@ -472,20 +472,20 @@
  },
  "stavy": {
   "verejny": {
-   "spolu": 1463,
-   "verejný rozvrh": 1463,
+   "spolu": 1462,
+   "verejný rozvrh": 1462,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1411
+   "pokrytie": 1410
   },
   "len_prihlasenie": {
-   "spolu": 998,
+   "spolu": 999,
    "verejný rozvrh": 0,
-   "len zvonenie": 617,
+   "len zvonenie": 618,
    "nenájdené": 381,
    "predvolene": 0,
-   "pokrytie": 617
+   "pokrytie": 618
   },
   "bez_rozvrhu": {
    "spolu": 155,
@@ -1156,20 +1156,20 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019735",
-   "nazov": "Súkromná základná škola",
-   "miesto": "Pezinok",
-   "kraj": "Bratislavský",
-   "web": null
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100018902",
    "nazov": "Súkromná základná škola Jolly HOMESCHOOL",
    "miesto": "Pezinok",
    "kraj": "Bratislavský",
    "web": "www.jollyhomeschool.sk",
    "web_stav": 200
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100019735",
+   "nazov": "Súkromná základná škola",
+   "miesto": "Pezinok",
+   "kraj": "Bratislavský",
+   "web": null
   },
   {
    "stupen": "ZŠ",
@@ -1389,24 +1389,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005764",
-   "nazov": "Základná škola",
-   "miesto": "Nitra",
-   "kraj": "Nitriansky",
-   "web": "www.zsfatranskanr.sk",
-   "web_stav": 0
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100006888",
-   "nazov": "Piaristická základná škola sv. Jozefa Kalazanského ako organizačná zložka Piaristickej spojenej školy sv. Jozefa Kalazan",
-   "miesto": "Nitra",
-   "kraj": "Nitriansky",
-   "web": "https://piarko.sk/",
-   "web_stav": 200
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021578",
    "nazov": "Základná škola",
    "miesto": "Nitra",
@@ -1425,6 +1407,24 @@
      "dovod": "HTTP 404"
     }
    ]
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005764",
+   "nazov": "Základná škola",
+   "miesto": "Nitra",
+   "kraj": "Nitriansky",
+   "web": "www.zsfatranskanr.sk",
+   "web_stav": 0
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100006888",
+   "nazov": "Piaristická základná škola sv. Jozefa Kalazanského ako organizačná zložka Piaristickej spojenej školy sv. Jozefa Kalazan",
+   "miesto": "Nitra",
+   "kraj": "Nitriansky",
+   "web": "https://piarko.sk/",
+   "web_stav": 200
   },
   {
    "stupen": "ZŠ",
@@ -1588,21 +1588,21 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021391",
-   "nazov": "Základná škola s materskou školou",
-   "miesto": "Horné Saliby",
-   "kraj": "Trnavský",
-   "web": "www.zsmshornesaliby.edulife.sk",
-   "web_stav": 0
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021392",
    "nazov": "Základná škola s VJM - Magyar Tannyelvű Alapiskola és Óvoda",
    "miesto": "Horné Saliby",
    "kraj": "Trnavský",
    "web": "www.sziaszeli.sk",
    "web_stav": 200
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021391",
+   "nazov": "Základná škola s materskou školou",
+   "miesto": "Horné Saliby",
+   "kraj": "Trnavský",
+   "web": "www.zsmshornesaliby.edulife.sk",
+   "web_stav": 0
   },
   {
    "stupen": "ZŠ",
@@ -1846,18 +1846,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100003255",
-   "nazov": "Súkromné bilingválne gymnázium BESST",
-   "miesto": "Trnava",
-   "sub": "sbgbesst",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100002395",
    "nazov": "Gymnázium Pierra de Coubertina",
    "miesto": "Piešťany",
    "sub": "gypy",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100003255",
+   "nazov": "Súkromné bilingválne gymnázium BESST",
+   "miesto": "Trnava",
+   "sub": "sbgbesst",
    "stav": "len_prihlasenie"
   },
   {
@@ -1982,18 +1982,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100011791",
-   "nazov": "Gymnázium arm. gen. Ludvíka Svobodu",
+   "eduid": "100011771",
+   "nazov": "Gymnázium sv. Cyrila a Metoda ako organizačná zložka Cirkevnej spojenej školy",
    "miesto": "Humenné",
-   "sub": "gaglshe",
+   "sub": "gymazshe",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "SŠ",
-   "eduid": "100012238",
-   "nazov": "Gymnázium Janka Francisciho - Rimavského",
-   "miesto": "Levoča",
-   "sub": "gymjfrle",
+   "eduid": "100011791",
+   "nazov": "Gymnázium arm. gen. Ludvíka Svobodu",
+   "miesto": "Humenné",
+   "sub": "gaglshe",
    "stav": "len_prihlasenie"
   },
   {
@@ -2006,10 +2006,10 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100011771",
-   "nazov": "Gymnázium sv. Cyrila a Metoda ako organizačná zložka Cirkevnej spojenej školy",
-   "miesto": "Humenné",
-   "sub": "gymazshe",
+   "eduid": "100012238",
+   "nazov": "Gymnázium Janka Francisciho - Rimavského",
+   "miesto": "Levoča",
+   "sub": "gymjfrle",
    "stav": "len_prihlasenie"
   },
   {
@@ -2038,18 +2038,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100012905",
-   "nazov": "Gymnázium Jána Adama Raymana",
-   "miesto": "Prešov",
-   "sub": "gjar",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100012852",
    "nazov": "Gymnázium",
    "miesto": "Prešov",
    "sub": "gk2-po",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100012905",
+   "nazov": "Gymnázium Jána Adama Raymana",
+   "miesto": "Prešov",
+   "sub": "gjar",
    "stav": "len_prihlasenie"
   },
   {
@@ -2238,18 +2238,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100000490",
-   "nazov": "Stredná odborná škola polygrafická",
-   "miesto": "Bratislava-Rača",
-   "sub": "polygraficka",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100000498",
    "nazov": "Súkromná stredná odborná škola HOST",
    "miesto": "Bratislava-Nové Mesto",
    "sub": "skolahost",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100000490",
+   "nazov": "Stredná odborná škola polygrafická",
+   "miesto": "Bratislava-Rača",
+   "sub": "polygraficka",
    "stav": "len_prihlasenie"
   },
   {
@@ -2302,18 +2302,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100002101",
-   "nazov": "Súkromná stredná odborná škola - Magán Szakközépiskola",
-   "miesto": "Sládkovičovo",
-   "sub": "ssossladkovicovo",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100001990",
    "nazov": "Stredná odborná škola obchodu a služieb",
    "miesto": "Galanta",
    "sub": "sosoasga",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100002101",
+   "nazov": "Súkromná stredná odborná škola - Magán Szakközépiskola",
+   "miesto": "Sládkovičovo",
+   "sub": "ssossladkovicovo",
    "stav": "len_prihlasenie"
   },
   {
@@ -2358,6 +2358,14 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100003425",
+   "nazov": "Stredná priemyselná škola",
+   "miesto": "Dubnica nad Váhom",
+   "sub": "spsdub",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100003502",
    "nazov": "Stredná odborná škola",
    "miesto": "Pruské",
@@ -2370,14 +2378,6 @@
    "nazov": "Stredná priemyselná škola",
    "miesto": "Myjava",
    "sub": "spsmyj",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100003425",
-   "nazov": "Stredná priemyselná škola",
-   "miesto": "Dubnica nad Váhom",
-   "sub": "spsdub",
    "stav": "len_prihlasenie"
   },
   {
@@ -2462,19 +2462,19 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100008508",
-   "nazov": "Stredná zdravotnícka škola M. T. Schererovej",
-   "miesto": "Ružomberok",
-   "sub": "szsmtsrbk",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100007396",
    "nazov": "Súkromná stredná odborná škola podnikania",
    "miesto": "Ružomberok",
    "sub": "skola-podnikania",
    "stav": "prazdny_rozvrh"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100008508",
+   "nazov": "Stredná zdravotnícka škola M. T. Schererovej",
+   "miesto": "Ružomberok",
+   "sub": "szsmtsrbk",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "SŠ",
@@ -2542,14 +2542,6 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100012031",
-   "nazov": "Hotelová akadémia Otta Brucknera",
-   "miesto": "Kežmarok",
-   "sub": "haobkk",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100011811",
    "nazov": "Stredná zdravotnícka škola",
    "miesto": "Humenné",
@@ -2558,18 +2550,26 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100012044",
-   "nazov": "Škola umeleckého priemyslu",
-   "miesto": "Kežmarok",
-   "sub": "gpohsupkk",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100011842",
    "nazov": "Hotelová akadémia",
    "miesto": "Humenné",
    "sub": "hahe",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100012031",
+   "nazov": "Hotelová akadémia Otta Brucknera",
+   "miesto": "Kežmarok",
+   "sub": "haobkk",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100012044",
+   "nazov": "Škola umeleckého priemyslu",
+   "miesto": "Kežmarok",
+   "sub": "gpohsupkk",
    "stav": "len_prihlasenie"
   },
   {
@@ -2638,18 +2638,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100013759",
-   "nazov": "Stredná odborná škola polytechnická a služieb arm. gen. L. Svobodu",
-   "miesto": "Svidník",
-   "sub": "sossvidnik",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100013679",
    "nazov": "Súkromná stredná odborná škola",
    "miesto": "Giraltovce",
    "sub": "ssosgiraltovce",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100013759",
+   "nazov": "Stredná odborná škola polytechnická a služieb arm. gen. L. Svobodu",
+   "miesto": "Svidník",
+   "sub": "sossvidnik",
    "stav": "len_prihlasenie"
   },
   {
@@ -2694,6 +2694,14 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100015040",
+   "nazov": "Súkromná stredná odborná škola",
+   "miesto": "Košice-Nad jazerom",
+   "sub": "ssoske",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100020735",
    "nazov": "Gymnázium Štefana Moysesa a Stredná odborná škola agrotechnická - Agrotechnikai Szakközépiskola",
    "miesto": "Moldava nad Bodvou",
@@ -2710,10 +2718,10 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100015040",
-   "nazov": "Súkromná stredná odborná škola",
-   "miesto": "Košice-Nad jazerom",
-   "sub": "ssoske",
+   "eduid": "100015563",
+   "nazov": "Stredná odborná škola technická",
+   "miesto": "Michalovce",
+   "sub": "sostmi",
    "stav": "len_prihlasenie"
   },
   {
@@ -2722,14 +2730,6 @@
    "nazov": "Obchodná akadémia a Stredná odborná škola obchodu a služieb",
    "miesto": "Rožňava",
    "sub": "oarv",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100015563",
-   "nazov": "Stredná odborná škola technická",
-   "miesto": "Michalovce",
-   "sub": "sostmi",
    "stav": "len_prihlasenie"
   },
   {
@@ -2766,6 +2766,14 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100002262",
+   "nazov": "Reedukačné centrum",
+   "miesto": "Hlohovec",
+   "sub": "rchlohovec",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100002416",
    "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
    "miesto": "Piešťany",
@@ -2774,10 +2782,10 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100002262",
-   "nazov": "Reedukačné centrum",
-   "miesto": "Hlohovec",
-   "sub": "rchlohovec",
+   "eduid": "100020119",
+   "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
+   "miesto": "Komárno",
+   "sub": "spojenaskolakn",
    "stav": "bez_rozvrhu"
   },
   {
@@ -2787,14 +2795,6 @@
    "miesto": "Šahy",
    "sub": "ssisahy",
    "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100020119",
-   "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
-   "miesto": "Komárno",
-   "sub": "spojenaskolakn",
-   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "SŠ",
@@ -2814,6 +2814,14 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100017464",
+   "nazov": "Spojená škola internátna",
+   "miesto": "Žilina",
+   "sub": "ssi",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100009494",
    "nazov": "Odborné učilište internátne Viliama Gaňu",
    "miesto": "Banská Bystrica",
@@ -2827,14 +2835,6 @@
    "miesto": "Lučenec",
    "sub": "szszvolenskalc",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100017464",
-   "nazov": "Spojená škola internátna",
-   "miesto": "Žilina",
-   "sub": "ssi",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "SŠ",
@@ -2870,14 +2870,6 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100017510",
-   "nazov": "Spojená škola",
-   "miesto": "Sabinov",
-   "sub": "spojenasb",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100017827",
    "nazov": "Súkromná praktická škola ako organizačná zložka Súkromnej spojenej školy",
    "miesto": "Prešov",
@@ -2891,6 +2883,22 @@
    "miesto": "Svinia",
    "sub": "souelba",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100017510",
+   "nazov": "Spojená škola",
+   "miesto": "Sabinov",
+   "sub": "spojenasb",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100013626",
+   "nazov": "Súkromné odborné učilište",
+   "miesto": "Stropkov",
+   "sub": "sukromneousp",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "SŠ",
@@ -2910,26 +2918,10 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100013626",
-   "nazov": "Súkromné odborné učilište",
-   "miesto": "Stropkov",
-   "sub": "sukromneousp",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100016628",
    "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
    "miesto": "Pavlovce nad Uhom",
    "sub": "szspavlovce",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100020362",
-   "nazov": "Praktická škola",
-   "miesto": "Sečovce",
-   "sub": "pssecovce",
    "stav": "bez_rozvrhu"
   },
   {
@@ -2941,43 +2933,19 @@
    "stav": "len_prihlasenie"
   },
   {
+   "stupen": "SŠ",
+   "eduid": "100020362",
+   "nazov": "Praktická škola",
+   "miesto": "Sečovce",
+   "sub": "pssecovce",
+   "stav": "bez_rozvrhu"
+  },
+  {
    "stupen": "ZŠ",
    "eduid": "100018711",
    "nazov": "Základná škola ako organizačná zložka Základnej školy s materskou školou",
    "miesto": "Bratislava-Staré Mesto",
    "sub": "zsdubova",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100019439",
-   "nazov": "Základná škola Reformovanej kresťanskej cirkvi s vyučovacím jazykom maďarským - Református Alapiskola ako organizačná zl",
-   "miesto": "Rimavská Sobota",
-   "sub": "tmrg",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100015695",
-   "nazov": "Základná škola Istvána Dobóa s vyučovacím jazykom maďarským - Dobó István Alapiskola",
-   "miesto": "Veľké Slemence",
-   "sub": "zsvslemence",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100011792",
-   "nazov": "Základná škola",
-   "miesto": "Humenné",
-   "sub": "zskudhe",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100016167",
-   "nazov": "Základná škola",
-   "miesto": "Slovinky",
-   "sub": "zsslovinky",
    "stav": "len_prihlasenie"
   },
   {
@@ -2990,26 +2958,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020473",
-   "nazov": "Základná škola DOBROdružstvo",
-   "miesto": "Bratislava-Staré Mesto",
-   "sub": "dobrodruzstvo",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100019209",
    "nazov": "Súkromná základná škola Edulienka",
    "miesto": "Bratislava-Staré Mesto",
    "sub": "edulienka",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100019730",
-   "nazov": "Základná škola Citadela ako organizačná zložka Spojenej školy Kolégia Antona Neuwirtha",
-   "miesto": "Bratislava-Staré Mesto",
-   "sub": "citadela",
    "stav": "len_prihlasenie"
   },
   {
@@ -3022,10 +2974,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100000177",
-   "nazov": "Základná škola",
-   "miesto": "Bratislava-Podunajské Bis",
-   "sub": "b21",
+   "eduid": "100020473",
+   "nazov": "Základná škola DOBROdružstvo",
+   "miesto": "Bratislava-Staré Mesto",
+   "sub": "dobrodruzstvo",
    "stav": "len_prihlasenie"
   },
   {
@@ -3034,6 +2986,22 @@
    "nazov": "Základná škola",
    "miesto": "Bratislava-Staré Mesto",
    "sub": "zsvazovova",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100019730",
+   "nazov": "Základná škola Citadela ako organizačná zložka Spojenej školy Kolégia Antona Neuwirtha",
+   "miesto": "Bratislava-Staré Mesto",
+   "sub": "citadela",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100000177",
+   "nazov": "Základná škola",
+   "miesto": "Bratislava-Podunajské Bis",
+   "sub": "b21",
    "stav": "len_prihlasenie"
   },
   {
@@ -3070,18 +3038,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100000384",
-   "nazov": "Základná škola",
-   "miesto": "Bratislava-Ružinov",
-   "sub": "zsvrutocka58",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100020471",
    "nazov": "Súkromná základná škola Rozmanita",
    "miesto": "Bratislava-Ružinov",
    "sub": "rozmanita",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100000384",
+   "nazov": "Základná škola",
+   "miesto": "Bratislava-Ružinov",
+   "sub": "zsvrutocka58",
    "stav": "len_prihlasenie"
   },
   {
@@ -3094,18 +3062,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020029",
-   "nazov": "Súkromná základná škola Ako doma, ako organizačná zložka Spojenej školy",
-   "miesto": "Bratislava-Dúbravka",
-   "sub": "skolaakodoma",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100000583",
    "nazov": "Základná škola Kataríny Brúderovej",
    "miesto": "Bratislava-Vajnory",
    "sub": "zsvajnory",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100020029",
+   "nazov": "Súkromná základná škola Ako doma, ako organizačná zložka Spojenej školy",
+   "miesto": "Bratislava-Dúbravka",
+   "sub": "skolaakodoma",
    "stav": "len_prihlasenie"
   },
   {
@@ -3126,6 +3094,22 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100000842",
+   "nazov": "Základná škola",
+   "miesto": "Bratislava-Petržalka",
+   "sub": "www",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100000856",
+   "nazov": "Základná škola",
+   "miesto": "Bratislava-Petržalka",
+   "sub": "zsgessayova",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100000876",
    "nazov": "Základná škola",
    "miesto": "Bratislava-Petržalka",
@@ -3142,14 +3126,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100000842",
-   "nazov": "Základná škola",
-   "miesto": "Bratislava-Petržalka",
-   "sub": "www",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100018931",
    "nazov": "Súkromná základná škola s materskou školou francúzsko-slovenská ako organizačná zložka  Súkromnej spojenej školy francúz",
    "miesto": "Bratislava-Petržalka",
@@ -3158,10 +3134,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100000856",
+   "eduid": "100000910",
    "nazov": "Základná škola",
    "miesto": "Bratislava-Petržalka",
-   "sub": "zsgessayova",
+   "sub": "zsnobel",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100000956",
+   "nazov": "Základná škola",
+   "miesto": "Bratislava-Petržalka",
+   "sub": "zstuba",
    "stav": "len_prihlasenie"
   },
   {
@@ -3190,22 +3174,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100000956",
-   "nazov": "Základná škola",
-   "miesto": "Bratislava-Petržalka",
-   "sub": "zstuba",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100000910",
-   "nazov": "Základná škola",
-   "miesto": "Bratislava-Petržalka",
-   "sub": "zsnobel",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100000837",
    "nazov": "Základná škola",
    "miesto": "Bratislava-Petržalka",
@@ -3230,6 +3198,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100001073",
+   "nazov": "Základná škola",
+   "miesto": "Malacky",
+   "sub": "zs4malacky",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100001082",
    "nazov": "Základná škola",
    "miesto": "Marianka",
@@ -3238,10 +3214,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100001073",
-   "nazov": "Základná škola",
-   "miesto": "Malacky",
-   "sub": "zs4malacky",
+   "eduid": "100020398",
+   "nazov": "Základná škola ako organizačná zložka Spojenej školy",
+   "miesto": "Rohožník",
+   "sub": "zsrohoznik",
    "stav": "len_prihlasenie"
   },
   {
@@ -3262,26 +3238,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020398",
-   "nazov": "Základná škola ako organizačná zložka Spojenej školy",
-   "miesto": "Rohožník",
-   "sub": "zsrohoznik",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100018296",
    "nazov": "Súkromná základná škola",
    "miesto": "Pezinok",
    "sub": "szspezinok",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100001351",
-   "nazov": "Základná škola",
-   "miesto": "Dunajská Lužná",
-   "sub": "zsdunajskaluzna",
    "stav": "len_prihlasenie"
   },
   {
@@ -3294,18 +3254,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020672",
+   "eduid": "100001351",
    "nazov": "Základná škola",
-   "miesto": "Malinovo",
-   "sub": "zsmalinovo",
+   "miesto": "Dunajská Lužná",
+   "sub": "zsdunajskaluzna",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100017334",
-   "nazov": "Súkromná základná škola",
-   "miesto": "Senec",
-   "sub": "skolasenec",
+   "eduid": "100020672",
+   "nazov": "Základná škola",
+   "miesto": "Malinovo",
+   "sub": "zsmalinovo",
    "stav": "len_prihlasenie"
   },
   {
@@ -3318,11 +3278,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100001560",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Blatná na Ostrove",
-   "sub": "zsvjmblatna",
-   "stav": "bez_rozvrhu"
+   "eduid": "100017334",
+   "nazov": "Súkromná základná škola",
+   "miesto": "Senec",
+   "sub": "skolasenec",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100001484",
+   "nazov": "Základná škola",
+   "miesto": "Senec",
+   "sub": "zssenecmlynska",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -3334,18 +3302,18 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100001560",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Blatná na Ostrove",
+   "sub": "zsvjmblatna",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100001594",
    "nazov": "Reformovaná základná cirkevná škola s vyučovacím jazykom maďarským - Magyar Tannyelvű Református Alapiskola",
    "miesto": "Dolný Štál",
    "sub": "area",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100001484",
-   "nazov": "Základná škola",
-   "miesto": "Senec",
-   "sub": "zssenecmlynska",
    "stav": "len_prihlasenie"
   },
   {
@@ -3398,6 +3366,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100001981",
+   "nazov": "Základná škola",
+   "miesto": "Galanta",
+   "sub": "zssnpga",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100001986",
    "nazov": "Základná škola Zoltána Kodálya s vyučovacím jazykom maďarským - Kodály Zoltán Alapiskola",
    "miesto": "Galanta",
@@ -3411,14 +3387,6 @@
    "miesto": "Kráľov Brod",
    "sub": "zskbrod",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100001981",
-   "nazov": "Základná škola",
-   "miesto": "Galanta",
-   "sub": "zssnpga",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -3446,6 +3414,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100022014",
+   "nazov": "Základná škola",
+   "miesto": "Hlohovec",
+   "sub": "zsfelcana",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100021409",
    "nazov": "Základná škola s materskou školou",
    "miesto": "Kľačany",
@@ -3454,10 +3430,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100022014",
+   "eduid": "100002364",
    "nazov": "Základná škola",
-   "miesto": "Hlohovec",
-   "sub": "zsfelcana",
+   "miesto": "Ostrov",
+   "sub": "skolaostrov",
    "stav": "len_prihlasenie"
   },
   {
@@ -3467,14 +3443,6 @@
    "miesto": "Piešťany",
    "sub": "www",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100002364",
-   "nazov": "Základná škola",
-   "miesto": "Ostrov",
-   "sub": "skolaostrov",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -3494,18 +3462,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100002613",
-   "nazov": "Základná škola",
-   "miesto": "Sobotište",
-   "sub": "sobotiste",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021425",
    "nazov": "Základná škola s materskou školou",
    "miesto": "Smolinské",
    "sub": "zsmssmolinske",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100002613",
+   "nazov": "Základná škola",
+   "miesto": "Sobotište",
+   "sub": "sobotiste",
    "stav": "len_prihlasenie"
   },
   {
@@ -3566,18 +3534,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021455",
-   "nazov": "Základná škola s materskou školou",
-   "miesto": "Trnava",
-   "sub": "spartakovska",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021454",
    "nazov": "Základná škola s materskou školou",
    "miesto": "Trnava",
    "sub": "zsnamsut",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021455",
+   "nazov": "Základná škola s materskou školou",
+   "miesto": "Trnava",
+   "sub": "spartakovska",
    "stav": "len_prihlasenie"
   },
   {
@@ -3590,18 +3558,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100003319",
-   "nazov": "Základná škola",
-   "miesto": "Bánovce nad Bebravou",
-   "sub": "zskombn",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100003309",
    "nazov": "Základná škola",
    "miesto": "Bánovce nad Bebravou",
    "sub": "duklianska1",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100003319",
+   "nazov": "Základná škola",
+   "miesto": "Bánovce nad Bebravou",
+   "sub": "zskombn",
    "stav": "len_prihlasenie"
   },
   {
@@ -3630,19 +3598,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021485",
-   "nazov": "Základná škola",
-   "miesto": "Kálnica",
-   "sub": "zskalnica",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021482",
    "nazov": "Základná škola",
    "miesto": "Bzince pod Javorinou",
    "sub": "zsbzince",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021485",
+   "nazov": "Základná škola",
+   "miesto": "Kálnica",
+   "sub": "zskalnica",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -3670,6 +3638,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100004743",
+   "nazov": "Základná škola ako organizačná zložka Súkromnej spojenej školy",
+   "miesto": "Prievidza",
+   "sub": "eskolapd",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100004245",
    "nazov": "Základná škola",
    "miesto": "Prievidza",
@@ -3686,26 +3662,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100004743",
-   "nazov": "Základná škola ako organizačná zložka Súkromnej spojenej školy",
-   "miesto": "Prievidza",
-   "sub": "eskolapd",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100004334",
    "nazov": "Základná škola",
    "miesto": "Beluša",
    "sub": "zsbelusa",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100004363",
-   "nazov": "Základná škola Eduarda Schreibera",
-   "miesto": "Lednické Rovne",
-   "sub": "zsledrovne",
    "stav": "len_prihlasenie"
   },
   {
@@ -3718,26 +3678,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021535",
-   "nazov": "Základná škola",
-   "miesto": "Ivanovce",
-   "sub": "zsivanovce",
+   "eduid": "100004363",
+   "nazov": "Základná škola Eduarda Schreibera",
+   "miesto": "Lednické Rovne",
+   "sub": "zsledrovne",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019968",
-   "nazov": "Súkromná základná škola",
-   "miesto": "Trenčín",
-   "sub": "rodinnaskola-tn",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100021545",
+   "eduid": "100021535",
    "nazov": "Základná škola",
-   "miesto": "Veľká Hradná",
-   "sub": "skolavelkahradna",
+   "miesto": "Ivanovce",
+   "sub": "zsivanovce",
    "stav": "len_prihlasenie"
   },
   {
@@ -3750,11 +3702,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005005",
-   "nazov": "Základná škola Mihálya Katonu s vyučovacím jazykom maďarským - Katona Mihály Alapiskola",
-   "miesto": "Búč",
-   "sub": "kmaibucs",
-   "stav": "len_prihlasenie"
+   "eduid": "100019968",
+   "nazov": "Súkromná základná škola",
+   "miesto": "Trenčín",
+   "sub": "rodinnaskola-tn",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -3766,11 +3718,43 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100021545",
+   "nazov": "Základná škola",
+   "miesto": "Veľká Hradná",
+   "sub": "skolavelkahradna",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005005",
+   "nazov": "Základná škola Mihálya Katonu s vyučovacím jazykom maďarským - Katona Mihály Alapiskola",
+   "miesto": "Búč",
+   "sub": "kmaibucs",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100021566",
    "nazov": "Základná škola",
    "miesto": "Kameničná",
    "sub": "zssmskamenicna",
    "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005315",
+   "nazov": "Základná škola Jána Amosa Komenského",
+   "miesto": "Kolárovo",
+   "sub": "zsrabskakolarovo",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005320",
+   "nazov": "Základná škola Františka Rákócziho II. s vyučovacím jazykom maďarským - II. Rákóczi Ferenc Alapiskola",
+   "miesto": "Kolárovo",
+   "sub": "rakoczi",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -3790,10 +3774,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005315",
-   "nazov": "Základná škola Jána Amosa Komenského",
-   "miesto": "Kolárovo",
-   "sub": "zsrabskakolarovo",
+   "eduid": "100005383",
+   "nazov": "Základná škola Móra Jókaiho s vyučovacím jazykom maďarským - Jókai Mór Alapiskola",
+   "miesto": "Komárno",
+   "sub": "jokaimor",
    "stav": "len_prihlasenie"
   },
   {
@@ -3806,14 +3790,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005383",
-   "nazov": "Základná škola Móra Jókaiho s vyučovacím jazykom maďarským - Jókai Mór Alapiskola",
-   "miesto": "Komárno",
-   "sub": "jokaimor",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100006099",
    "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
    "miesto": "Radvaň nad Dunajom",
@@ -3822,11 +3798,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005320",
-   "nazov": "Základná škola Františka Rákócziho II. s vyučovacím jazykom maďarským - II. Rákóczi Ferenc Alapiskola",
-   "miesto": "Kolárovo",
-   "sub": "rakoczi",
-   "stav": "len_prihlasenie"
+   "eduid": "100006374",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Tôň",
+   "sub": "zsvjmton",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -3834,14 +3810,6 @@
    "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
    "miesto": "Veľké Kosihy",
    "sub": "velkekosihy",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100006374",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Tôň",
-   "sub": "zsvjmton",
    "stav": "bez_rozvrhu"
   },
   {
@@ -3870,6 +3838,22 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100021565",
+   "nazov": "Základná škola",
+   "miesto": "Jur nad Hronom",
+   "sub": "zsjur",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005529",
+   "nazov": "Základná škola s materskou školou sv. Vincenta de Paul ako organizačná zložka Katolíckej spojenej školy sv. Vincenta de",
+   "miesto": "Levice",
+   "sub": "zsvle",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100005967",
    "nazov": "Cirkevná základná škola sv. Pavla",
    "miesto": "Nová Dedina",
@@ -3886,14 +3870,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021565",
-   "nazov": "Základná škola",
-   "miesto": "Jur nad Hronom",
-   "sub": "zsjur",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100006214",
    "nazov": "Základná škola",
    "miesto": "Tekovské Lužany",
@@ -3902,10 +3878,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005529",
-   "nazov": "Základná škola s materskou školou sv. Vincenta de Paul ako organizačná zložka Katolíckej spojenej školy sv. Vincenta de",
-   "miesto": "Levice",
-   "sub": "zsvle",
+   "eduid": "100006437",
+   "nazov": "Základná škola",
+   "miesto": "Veľký Ďur",
+   "sub": "zsvelkydur",
    "stav": "len_prihlasenie"
   },
   {
@@ -3918,10 +3894,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100006437",
+   "eduid": "100005009",
    "nazov": "Základná škola",
-   "miesto": "Veľký Ďur",
-   "sub": "zsvelkydur",
+   "miesto": "Cabaj-Čápor",
+   "sub": "zscabaj",
    "stav": "len_prihlasenie"
   },
   {
@@ -3942,10 +3918,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005009",
+   "eduid": "100005284",
    "nazov": "Základná škola",
-   "miesto": "Cabaj-Čápor",
-   "sub": "zscabaj",
+   "miesto": "Klasov",
+   "sub": "zsklasov",
    "stav": "len_prihlasenie"
   },
   {
@@ -3966,18 +3942,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005284",
-   "nazov": "Základná škola",
-   "miesto": "Klasov",
-   "sub": "zsklasov",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100005762",
-   "nazov": "Základná škola sv. Svorada a Benedikta ako organizačná zložka Spojenej katolíckej školy",
+   "eduid": "100005714",
+   "nazov": "Základná škola kniežaťa Pribinu",
    "miesto": "Nitra",
-   "sub": "zsfarskanr",
+   "sub": "zspribinunr",
    "stav": "len_prihlasenie"
   },
   {
@@ -3990,10 +3958,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005714",
-   "nazov": "Základná škola kniežaťa Pribinu",
+   "eduid": "100005762",
+   "nazov": "Základná škola sv. Svorada a Benedikta ako organizačná zložka Spojenej katolíckej školy",
    "miesto": "Nitra",
-   "sub": "zspribinunr",
+   "sub": "zsfarskanr",
    "stav": "len_prihlasenie"
   },
   {
@@ -4014,19 +3982,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005880",
-   "nazov": "Základná škola",
-   "miesto": "Nitra",
-   "sub": "zsdrazovce",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100005843",
    "nazov": "Základná škola",
    "miesto": "Nitra",
    "sub": "zstulipanova",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005880",
+   "nazov": "Základná škola",
+   "miesto": "Nitra",
+   "sub": "zsdrazovce",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -4046,14 +4014,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021548",
-   "nazov": "Základná škola",
-   "miesto": "Dedinka",
-   "sub": "zssmsdedinka",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100004951",
    "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
    "miesto": "Bešeňov",
@@ -4062,18 +4022,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005086",
-   "nazov": "Základná škola Adolfa Majthényiho s vyučovacím jazykom maďarským - Majthényi Adolf Alapiskola",
-   "miesto": "Dvory nad Žitavou",
-   "sub": "majthenyi",
+   "eduid": "100021548",
+   "nazov": "Základná škola",
+   "miesto": "Dedinka",
+   "sub": "zssmsdedinka",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005095",
-   "nazov": "Základná škola",
-   "miesto": "Gbelce",
-   "sub": "szgbelce",
+   "eduid": "100005086",
+   "nazov": "Základná škola Adolfa Majthényiho s vyučovacím jazykom maďarským - Majthényi Adolf Alapiskola",
+   "miesto": "Dvory nad Žitavou",
+   "sub": "majthenyi",
    "stav": "len_prihlasenie"
   },
   {
@@ -4086,18 +4046,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005939",
+   "eduid": "100005095",
    "nazov": "Základná škola",
-   "miesto": "Nové Zámky",
-   "sub": "zsnabreznanz",
+   "miesto": "Gbelce",
+   "sub": "szgbelce",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005931",
-   "nazov": "Základná škola",
+   "eduid": "100005961",
+   "nazov": "Základná škola Gergelya Czuczora s vyučovacím jazykom maďarským - Czuczor Gergely Alapiskola",
    "miesto": "Nové Zámky",
-   "sub": "zsmostna",
+   "sub": "czuczora",
    "stav": "len_prihlasenie"
   },
   {
@@ -4110,10 +4070,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100005961",
-   "nazov": "Základná škola Gergelya Czuczora s vyučovacím jazykom maďarským - Czuczor Gergely Alapiskola",
+   "eduid": "100005931",
+   "nazov": "Základná škola",
    "miesto": "Nové Zámky",
-   "sub": "czuczora",
+   "sub": "zsmostna",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100005939",
+   "nazov": "Základná škola",
+   "miesto": "Nové Zámky",
+   "sub": "zsnabreznanz",
    "stav": "len_prihlasenie"
   },
   {
@@ -4134,14 +4102,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019659",
-   "nazov": "Základná škola Józsefa Károlyiho s vyučovacím jazykom maďarským - Károlyi József Alapiskola",
-   "miesto": "Vlčany",
-   "sub": "zssvjmvlcany",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100005454",
    "nazov": "Základná škola",
    "miesto": "Kráľová nad Váhom",
@@ -4150,10 +4110,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100006281",
-   "nazov": "Základná škola svätého Ladislava",
-   "miesto": "Topoľčany",
-   "sub": "zs-ladislava",
+   "eduid": "100019659",
+   "nazov": "Základná škola Józsefa Károlyiho s vyučovacím jazykom maďarským - Károlyi József Alapiskola",
+   "miesto": "Vlčany",
+   "sub": "zssvjmvlcany",
    "stav": "len_prihlasenie"
   },
   {
@@ -4166,26 +4126,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100006542",
-   "nazov": "Základná škola",
-   "miesto": "Zlaté Moravce",
-   "sub": "pribinka",
+   "eduid": "100006281",
+   "nazov": "Základná škola svätého Ladislava",
+   "miesto": "Topoľčany",
+   "sub": "zs-ladislava",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021634",
+   "eduid": "100006542",
    "nazov": "Základná škola",
-   "miesto": "Dunajov",
-   "sub": "zsmsdunajov",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100021629",
-   "nazov": "Základná škola",
-   "miesto": "Veľké Rovné",
-   "sub": "zssutvrovne",
+   "miesto": "Zlaté Moravce",
+   "sub": "pribinka",
    "stav": "len_prihlasenie"
   },
   {
@@ -4198,11 +4150,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100007312",
+   "eduid": "100021629",
    "nazov": "Základná škola",
-   "miesto": "Svrčinovec",
-   "sub": "zssvrcinovec",
+   "miesto": "Veľké Rovné",
+   "sub": "zssutvrovne",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021634",
+   "nazov": "Základná škola",
+   "miesto": "Dunajov",
+   "sub": "zsmsdunajov",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -4210,6 +4170,14 @@
    "nazov": "Cirkevná základná škola Jána Palárika",
    "miesto": "Raková",
    "sub": "czsrakova",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100007312",
+   "nazov": "Základná škola",
+   "miesto": "Svrčinovec",
+   "sub": "zssvrcinovec",
    "stav": "len_prihlasenie"
   },
   {
@@ -4238,18 +4206,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019811",
-   "nazov": "Súkromná základná škola ako organizačná zložka Súkromnej spojenej školy",
-   "miesto": "Martin",
-   "sub": "montessorimartin",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100007943",
    "nazov": "Základná škola Alexandra Dubčeka",
    "miesto": "Martin",
    "sub": "zsdubceka",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100019811",
+   "nazov": "Súkromná základná škola ako organizačná zložka Súkromnej spojenej školy",
+   "miesto": "Martin",
+   "sub": "montessorimartin",
    "stav": "len_prihlasenie"
   },
   {
@@ -4318,14 +4286,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020504",
-   "nazov": "Súkromná základná škola",
-   "miesto": "Žilina",
-   "sub": "montessorischool",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021736",
    "nazov": "Základná škola",
    "miesto": "Žilina",
@@ -4334,10 +4294,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019296",
-   "nazov": "Súkromná základná škola Felix",
+   "eduid": "100020504",
+   "nazov": "Súkromná základná škola",
    "miesto": "Žilina",
-   "sub": "felixzilina",
+   "sub": "montessorischool",
    "stav": "len_prihlasenie"
   },
   {
@@ -4346,6 +4306,14 @@
    "nazov": "Základná škola",
    "miesto": "Žilina",
    "sub": "zshajik",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100019296",
+   "nazov": "Súkromná základná škola Felix",
+   "miesto": "Žilina",
+   "sub": "felixzilina",
    "stav": "len_prihlasenie"
   },
   {
@@ -4374,22 +4342,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100019241",
-   "nazov": "Súkromná základná škola Guliver",
-   "miesto": "Banská Štiavnica",
-   "sub": "skolaguliver",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100009612",
-   "nazov": "Cirkevná základná škola sv. Františka Assiského ako organizačná zložka Katolíckej spojenej školy sv. Františka Assiského",
-   "miesto": "Banská Štiavnica",
-   "sub": "katgymbs",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021752",
    "nazov": "Základná škola",
    "miesto": "Strelníky",
@@ -4410,6 +4362,22 @@
    "nazov": "Základná škola",
    "miesto": "Ľubietová",
    "sub": "zslubietova",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100019241",
+   "nazov": "Súkromná základná škola Guliver",
+   "miesto": "Banská Štiavnica",
+   "sub": "skolaguliver",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100009612",
+   "nazov": "Cirkevná základná škola sv. Františka Assiského ako organizačná zložka Katolíckej spojenej školy sv. Františka Assiského",
+   "miesto": "Banská Štiavnica",
+   "sub": "katgymbs",
    "stav": "len_prihlasenie"
   },
   {
@@ -4438,11 +4406,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021772",
+   "eduid": "100021765",
    "nazov": "Základná škola",
-   "miesto": "Hontianske Tesáre",
-   "sub": "skolaht",
-   "stav": "bez_rozvrhu"
+   "miesto": "Detva",
+   "sub": "zsstudt",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -4454,18 +4422,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021765",
-   "nazov": "Základná škola",
-   "miesto": "Detva",
-   "sub": "zsstudt",
+   "eduid": "100020113",
+   "nazov": "Základná škola ako organizačná zložka Spojenej školy",
+   "miesto": "Hontianske Moravce",
+   "sub": "zssmshmoravce",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100009972",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Biskupice",
-   "sub": "zsbiskupice",
+   "eduid": "100021772",
+   "nazov": "Základná škola",
+   "miesto": "Hontianske Tesáre",
+   "sub": "skolaht",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4478,11 +4446,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020113",
-   "nazov": "Základná škola ako organizačná zložka Spojenej školy",
-   "miesto": "Hontianske Moravce",
-   "sub": "zssmshmoravce",
+   "eduid": "100021773",
+   "nazov": "Základná škola",
+   "miesto": "Sebechleby",
+   "sub": "zssebechleby",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100009972",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Biskupice",
+   "sub": "zsbiskupice",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -4502,14 +4478,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021773",
-   "nazov": "Základná škola",
-   "miesto": "Sebechleby",
-   "sub": "zssebechleby",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100010052",
    "nazov": "Základná škola M. R. Štefánika",
    "miesto": "Lučenec",
@@ -4526,6 +4494,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100010145",
+   "nazov": "Základná škola - Alapiskola",
+   "miesto": "Rapovce",
+   "sub": "zsrapovce",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100010162",
    "nazov": "Základná škola",
    "miesto": "Tomášovce",
@@ -4534,10 +4510,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100010145",
-   "nazov": "Základná škola - Alapiskola",
-   "miesto": "Rapovce",
-   "sub": "zsrapovce",
+   "eduid": "100010155",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Šávoľ",
+   "sub": "zssavol",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4558,26 +4534,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100010155",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Šávoľ",
-   "sub": "zssavol",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021783",
    "nazov": "Základná škola",
    "miesto": "Utekáč",
    "sub": "zsutekac",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100010259",
-   "nazov": "Základná škola - Alapiskola",
-   "miesto": "Hucín",
-   "sub": "zshucin",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4590,11 +4550,27 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100010249",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Gemer",
+   "sub": "mtasajogomor",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100010253",
    "nazov": "Základná škola - Alapiskola",
    "miesto": "Gemerská Ves",
    "sub": "zsgemerskaves",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100010259",
+   "nazov": "Základná škola - Alapiskola",
+   "miesto": "Hucín",
+   "sub": "zshucin",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -4606,10 +4582,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100010249",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Gemer",
-   "sub": "mtasajogomor",
+   "eduid": "100010320",
+   "nazov": "Základná škola Ivana Branislava Zocha",
+   "miesto": "Revúca",
+   "sub": "zsibzochare",
    "stav": "len_prihlasenie"
   },
   {
@@ -4619,14 +4595,6 @@
    "miesto": "Abovce",
    "sub": "zsabovce",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100010320",
-   "nazov": "Základná škola Ivana Branislava Zocha",
-   "miesto": "Revúca",
-   "sub": "zsibzochare",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -4670,19 +4638,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021798",
-   "nazov": "Základná škola s VJM",
-   "miesto": "Tachty",
-   "sub": "zstajti",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100010595",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským",
-   "miesto": "Šimonovce",
-   "sub": "zsimonovce",
-   "stav": "bez_rozvrhu"
+   "eduid": "100019439",
+   "nazov": "Základná škola Reformovanej kresťanskej cirkvi s vyučovacím jazykom maďarským - Református Alapiskola ako organizačná zl",
+   "miesto": "Rimavská Sobota",
+   "sub": "tmrg",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -4694,6 +4654,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100021798",
+   "nazov": "Základná škola s VJM",
+   "miesto": "Tachty",
+   "sub": "zstajti",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100021799",
    "nazov": "Základná škola",
    "miesto": "Teplý Vrch",
@@ -4702,10 +4670,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100010387",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Číž",
-   "sub": "zssvjmciz",
+   "eduid": "100010595",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským",
+   "miesto": "Šimonovce",
+   "sub": "zsimonovce",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4714,6 +4682,14 @@
    "nazov": "Základná škola s vyučovacím jazykom maďarským Magyar Tannyelvü Alapiskola",
    "miesto": "Širkovce",
    "sub": "zssirkovce",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100010387",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Číž",
+   "sub": "zssvjmciz",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4742,6 +4718,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100010817",
+   "nazov": "Základná škola Adely Ostrolúckej",
+   "miesto": "Budča",
+   "sub": "zsbudca",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100010851",
    "nazov": "Súkromná základná škola",
    "miesto": "Pliešovce",
@@ -4750,10 +4734,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100010817",
-   "nazov": "Základná škola Adely Ostrolúckej",
-   "miesto": "Budča",
-   "sub": "zsbudca",
+   "eduid": "100010861",
+   "nazov": "Základná škola Andreja Sládkoviča",
+   "miesto": "Sliač",
+   "sub": "zssliac",
    "stav": "len_prihlasenie"
   },
   {
@@ -4766,27 +4750,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021818",
-   "nazov": "Základná škola",
-   "miesto": "Veľká Lehota",
-   "sub": "zsvelkalehota",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100010861",
-   "nazov": "Základná škola Andreja Sládkoviča",
-   "miesto": "Sliač",
-   "sub": "zssliac",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021815",
    "nazov": "Základná škola",
    "miesto": "Hronský Beňadik",
    "sub": "zshronbenadik",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021818",
+   "nazov": "Základná škola",
+   "miesto": "Veľká Lehota",
+   "sub": "zsvelkalehota",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -4806,14 +4782,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100020485",
-   "nazov": "Súkromná základná škola Aves",
-   "miesto": "Bardejov",
-   "sub": "aves",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100011185",
    "nazov": "Základná škola",
    "miesto": "Trnavá Hora",
@@ -4822,11 +4790,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100011547",
-   "nazov": "Základná škola",
-   "miesto": "Hankovce",
-   "sub": "76476892",
-   "stav": "bez_rozvrhu"
+   "eduid": "100020485",
+   "nazov": "Súkromná základná škola Aves",
+   "miesto": "Bardejov",
+   "sub": "aves",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -4834,6 +4802,14 @@
    "nazov": "Základná škola",
    "miesto": "Gaboltov",
    "sub": "zsmsgaboltov",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100011547",
+   "nazov": "Základná škola",
+   "miesto": "Hankovce",
+   "sub": "76476892",
    "stav": "bez_rozvrhu"
   },
   {
@@ -4878,6 +4854,22 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100011770",
+   "nazov": "Základná škola sv. Cyrila a Metoda ako organizačná zložka Cirkevnej spojenej školy",
+   "miesto": "Humenné",
+   "sub": "gymazshe",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100011792",
+   "nazov": "Základná škola",
+   "miesto": "Humenné",
+   "sub": "zskudhe",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100021837",
    "nazov": "Základná škola",
    "miesto": "Humenné",
@@ -4890,14 +4882,6 @@
    "nazov": "Základná škola",
    "miesto": "Humenné",
    "sub": "zspugacevhe",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100011770",
-   "nazov": "Základná škola sv. Cyrila a Metoda ako organizačná zložka Cirkevnej spojenej školy",
-   "miesto": "Humenné",
-   "sub": "gymazshe",
    "stav": "len_prihlasenie"
   },
   {
@@ -4926,6 +4910,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100021852",
+   "nazov": "Základná škola",
+   "miesto": "Veľká Lomnica",
+   "sub": "zsvlomnica",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100020579",
    "nazov": "Základná škola ako organizačná zložka Spojenej školy",
    "miesto": "Vrbov",
@@ -4942,14 +4934,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021852",
-   "nazov": "Základná škola",
-   "miesto": "Veľká Lomnica",
-   "sub": "zsvlomnica",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100012217",
    "nazov": "Základná škola",
    "miesto": "Levoča",
@@ -4962,6 +4946,14 @@
    "nazov": "Základná škola",
    "miesto": "Medzilaborce",
    "sub": "zskomenme",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100012438",
+   "nazov": "Základná škola - organizačná zložka",
+   "miesto": "Poprad",
+   "sub": "spojenaskolapoprad",
    "stav": "len_prihlasenie"
   },
   {
@@ -4982,14 +4974,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100012438",
-   "nazov": "Základná škola - organizačná zložka",
-   "miesto": "Poprad",
-   "sub": "spojenaskolapoprad",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021877",
    "nazov": "Základná škola",
    "miesto": "Vydrník",
@@ -5006,19 +4990,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100012722",
-   "nazov": "Základná škola",
-   "miesto": "Lesíček",
-   "sub": "zslesicek",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100012701",
    "nazov": "Cirkevná základná škola sv. Michala",
    "miesto": "Kendice",
    "sub": "czskendice",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100012722",
+   "nazov": "Základná škola",
+   "miesto": "Lesíček",
+   "sub": "zslesicek",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -5046,18 +5030,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021890",
-   "nazov": "Základná škola",
-   "miesto": "Svinia",
-   "sub": "zssvinia",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021889",
    "nazov": "Základná škola",
    "miesto": "Sedlice",
    "sub": "zasedlice",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021890",
+   "nazov": "Základná škola",
+   "miesto": "Svinia",
+   "sub": "zssvinia",
    "stav": "len_prihlasenie"
   },
   {
@@ -5070,10 +5054,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100013294",
-   "nazov": "Základná škola",
-   "miesto": "Uzovské Pekľany",
-   "sub": "uzpeklanyskola",
+   "eduid": "100013242",
+   "nazov": "Cirkevná základná škola sv. Jána Krstiteľa",
+   "miesto": "Sabinov",
+   "sub": "czssab",
    "stav": "len_prihlasenie"
   },
   {
@@ -5086,11 +5070,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100013242",
-   "nazov": "Cirkevná základná škola sv. Jána Krstiteľa",
-   "miesto": "Sabinov",
-   "sub": "czssab",
+   "eduid": "100013294",
+   "nazov": "Základná škola",
+   "miesto": "Uzovské Pekľany",
+   "sub": "uzpeklanyskola",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100021919",
+   "nazov": "Základná škola",
+   "miesto": "Hromoš",
+   "sub": "zshromos",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -5102,10 +5094,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021919",
+   "eduid": "100021929",
    "nazov": "Základná škola",
-   "miesto": "Hromoš",
-   "sub": "zshromos",
+   "miesto": "Malý Lipník",
+   "sub": "zsmalylipnik",
    "stav": "bez_rozvrhu"
   },
   {
@@ -5118,14 +5110,6 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100021929",
-   "nazov": "Základná škola",
-   "miesto": "Malý Lipník",
-   "sub": "zsmalylipnik",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100013578",
    "nazov": "Základná škola",
    "miesto": "Breznica",
@@ -5134,18 +5118,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100013617",
-   "nazov": "Základná škola",
-   "miesto": "Nižná Olšava",
-   "sub": "zsniznaolsava",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100021942",
    "nazov": "Základná škola",
    "miesto": "Kolbovce",
    "sub": "zssmskolbovce",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100013617",
+   "nazov": "Základná škola",
+   "miesto": "Nižná Olšava",
+   "sub": "zsniznaolsava",
    "stav": "bez_rozvrhu"
   },
   {
@@ -5198,6 +5182,14 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100013896",
+   "nazov": "Základná škola",
+   "miesto": "Hlinné",
+   "sub": "zshlinne",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100013923",
    "nazov": "Základná škola",
    "miesto": "Kladzany",
@@ -5211,22 +5203,6 @@
    "miesto": "Nová Kelča",
    "sub": "novakelca",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100013896",
-   "nazov": "Základná škola",
-   "miesto": "Hlinné",
-   "sub": "zshlinne",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100021200",
-   "nazov": "Súkromná základná škola Felix Vranov",
-   "miesto": "Vranov nad Topľou",
-   "sub": "felixvranov",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -5246,11 +5222,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100013864",
-   "nazov": "Základná škola",
-   "miesto": "Ďapalovce",
-   "sub": "dapalovce",
-   "stav": "bez_rozvrhu"
+   "eduid": "100021200",
+   "nazov": "Súkromná základná škola Felix Vranov",
+   "miesto": "Vranov nad Topľou",
+   "sub": "felixvranov",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -5262,18 +5238,18 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100013864",
+   "nazov": "Základná škola",
+   "miesto": "Ďapalovce",
+   "sub": "dapalovce",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100014518",
    "nazov": "Základná škola",
    "miesto": "Gelnica",
    "sub": "zsgl",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100014719",
-   "nazov": "Základná škola",
-   "miesto": "Košice-Staré Mesto",
-   "sub": "zspa",
    "stav": "len_prihlasenie"
   },
   {
@@ -5294,42 +5270,18 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100014719",
+   "nazov": "Základná škola",
+   "miesto": "Košice-Staré Mesto",
+   "sub": "zspa",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100019994",
    "nazov": "Súkromná základná škola FUTURUM",
    "miesto": "Košice-Staré Mesto",
    "sub": "szsfuturumke",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100019236",
-   "nazov": "Súkromná základná škola Splash International",
-   "miesto": "Košice-Sídlisko KVP",
-   "sub": "szssplash3",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100014840",
-   "nazov": "Základná škola",
-   "miesto": "Košice-Západ",
-   "sub": "zske28",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100014803",
-   "nazov": "Základná škola",
-   "miesto": "Košice-Sídlisko KVP",
-   "sub": "zsstarozagorska",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100014824",
-   "nazov": "Základná škola sv. Cyrila a Metoda",
-   "miesto": "Košice-Západ",
-   "sub": "zscamke",
    "stav": "len_prihlasenie"
   },
   {
@@ -5342,18 +5294,42 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100014813",
+   "eduid": "100014803",
    "nazov": "Základná škola",
-   "miesto": "Košice-Šaca",
-   "sub": "zssaca",
+   "miesto": "Košice-Sídlisko KVP",
+   "sub": "zsstarozagorska",
    "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100014999",
+   "eduid": "100019236",
+   "nazov": "Súkromná základná škola Splash International",
+   "miesto": "Košice-Sídlisko KVP",
+   "sub": "szssplash3",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100014824",
+   "nazov": "Základná škola sv. Cyrila a Metoda",
+   "miesto": "Košice-Západ",
+   "sub": "zscamke",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100014840",
    "nazov": "Základná škola",
-   "miesto": "Košice-Juh",
-   "sub": "zspoziarnickake",
+   "miesto": "Košice-Západ",
+   "sub": "zske28",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100014813",
+   "nazov": "Základná škola",
+   "miesto": "Košice-Šaca",
+   "sub": "zssaca",
    "stav": "len_prihlasenie"
   },
   {
@@ -5374,11 +5350,11 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100001548",
-   "nazov": "Súkromná základná škola waldorfská",
-   "miesto": "Košice-Nad jazerom",
-   "sub": "waldorfskaskolake",
-   "stav": "bez_rozvrhu"
+   "eduid": "100014999",
+   "nazov": "Základná škola",
+   "miesto": "Košice-Juh",
+   "sub": "zspoziarnickake",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -5387,6 +5363,14 @@
    "miesto": "Košice-Nad jazerom",
    "sub": "szsdneperska",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100001548",
+   "nazov": "Súkromná základná škola waldorfská",
+   "miesto": "Košice-Nad jazerom",
+   "sub": "waldorfskaskolake",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -5422,19 +5406,19 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100015300",
-   "nazov": "Základná škola",
-   "miesto": "Paňovce",
-   "sub": "zspanovce",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
    "eduid": "100015227",
    "nazov": "Základná škola",
    "miesto": "Malá Ida",
    "sub": "zsmida",
    "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100015300",
+   "nazov": "Základná škola",
+   "miesto": "Paňovce",
+   "sub": "zspanovce",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -5478,10 +5462,26 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100015695",
+   "nazov": "Základná škola Istvána Dobóa s vyučovacím jazykom maďarským - Dobó István Alapiskola",
+   "miesto": "Veľké Slemence",
+   "sub": "zsvslemence",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100015778",
    "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
    "miesto": "Gemerská Hôrka",
    "sub": "zsmgemhorka",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100015745",
+   "nazov": "Základná škola  s  vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Čoltovo",
+   "sub": "zscoltovo",
    "stav": "bez_rozvrhu"
   },
   {
@@ -5491,14 +5491,6 @@
    "miesto": "Veľké Revištia",
    "sub": "zsvelkerevistia",
    "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100015745",
-   "nazov": "Základná škola  s  vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Čoltovo",
-   "sub": "zscoltovo",
-   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "ZŠ",
@@ -5518,18 +5510,10 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100016320",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
-   "miesto": "Bačka",
-   "sub": "zssvjmbacka67",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100016282",
+   "eduid": "100016167",
    "nazov": "Základná škola",
-   "miesto": "Spišské Vlachy",
-   "sub": "zskomspv",
+   "miesto": "Slovinky",
+   "sub": "zsslovinky",
    "stav": "len_prihlasenie"
   },
   {
@@ -5542,10 +5526,18 @@
   },
   {
    "stupen": "ZŠ",
-   "eduid": "100016342",
-   "nazov": "Základná škola s vyučovacím jazykom maďarským -  Alapiskola",
-   "miesto": "Boťany",
-   "sub": "zsbotany",
+   "eduid": "100016282",
+   "nazov": "Základná škola",
+   "miesto": "Spišské Vlachy",
+   "sub": "zskomspv",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100016320",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským - Alapiskola",
+   "miesto": "Bačka",
+   "sub": "zssvjmbacka67",
    "stav": "bez_rozvrhu"
   },
   {
@@ -5558,10 +5550,26 @@
   },
   {
    "stupen": "ZŠ",
+   "eduid": "100016342",
+   "nazov": "Základná škola s vyučovacím jazykom maďarským -  Alapiskola",
+   "miesto": "Boťany",
+   "sub": "zsbotany",
+   "stav": "bez_rozvrhu"
+  },
+  {
+   "stupen": "ZŠ",
    "eduid": "100016395",
    "nazov": "Základná škola Mihálya Helmeczyho s vyučovacím jazykom maďarským - Helmeczy Mihály Alapiskola",
    "miesto": "Kráľovský Chlmec",
    "sub": "helmeczy",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "ZŠ",
+   "eduid": "100016418",
+   "nazov": "Základná škola",
+   "miesto": "Lastovce",
+   "sub": "zslastovce",
    "stav": "len_prihlasenie"
   },
   {
@@ -5579,14 +5587,6 @@
    "miesto": "Plechotice",
    "sub": "zsplechotice",
    "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100016418",
-   "nazov": "Základná škola",
-   "miesto": "Lastovce",
-   "sub": "zslastovce",
-   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
