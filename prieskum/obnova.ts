@@ -1,5 +1,5 @@
 // Obnova údajov: každý druhý týždeň v stredu o 16:00 (rozvrh-obnova.timer na asuse).
-//   bun prieskum/obnova.ts            beh z časovača: v nepárny týždeň skončí hneď
+//   bun prieskum/obnova.ts            beh z časovača: v nepárny týždeň skončí hneď (okrem behu po neúspešnej obnove)
 //   bun prieskum/obnova.ts --teraz    beh hneď (lacný, alebo plný podľa dátumu)
 //   bun prieskum/obnova.ts --plna     plná obnova hneď
 //   --stupen=SŠ alebo --stupen=ZŠ      len jeden stupeň (bez neho oba)
@@ -9,9 +9,9 @@
 // Poistka: beh zapisuje do data/obnova/<stupeň> a data/obnova/raw; živé dáta oboch stupňov nahradí naraz, len keď
 // výsledok nevyzerá pokazene. Škola, pri ktorej požiadavka zlyhala, si nechá starý záznam. Keď EduPage začne
 // odpovedať 403/429, beh skončí. Inak dáta nechá, zapíše dôvod do data/obnova/posledny-beh.json a riadok do inboxu.
-import { cp, mkdir, readdir, rename, rm } from "node:fs/promises";
-import { createHash } from "node:crypto";
-import { nastavRaw, preskumaj, ttviewer, poziadavky, UA, zablokovane, zamkni, type Skola } from "./sonda";
+import { mkdir, readdir, rename, rm } from "node:fs/promises";
+import { obnovRegistre } from "./cvti";
+import { nastavRaw, preskumaj, ttviewer, poziadavky, zablokovane, zamkni, type Skola } from "./sonda";
 
 const ARGY = process.argv.slice(2);
 const dnes = new Date();
@@ -20,7 +20,10 @@ const den = (d: Date) => d.toISOString().slice(0, 10);
 // Každý druhý týždeň od stredy 2. 12. 2026.
 const KOTVA = Date.UTC(2026, 11, 2);
 const tyzdne = Math.round((Date.UTC(dnes.getFullYear(), dnes.getMonth(), dnes.getDate()) - KOTVA) / (7 * 864e5));
-if (!ARGY.includes("--teraz") && !ARGY.includes("--plna") && tyzdne % 2 !== 0) {
+// Keď minulý beh dáta nenahradil, obnova to skúsi znova už o týždeň, nie až o dva.
+const minuly = (await Bun.file("data/obnova/posledny-beh.json").json().catch(() => null)) as { nahradene?: boolean; problemy?: string[] } | null;
+const opakovat = minuly !== null && !(minuly.nahradene ?? !minuly.problemy?.length);
+if (!ARGY.includes("--teraz") && !ARGY.includes("--plna") && tyzdne % 2 !== 0 && !opakovat) {
   console.log(`nepárny týždeň (${tyzdne} od kotvy), obnova nebeží`);
   process.exit(0);
 }
@@ -44,60 +47,11 @@ await rm(RAW, { recursive: true, force: true });
 await mkdir(RAW, { recursive: true });
 nastavRaw(RAW);
 
-// 1. Register CVTI: stiahne aktuálne XLS zo stránky CVTI, pri zmene ich načíta znova.
-const CVTI = "https://www.cvtisr.sk/informacie-o-skolstve/registre/zoznamy-skol-a-skolskych-zariadeni/";
-const REGISTRE = { "SŠ": ["GYM_Z", "KON_Z", "SOS_Z", "SPECSS_Z"], "ZŠ": ["zoznam_zakladne-skoly"] } as const;
-type Stupen = keyof typeof REGISTRE;
+// 1. Register CVTI (prieskum/cvti.ts). Keď zoznam nevyjde, ostáva doterajší register a beh pokračuje: rozvrhy a zvonenia
+// sa sťahujú z EduPage a webov škôl, nie z CVTI, takže výpadok registra ich nemá dôvod zahodiť. Problém sa ohlási tak či tak.
+const problemyRegistra = await obnovRegistre(zapis);
+// Problémy so samotnými údajmi škôl: pri nich poistka živé dáta nenahradí.
 const problemy: string[] = [];
-const sha = (b: ArrayBuffer) => createHash("sha256").update(new Uint8Array(b)).digest("hex");
-
-// Len z https://www.cvtisr.sk, s časovým limitom a najviac 30 MB.
-async function zCvti(url: URL) {
-  if (url.protocol !== "https:" || url.hostname !== "www.cvtisr.sk") return null;
-  const r = await fetch(url, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(60_000) }).catch(() => null);
-  if (!r?.ok || Number(r.headers.get("content-length") ?? 0) > 30_000_000) return null;
-  const data = await r.arrayBuffer().catch(() => null);
-  return data && data.byteLength <= 30_000_000 ? data : null;
-}
-async function registre() {
-  // Zálohy (.predosly) platia len pre tento beh: staré by pri návrate prepísali nezmenené súbory.
-  for (const f of await readdir("data/register")) if (f.endsWith(".predosly")) await rm(`data/register/${f}`);
-  const s = await zCvti(new URL(CVTI));
-  const stranka = s ? new TextDecoder().decode(s) : "";
-  const zmenene = new Set<Stupen>();
-  for (const [stupen, subory] of Object.entries(REGISTRE) as [Stupen, readonly string[]][]) {
-    for (const subor of subory) {
-      const odkaz = stranka.match(new RegExp(`href="([^"]*/${subor.replace("-", "\\-")}\\.xls)"`, "i"))?.[1];
-      if (!odkaz) { problemy.push(`register ${subor}: odkaz na stránke CVTI nenájdený`); continue; }
-      const data = await zCvti(new URL(odkaz, CVTI));
-      if (!data || data.byteLength < 10_000) { problemy.push(`register ${subor}: stiahnutie zlyhalo`); continue; }
-      const cesta = `data/register/${subor}.xls`;
-      const stary = await Bun.file(cesta).arrayBuffer().catch(() => null);
-      if (stary && sha(stary) === sha(data)) continue;
-      if (stary) await Bun.write(`${cesta}.predosly`, stary);
-      await Bun.write(cesta, data);
-      zmenene.add(stupen);
-      zapis(`register ${subor}: nová verzia`);
-    }
-  }
-  for (const stupen of zmenene) {
-    const cesta = stupen === "SŠ" ? "data/skoly-register.json" : "data/zs/skoly-register.json";
-    const predtym = ((await Bun.file(cesta).json()) as unknown[]).length;
-    await Bun.write(`${cesta}.predosly`, Bun.file(cesta));
-    const beh = Bun.spawnSync(["bun", "prieskum/register.ts", ...(stupen === "ZŠ" ? ["zs"] : [])]);
-    const potom = beh.exitCode === 0 ? ((await Bun.file(cesta).json()) as unknown[]).length : 0;
-    // Register sa medzi rokmi mení o jednotky percent; veľký pokles je zlý súbor, nie zatvorené školy.
-    if (potom < predtym * 0.9) {
-      await Bun.write(cesta, Bun.file(`${cesta}.predosly`));
-      for (const subor of REGISTRE[stupen]) {
-        const xls = Bun.file(`data/register/${subor}.xls.predosly`);
-        if (await xls.exists()) await Bun.write(`data/register/${subor}.xls`, xls);
-      }
-      problemy.push(`register ${stupen}: nový má ${potom} škôl oproti ${predtym}, ostáva starý`);
-    } else zapis(`register ${stupen}: ${predtym} → ${potom} škôl`);
-  }
-}
-await registre();
 
 // 2. Školy: lacná kontrola alebo plná obnova, do pracovnej kópie.
 type Vysledok = {
@@ -179,7 +133,8 @@ for (const stupen of stupne) {
 
 // Výmena až keď prešli všetky stupne: živé idú do data/obnova/<stupeň>-predosle, pracovné sa stanú živými,
 // surové rozvrhy z data/obnova/raw prepíšu tie v data/raw.
-if (!problemy.length) {
+const nahradene = !problemy.length;
+if (nahradene) {
   for (const stupen of stupne) {
     const predosle = `${PRACOVNE[stupen]}-predosle`;
     await rm(predosle, { recursive: true, force: true });
@@ -190,14 +145,16 @@ if (!problemy.length) {
 }
 
 // Web: po obnove sa zostaví a nasadí (keď je na stroji token Cloudflare).
-if (!problemy.length && (await Bun.file(`${process.env.HOME}/.config/rozvrh/cloudflare.env`).exists())) {
+if (nahradene && (await Bun.file(`${process.env.HOME}/.config/rozvrh/cloudflare.env`).exists())) {
   const nasad = Bun.spawnSync(["bun", "web/nasad.ts"], { stdout: "inherit", stderr: "inherit" });
   if (nasad.exitCode !== 0) problemy.push("nasadenie webu zlyhalo (journalctl --user -u rozvrh-obnova)");
   else zapis("web nasadený");
 }
 
-const beh = { cas: dnes.toISOString(), plna, trvanieMin: Math.round((Date.now() - zaciatok) / 6e4), poziadavky, vysledky, problemy, log };
+const vsetkyProblemy = () => [...problemyRegistra, ...problemy];
+const beh = { cas: dnes.toISOString(), plna, trvanieMin: Math.round((Date.now() - zaciatok) / 6e4), poziadavky, nahradene, vysledky, problemy: vsetkyProblemy(), log };
 const ulozBeh = async () => {
+  beh.problemy = vsetkyProblemy();
   await Bun.write("data/obnova/posledny-beh.json", JSON.stringify(beh, null, 1));
   await Bun.write(`data/obnova/beh-${den(dnes)}.json`, JSON.stringify(beh, null, 1));
 };
@@ -207,7 +164,7 @@ Bun.spawnSync(["bun", "prieskum/suhrn.ts"]);
 // Commit len týchto ciest (--only); push len keď commit vznikol, bez autostash (cudziu rozrobenú prácu nepushne).
 const DATA = ["data/register", "data/skoly-register.json", "data/zs/skoly-register.json", "data/PRIESKUM.md", "data/prieskum-suhrn.json"];
 Bun.spawnSync(["git", "add", "--", ...DATA]);
-const commit = Bun.spawnSync(["git", "commit", "-q", "--only", "-m", `chore(data): obnova ${den(dnes)} (${plna ? "plná" : "lacná"}${problemy.length ? ", poistka nenahradila dáta" : ""})`, "--", ...DATA]);
+const commit = Bun.spawnSync(["git", "commit", "-q", "--only", "-m", `chore(data): obnova ${den(dnes)} (${plna ? "plná" : "lacná"}${!nahradene ? ", poistka nenahradila dáta" : problemyRegistra.length ? ", register CVTI ostal starý" : ""})`, "--", ...DATA]);
 // Pull a push aj keď nový commit nevznikol, ale skorší ostal nepushnutý. Keď nevyjdú (napr. rozrobená práca
 // v checkoute), poistka sa ozve a rozbehnutý rebase sa vráti späť; inak by commit ostal potichu lokálny.
 const napred = Number(Bun.spawnSync(["git", "rev-list", "--count", "@{u}..HEAD"]).stdout.toString().trim()) || 0;
@@ -221,15 +178,15 @@ if (commit.exitCode === 0 || napred > 0) {
   }
 }
 
-if (problemy.length) {
+if (vsetkyProblemy().length) {
   // Poistka sa ozve: jeden riadok v inboxe (číta ho Hermes), nikdy dvakrát za ten istý deň.
   const inbox = `${process.env.HOME}/inbox/inbox.md`;
   const text = await Bun.file(inbox).text().catch(() => null);
-  const riadok = `- [ ] ${den(dnes)} · Obnova rozvrhov škôl nenahradila dáta: ${problemy.join("; ")}. Povedz agentovi v projekte rozvrh, nech to pozrie (data/obnova/posledny-beh.json) · úloha „rozvrh-obnova“`.slice(0, 300);
+  const riadok = `- [ ] ${den(dnes)} · Obnova rozvrhov škôl ${nahradene ? "dáta nahradila, ale nie všetko vyšlo" : "nenahradila dáta"}: ${vsetkyProblemy().join("; ")}. Povedz agentovi v projekte rozvrh, nech to pozrie (data/obnova/posledny-beh.json) · úloha „rozvrh-obnova“`.slice(0, 300);
   if (text && !text.includes(`${den(dnes)} · Obnova rozvrhov škôl`)) {
     await Bun.write(inbox, text.replace(/^## P1 teraz\s*\n/m, (m) => `${m}${riadok}\n`));
   }
-  console.error(problemy.join("\n"));
+  console.error(vsetkyProblemy().join("\n"));
   process.exit(1);
 }
 zapis(`hotovo za ${beh.trvanieMin} min, ${poziadavky} požiadaviek`);

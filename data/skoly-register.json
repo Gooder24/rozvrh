@@ -12,7 +12,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81484",
   "web": "https://mtag.edupage.org/",
-  "ziaci": 219
+  "ziaci": 227
  },
  {
   "eduid": "100000041",
@@ -27,7 +27,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81109",
   "web": "https://gamca.edupage.org/",
-  "ziaci": 713
+  "ziaci": 711
  },
  {
   "eduid": "100000056",
@@ -42,7 +42,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81102",
   "web": "https://gma.edupage.org/",
-  "ziaci": 459
+  "ziaci": 454
  },
  {
   "eduid": "100018658",
@@ -57,7 +57,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81101",
   "web": "https://gsurba.edupage.org/",
-  "ziaci": 301
+  "ziaci": 316
  },
  {
   "eduid": "100019910",
@@ -72,22 +72,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81106",
   "web": "https://cobra.edupage.org/",
-  "ziaci": 49
- },
- {
-  "eduid": "100000143",
-  "kodsko": "710262531",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Bratislavský",
-  "okres": "101",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium Cambridge International School,  ako organizačná zložka Súkromnej spojenej školy Cambridge Internatio",
-  "ulica": "Úprkova 3",
-  "miesto": "Bratislava-Staré Mesto",
-  "psc": "81104",
-  "web": "https://cis.edupage.org/",
-  "ziaci": 151
+  "ziaci": 61
  },
  {
   "eduid": "100000158",
@@ -102,22 +87,37 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81107",
   "web": "https://vazka.edupage.org/",
-  "ziaci": 724
+  "ziaci": 729
  },
  {
-  "eduid": "100000182",
-  "kodsko": "052413250",
+  "eduid": "100020984",
+  "kodsko": "057254958",
   "typ": "gymnázium / športová",
-  "druh": "341",
+  "druh": "321",
   "kraj": "Bratislavský",
-  "okres": "102",
+  "okres": "101",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná športová škola GAUDEAMUS",
-  "ulica": "Dudvážska 6",
-  "miesto": "Bratislava-Podunajské Bis",
-  "psc": "82107",
-  "web": "www.dudva.sk",
-  "ziaci": 153
+  "nazov": "Gymnázium ako organizačná zložka Spojenej školy Kolégia Antona Neuwirtha",
+  "ulica": "Zochova 6-8",
+  "miesto": "Bratislava-Staré Mesto",
+  "psc": "81103",
+  "web": "https://citadela.edupage.org/",
+  "ziaci": 20
+ },
+ {
+  "eduid": "100000143",
+  "kodsko": "710262531",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Bratislavský",
+  "okres": "101",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium Cambridge International School,  ako organizačná zložka Súkromnej spojenej školy Cambridge Internatio",
+  "ulica": "Úprkova 3",
+  "miesto": "Bratislava-Staré Mesto",
+  "psc": "81104",
+  "web": "https://cis.edupage.org/",
+  "ziaci": 170
  },
  {
   "eduid": "100000180",
@@ -132,7 +132,22 @@
   "miesto": "Bratislava-Podunajské Bis",
   "psc": "82107",
   "web": "https://galileoschool.edupage.org/",
-  "ziaci": 194
+  "ziaci": 200
+ },
+ {
+  "eduid": "100000182",
+  "kodsko": "052413250",
+  "typ": "gymnázium / športová",
+  "druh": "341",
+  "kraj": "Bratislavský",
+  "okres": "102",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná stredná športová škola GAUDEAMUS",
+  "ulica": "Dudvážska 6",
+  "miesto": "Bratislava-Podunajské Bis",
+  "psc": "82107",
+  "web": "www.dudva.sk",
+  "ziaci": 182
  },
  {
   "eduid": "100000191",
@@ -147,7 +162,7 @@
   "miesto": "Bratislava-Podunajské Bis",
   "psc": "82107",
   "web": "https://gymhron.edupage.org/",
-  "ziaci": 619
+  "ziaci": 643
  },
  {
   "eduid": "100000208",
@@ -162,7 +177,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82103",
   "web": "https://vdp.edupage.org/",
-  "ziaci": 96
+  "ziaci": 103
  },
  {
   "eduid": "100000210",
@@ -177,7 +192,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82108",
   "web": "https://1sg.edupage.org/",
-  "ziaci": 327
+  "ziaci": 325
  },
  {
   "eduid": "100000251",
@@ -192,7 +207,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82103",
   "web": "https://horvatha.edupage.org/",
-  "ziaci": 493
+  "ziaci": 507
  },
  {
   "eduid": "100000285",
@@ -207,7 +222,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82108",
   "web": "https://gmet.edupage.org/",
-  "ziaci": 1033
+  "ziaci": 1087
  },
  {
   "eduid": "100017375",
@@ -222,7 +237,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82109",
   "web": "https://ssnovohradska.edupage.org/",
-  "ziaci": 872
+  "ziaci": 898
  },
  {
   "eduid": "100018910",
@@ -237,7 +252,22 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82102",
   "web": "https://sportschool.edupage.org/",
-  "ziaci": 352
+  "ziaci": 376
+ },
+ {
+  "eduid": "100021208",
+  "kodsko": "057545201",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Bratislavský",
+  "okres": "102",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium EISB",
+  "ulica": "Radničné námestie 4",
+  "miesto": "Bratislava-Ružinov",
+  "psc": "82105",
+  "web": "https://eisbratislava.org/",
+  "ziaci": 32
  },
  {
   "eduid": "100000458",
@@ -251,8 +281,8 @@
   "ulica": "Radničné námestie 4",
   "miesto": "Bratislava-Ružinov",
   "psc": "82105",
-  "web": "https://eisbratislava.edupage.org/",
-  "ziaci": 78
+  "web": "https://eisbratislava.org/",
+  "ziaci": 60
  },
  {
   "eduid": "100000374",
@@ -265,9 +295,9 @@
   "nazov": "Gymnázium Ladislava Novomeského",
   "ulica": "Tomášikova 2",
   "miesto": "Bratislava-Ružinov",
-  "psc": "82729",
+  "psc": "82007",
   "web": "https://glnt.edupage.org/",
-  "ziaci": 614
+  "ziaci": 616
  },
  {
   "eduid": "100000403",
@@ -282,7 +312,7 @@
   "miesto": "Bratislava-Vrakuňa",
   "psc": "82107",
   "web": "https://ssg-bratislava.edupage.org/",
-  "ziaci": 179
+  "ziaci": 172
  },
  {
   "eduid": "100000103",
@@ -297,22 +327,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83101",
   "web": "https://dsbbratislava.edupage.org/",
-  "ziaci": 230
- },
- {
-  "eduid": "100000423",
-  "kodsko": "030858321",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Bratislavský",
-  "okres": "103",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium",
-  "ulica": "Česká 10",
-  "miesto": "Bratislava-Nové Mesto",
-  "psc": "83103",
-  "web": "https://gymnaziumceska.edupage.org/",
-  "ziaci": 477
+  "ziaci": 237
  },
  {
   "eduid": "100019861",
@@ -327,22 +342,22 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83101",
   "web": "https://szskings.edupage.org/",
-  "ziaci": 26
+  "ziaci": 27
  },
  {
-  "eduid": "100000535",
-  "kodsko": "710231156",
+  "eduid": "100000423",
+  "kodsko": "030858321",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Bratislavský",
   "okres": "103",
-  "zriadovatel": "cirkevná",
-  "nazov": "Gymnázium školských bratov, ako organizačná zložka Spojenej školy de La Salle",
-  "ulica": "Čachtická 14",
-  "miesto": "Bratislava-Rača",
-  "psc": "83106",
-  "web": "https://gsbba.edupage.org/",
-  "ziaci": 191
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium",
+  "ulica": "Česká 10",
+  "miesto": "Bratislava-Nové Mesto",
+  "psc": "83103",
+  "web": "https://gymnaziumceska.edupage.org/",
+  "ziaci": 508
  },
  {
   "eduid": "100000548",
@@ -357,7 +372,22 @@
   "miesto": "Bratislava-Rača",
   "psc": "83408",
   "web": "https://ghubeneho.edupage.org/",
-  "ziaci": 467
+  "ziaci": 485
+ },
+ {
+  "eduid": "100000535",
+  "kodsko": "710231156",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Bratislavský",
+  "okres": "103",
+  "zriadovatel": "cirkevná",
+  "nazov": "Gymnázium školských bratov, ako organizačná zložka Spojenej školy de La Salle",
+  "ulica": "Čachtická 14",
+  "miesto": "Bratislava-Rača",
+  "psc": "83106",
+  "web": "https://gsbba.edupage.org/",
+  "ziaci": 199
  },
  {
   "eduid": "100000645",
@@ -372,7 +402,7 @@
   "miesto": "Bratislava-Dúbravka",
   "psc": "84419",
   "web": "https://gymbilba.edupage.org/",
-  "ziaci": 1183
+  "ziaci": 1188
  },
  {
   "eduid": "100000680",
@@ -387,7 +417,7 @@
   "miesto": "Bratislava-Dúbravka",
   "psc": "84101",
   "web": "www.bis.sk",
-  "ziaci": 241
+  "ziaci": 269
  },
  {
   "eduid": "100000717",
@@ -402,7 +432,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84104",
   "web": "https://svfrantisek.edupage.org/",
-  "ziaci": 92
+  "ziaci": 101
  },
  {
   "eduid": "100000568",
@@ -417,7 +447,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84104",
   "web": "https://gymnaziumfelix.edupage.org/",
-  "ziaci": 56
+  "ziaci": 83
  },
  {
   "eduid": "100000727",
@@ -447,7 +477,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84105",
   "web": "www.sgesprit.sk",
-  "ziaci": 24
+  "ziaci": 28
  },
  {
   "eduid": "100000770",
@@ -462,7 +492,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84105",
   "web": "https://tilgnerka.edupage.org/",
-  "ziaci": 380
+  "ziaci": 378
  },
  {
   "eduid": "100000846",
@@ -477,7 +507,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85203",
   "web": "https://einsteinova.edupage.org/",
-  "ziaci": 496
+  "ziaci": 490
  },
  {
   "eduid": "100000855",
@@ -492,7 +522,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://skolasvr.edupage.org/",
-  "ziaci": 330
+  "ziaci": 359
  },
  {
   "eduid": "100000820",
@@ -506,8 +536,8 @@
   "ulica": "Haanova 28",
   "miesto": "Bratislava-Petržalka",
   "psc": "85104",
-  "web": "https://cslewis.edupage.org/",
-  "ziaci": 504
+  "web": "www.bilgym.sk",
+  "ziaci": 503
  },
  {
   "eduid": "100000894",
@@ -522,22 +552,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://kremnickasg.edupage.org/",
-  "ziaci": 956
- },
- {
-  "eduid": "100000905",
-  "kodsko": "042182760",
-  "typ": "gymnázium / športová",
-  "druh": "341",
-  "kraj": "Bratislavský",
-  "okres": "105",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná športová škola",
-  "ulica": "M. C. Sklodowskej 1",
-  "miesto": "Bratislava-Petržalka",
-  "psc": "85101",
-  "web": "https://ssportovasos.edupage.org/",
-  "ziaci": 223
+  "ziaci": 1102
  },
  {
   "eduid": "100018932",
@@ -552,7 +567,22 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://efibgym.edupage.org/",
-  "ziaci": 58
+  "ziaci": 55
+ },
+ {
+  "eduid": "100000905",
+  "kodsko": "042182760",
+  "typ": "gymnázium / športová",
+  "druh": "341",
+  "kraj": "Bratislavský",
+  "okres": "105",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná stredná športová škola",
+  "ulica": "M. C. Sklodowskej 1",
+  "miesto": "Bratislava-Petržalka",
+  "psc": "85101",
+  "web": "https://ssportovasos.edupage.org/",
+  "ziaci": 259
  },
  {
   "eduid": "100018926",
@@ -570,6 +600,21 @@
   "ziaci": 530
  },
  {
+  "eduid": "100018901",
+  "kodsko": "710276290",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Bratislavský",
+  "okres": "105",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium Quality Schools International",
+  "ulica": "Viedenská cesta 3-7",
+  "miesto": "Bratislava-Petržalka",
+  "psc": "85101",
+  "web": "https://qsib.edupage.org/",
+  "ziaci": 86
+ },
+ {
   "eduid": "100000970",
   "kodsko": "017327164",
   "typ": "gymnázium / športová",
@@ -582,7 +627,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://evlyceum.edupage.org/",
-  "ziaci": 449
+  "ziaci": 450
  },
  {
   "eduid": "100000981",
@@ -597,7 +642,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://sgm.edupage.org/",
-  "ziaci": 214
+  "ziaci": 259
  },
  {
   "eduid": "100000986",
@@ -612,7 +657,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "bsu-bratislava.com",
-  "ziaci": 36
+  "ziaci": 44
  },
  {
   "eduid": "100001042",
@@ -627,7 +672,7 @@
   "miesto": "Malacky",
   "psc": "90101",
   "web": "https://gymal.edupage.org/",
-  "ziaci": 485
+  "ziaci": 488
  },
  {
   "eduid": "100001052",
@@ -642,7 +687,7 @@
   "miesto": "Malacky",
   "psc": "90101",
   "web": "https://csmalacky.edupage.org/",
-  "ziaci": 94
+  "ziaci": 95
  },
  {
   "eduid": "100001205",
@@ -657,7 +702,7 @@
   "miesto": "Modra",
   "psc": "90001",
   "web": "https://gymmo.edupage.org/",
-  "ziaci": 334
+  "ziaci": 338
  },
  {
   "eduid": "100001261",
@@ -672,7 +717,7 @@
   "miesto": "Pezinok",
   "psc": "90201",
   "web": "https://gymsenpk.edupage.org/",
-  "ziaci": 468
+  "ziaci": 472
  },
  {
   "eduid": "100001480",
@@ -687,22 +732,7 @@
   "miesto": "Senec",
   "psc": "90301",
   "web": "https://gab.edupage.org/",
-  "ziaci": 431
- },
- {
-  "eduid": "100001611",
-  "kodsko": "045014906",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Trnavský",
-  "okres": "201",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium s vyučovacím jazykom maďarským - Magyar Tanítási Nyelvu Magángimnázium",
-  "ulica": "Hlavná 21",
-  "miesto": "Dunajská Streda",
-  "psc": "92901",
-  "web": "www.mgds.eu",
-  "ziaci": 233
+  "ziaci": 437
  },
  {
   "eduid": "100001630",
@@ -717,7 +747,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92936",
   "web": "https://vagdsz.edupage.org/",
-  "ziaci": 260
+  "ziaci": 252
  },
  {
   "eduid": "100019137",
@@ -732,7 +762,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://dunagro.edupage.org/",
-  "ziaci": 374
+  "ziaci": 390
  },
  {
   "eduid": "100001650",
@@ -747,22 +777,22 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://gymnaziumds.edupage.org/",
-  "ziaci": 247
+  "ziaci": 251
  },
  {
-  "eduid": "100001827",
-  "kodsko": "017050103",
+  "eduid": "100001611",
+  "kodsko": "045014906",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Trnavský",
   "okres": "201",
-  "zriadovatel": "krajská",
-  "nazov": "Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium",
-  "ulica": "Slnečná 2",
-  "miesto": "Šamorín",
-  "psc": "93101",
-  "web": "https://madach.edupage.org/",
-  "ziaci": 202
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium s vyučovacím jazykom maďarským - Magyar Tanítási Nyelvű Magángimnázium",
+  "ulica": "Smetanov háj 286/9",
+  "miesto": "Dunajská Streda",
+  "psc": "92901",
+  "web": "www.mgds.eu",
+  "ziaci": 228
  },
  {
   "eduid": "100020238",
@@ -777,22 +807,22 @@
   "miesto": "Šamorín",
   "psc": "93101",
   "web": "https://gymmrssam.edupage.org/",
-  "ziaci": 247
+  "ziaci": 257
  },
  {
-  "eduid": "100018901",
-  "kodsko": "710276290",
+  "eduid": "100001827",
+  "kodsko": "017050103",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Trnavský",
   "okres": "201",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium Quality Schools International ako organizačná zložka Súkromnej spojenej školy Quality Schools Interna",
-  "ulica": "Záhradnícka 1006/2",
+  "zriadovatel": "krajská",
+  "nazov": "Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium",
+  "ulica": "Slnečná 2",
   "miesto": "Šamorín",
   "psc": "93101",
-  "web": "https://bratislava.qsi.org/",
-  "ziaci": 91
+  "web": "https://madach.edupage.org/",
+  "ziaci": 210
  },
  {
   "eduid": "100001962",
@@ -806,23 +836,8 @@
   "ulica": "Hodská 10",
   "miesto": "Galanta",
   "psc": "92401",
-  "web": "https://www.sbggalanta.sk",
-  "ziaci": 126
- },
- {
-  "eduid": "100001979",
-  "kodsko": "000160156",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Trnavský",
-  "okres": "202",
-  "zriadovatel": "krajská",
-  "nazov": "Gymnázium Zoltána Kodálya s vyučovacím jazykom maďarským - Kodály Zoltán Gimnázium",
-  "ulica": "Štvrť SNP 1004/34",
-  "miesto": "Galanta",
-  "psc": "92401",
-  "web": "http://kzg.edupage.org",
-  "ziaci": 319
+  "web": "www.sbggalanta.sk",
+  "ziaci": 121
  },
  {
   "eduid": "100001978",
@@ -837,7 +852,22 @@
   "miesto": "Galanta",
   "psc": "92401",
   "web": "https://gymmatuskuga.edupage.org/",
-  "ziaci": 336
+  "ziaci": 322
+ },
+ {
+  "eduid": "100001979",
+  "kodsko": "000160156",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Trnavský",
+  "okres": "202",
+  "zriadovatel": "krajská",
+  "nazov": "Gymnázium Zoltána Kodálya s vyučovacím jazykom maďarským - Kodály Zoltán Gimnázium",
+  "ulica": "Štvrť SNP 1004/34",
+  "miesto": "Galanta",
+  "psc": "92401",
+  "web": "https://kzg.edupage.org/",
+  "ziaci": 324
  },
  {
   "eduid": "100002074",
@@ -852,7 +882,7 @@
   "miesto": "Sereď",
   "psc": "92601",
   "web": "https://gymsered.edupage.org/",
-  "ziaci": 226
+  "ziaci": 232
  },
  {
   "eduid": "100002223",
@@ -867,7 +897,7 @@
   "miesto": "Hlohovec",
   "psc": "92001",
   "web": "https://gymhc.edupage.org/",
-  "ziaci": 337
+  "ziaci": 340
  },
  {
   "eduid": "100002395",
@@ -896,8 +926,8 @@
   "ulica": "Beňovského 358/100",
   "miesto": "Vrbové",
   "psc": "92203",
-  "web": "https://gvrbove.sk/",
-  "ziaci": 244
+  "web": "https://gvrbove.sk",
+  "ziaci": 243
  },
  {
   "eduid": "100002575",
@@ -912,7 +942,7 @@
   "miesto": "Senica",
   "psc": "90540",
   "web": "https://sengym.edupage.org/",
-  "ziaci": 437
+  "ziaci": 455
  },
  {
   "eduid": "100002740",
@@ -927,7 +957,7 @@
   "miesto": "Skalica",
   "psc": "90901",
   "web": "https://gymskalica.edupage.org/",
-  "ziaci": 347
+  "ziaci": 357
  },
  {
   "eduid": "100002947",
@@ -942,7 +972,7 @@
   "miesto": "Trnava",
   "psc": "91701",
   "web": "https://gamtt.edupage.org/",
-  "ziaci": 443
+  "ziaci": 450
  },
  {
   "eduid": "100018964",
@@ -957,7 +987,7 @@
   "miesto": "Trnava",
   "psc": "91787",
   "web": "https://gymbott.edupage.org/",
-  "ziaci": 491
+  "ziaci": 525
  },
  {
   "eduid": "100003255",
@@ -972,7 +1002,7 @@
   "miesto": "Trnava",
   "psc": "91702",
   "web": "https://sbgbesst.edupage.org/",
-  "ziaci": 177
+  "ziaci": 184
  },
  {
   "eduid": "100003007",
@@ -987,7 +1017,7 @@
   "miesto": "Trnava",
   "psc": "91701",
   "web": "https://gymholl.edupage.org/",
-  "ziaci": 673
+  "ziaci": 720
  },
  {
   "eduid": "100003338",
@@ -1001,8 +1031,8 @@
   "ulica": "Radlinského 665/2",
   "miesto": "Bánovce nad Bebravou",
   "psc": "95701",
-  "web": "https://gymradbn.edupage.org/",
-  "ziaci": 335
+  "web": "https://www.gjjbn.sk",
+  "ziaci": 334
  },
  {
   "eduid": "100003436",
@@ -1016,8 +1046,8 @@
   "ulica": "Školská 2",
   "miesto": "Dubnica nad Váhom",
   "psc": "01841",
-  "web": "https://gymdb.edupage.org/",
-  "ziaci": 425
+  "web": "https://www.gymdb.sk/",
+  "ziaci": 436
  },
  {
   "eduid": "100017406",
@@ -1032,7 +1062,7 @@
   "miesto": "Nová Dubnica",
   "psc": "01851",
   "web": "https://ssnd.edupage.org/",
-  "ziaci": 190
+  "ziaci": 182
  },
  {
   "eduid": "100003563",
@@ -1047,7 +1077,7 @@
   "miesto": "Myjava",
   "psc": "90701",
   "web": "https://gymy.edupage.org/",
-  "ziaci": 355
+  "ziaci": 359
  },
  {
   "eduid": "100003699",
@@ -1062,7 +1092,7 @@
   "miesto": "Nové Mesto nad Váhom",
   "psc": "91501",
   "web": "https://ssjozefnm.edupage.org/",
-  "ziaci": 75
+  "ziaci": 76
  },
  {
   "eduid": "100003716",
@@ -1076,8 +1106,8 @@
   "ulica": "Športová 41",
   "miesto": "Nové Mesto nad Váhom",
   "psc": "91501",
-  "web": "https://gmrsnm.edupage.org/",
-  "ziaci": 399
+  "web": "https://www.gymnm.sk/",
+  "ziaci": 423
  },
  {
   "eduid": "100003715",
@@ -1092,7 +1122,7 @@
   "miesto": "Nové Mesto nad Váhom",
   "psc": "91501",
   "web": "https://bilgymnmv.edupage.org/",
-  "ziaci": 175
+  "ziaci": 185
  },
  {
   "eduid": "100003813",
@@ -1107,7 +1137,7 @@
   "miesto": "Partizánske",
   "psc": "95801",
   "web": "https://gympart.edupage.org/",
-  "ziaci": 346
+  "ziaci": 371
  },
  {
   "eduid": "100003989",
@@ -1122,7 +1152,7 @@
   "miesto": "Považská Bystrica",
   "psc": "01701",
   "web": "https://gympb.edupage.org/",
-  "ziaci": 484
+  "ziaci": 496
  },
  {
   "eduid": "100017415",
@@ -1136,8 +1166,8 @@
   "ulica": "A. Hlinku 44",
   "miesto": "Prievidza",
   "psc": "97101",
-  "web": "https:piaristi-pd.sk",
-  "ziaci": 446
+  "web": "https://piarist-pd.sk",
+  "ziaci": 456
  },
  {
   "eduid": "100004249",
@@ -1151,8 +1181,8 @@
   "ulica": "Matice slovenskej 16",
   "miesto": "Prievidza",
   "psc": "97101",
-  "web": "www.gympd.sk",
-  "ziaci": 887
+  "web": "https://gympd.edupage.org/",
+  "ziaci": 905
  },
  {
   "eduid": "100004429",
@@ -1167,7 +1197,7 @@
   "miesto": "Púchov",
   "psc": "02015",
   "web": "https://gymnazium-pu.edupage.org/",
-  "ziaci": 385
+  "ziaci": 411
  },
  {
   "eduid": "100004589",
@@ -1197,7 +1227,7 @@
   "miesto": "Trenčín",
   "psc": "91135",
   "web": "https://glstn.edupage.org/",
-  "ziaci": 816
+  "ziaci": 826
  },
  {
   "eduid": "100004682",
@@ -1212,7 +1242,7 @@
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "https://sportgymtn.edupage.org/",
-  "ziaci": 277
+  "ziaci": 278
  },
  {
   "eduid": "100004664",
@@ -1226,8 +1256,8 @@
   "ulica": "Palackého 4",
   "miesto": "Trenčín",
   "psc": "91250",
-  "web": "https://pgjbtn.edupage.org/",
-  "ziaci": 436
+  "web": "https://www3.gtn.sk/",
+  "ziaci": 437
  },
  {
   "eduid": "100004649",
@@ -1242,7 +1272,7 @@
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "https://sgfuturum.edupage.org/",
-  "ziaci": 210
+  "ziaci": 205
  },
  {
   "eduid": "100005416",
@@ -1256,8 +1286,8 @@
   "ulica": "Biskupa Királya 30",
   "miesto": "Komárno",
   "psc": "94501",
-  "web": "https://www.marianum.eu",
-  "ziaci": 78
+  "web": "www.marianum.eu",
+  "ziaci": 80
  },
  {
   "eduid": "100005419",
@@ -1272,7 +1302,7 @@
   "miesto": "Komárno",
   "psc": "94501",
   "web": "https://ghsvjmkn.edupage.org/",
-  "ziaci": 534
+  "ziaci": 544
  },
  {
   "eduid": "100005397",
@@ -1287,7 +1317,7 @@
   "miesto": "Komárno",
   "psc": "94552",
   "web": "https://gljs.edupage.org/",
-  "ziaci": 324
+  "ziaci": 314
  },
  {
   "eduid": "100005503",
@@ -1302,7 +1332,7 @@
   "miesto": "Levice",
   "psc": "93401",
   "web": "https://gavlevice.edupage.org/",
-  "ziaci": 659
+  "ziaci": 669
  },
  {
   "eduid": "100005530",
@@ -1316,8 +1346,8 @@
   "ulica": "Saratovská 87",
   "miesto": "Levice",
   "psc": "93405",
-  "web": "https://zsvle.edupage.org/",
-  "ziaci": 103
+  "web": "www.vincent-levice.com",
+  "ziaci": 107
  },
  {
   "eduid": "100006714",
@@ -1327,12 +1357,12 @@
   "kraj": "Nitriansky",
   "okres": "402",
   "zriadovatel": "obecná",
-  "nazov": "Gymnázium Juraja Szondyho s vyučovacím jazykom maďarským - Szondy György Gimnázium, ako org.zložka Základná škola Lajosa",
-  "ulica": "Mládežnícka 22",
+  "nazov": "Gymnázium Juraja Szondyho s vyučovacím jazykom maďarským - Szondy György Gimnázium, ako org. zložka Základná škola Lajos",
+  "ulica": "Mládežnícka 24",
   "miesto": "Šahy",
   "psc": "93601",
   "web": "https://zspongraczsahy.edupage.org/",
-  "ziaci": 74
+  "ziaci": 71
  },
  {
   "eduid": "100006719",
@@ -1347,7 +1377,7 @@
   "miesto": "Šahy",
   "psc": "93601",
   "web": "https://cogff.edupage.org/",
-  "ziaci": 49
+  "ziaci": 50
  },
  {
   "eduid": "100017430",
@@ -1362,7 +1392,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "gcm.edupage.org",
-  "ziaci": 507
+  "ziaci": 560
  },
  {
   "eduid": "100005770",
@@ -1377,22 +1407,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://gymgol.edupage.org/",
-  "ziaci": 809
- },
- {
-  "eduid": "100005825",
-  "kodsko": "000160253",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Nitriansky",
-  "okres": "403",
-  "zriadovatel": "štátna",
-  "nazov": "Gymnázium",
-  "ulica": "Párovská 1",
-  "miesto": "Nitra",
-  "psc": "95050",
-  "web": "https://gymparnr.edupage.org/",
-  "ziaci": 862
+  "ziaci": 807
  },
  {
   "eduid": "100005820",
@@ -1407,7 +1422,22 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://piarko.sk/",
-  "ziaci": 395
+  "ziaci": 396
+ },
+ {
+  "eduid": "100005825",
+  "kodsko": "000160253",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Nitriansky",
+  "okres": "403",
+  "zriadovatel": "štátna",
+  "nazov": "Gymnázium",
+  "ulica": "Párovská 1",
+  "miesto": "Nitra",
+  "psc": "95050",
+  "web": "https://gymparnr.edupage.org/",
+  "ziaci": 845
  },
  {
   "eduid": "100017432",
@@ -1422,7 +1452,7 @@
   "miesto": "Nitra",
   "psc": "95050",
   "web": "www.spojskolanr.sk",
-  "ziaci": 1026
+  "ziaci": 1065
  },
  {
   "eduid": "100006486",
@@ -1437,7 +1467,7 @@
   "miesto": "Vráble",
   "psc": "95201",
   "web": "https://gymvrable.edupage.org/",
-  "ziaci": 130
+  "ziaci": 143
  },
  {
   "eduid": "100005964",
@@ -1451,8 +1481,8 @@
   "ulica": "Letomostie 3",
   "miesto": "Nové Zámky",
   "psc": "94061",
-  "web": "https://pazmangymnz.edupage.org/",
-  "ziaci": 93
+  "web": "pazmangymnz.edupage.org",
+  "ziaci": 98
  },
  {
   "eduid": "100005929",
@@ -1467,7 +1497,7 @@
   "miesto": "Nové Zámky",
   "psc": "94061",
   "web": "https://gymnz.edupage.org/",
-  "ziaci": 591
+  "ziaci": 581
  },
  {
   "eduid": "100020775",
@@ -1481,8 +1511,8 @@
   "ulica": "Adyho 7",
   "miesto": "Štúrovo",
   "psc": "94301",
-  "web": "https://gmzeliezovce.edupage.org/",
-  "ziaci": 384
+  "web": "https://gymn-sturovo.edupage.org/",
+  "ziaci": 400
  },
  {
   "eduid": "100006822",
@@ -1497,7 +1527,7 @@
   "miesto": "Šurany",
   "psc": "94201",
   "web": "https://gymsu.edupage.org/",
-  "ziaci": 260
+  "ziaci": 266
  },
  {
   "eduid": "100006780",
@@ -1512,7 +1542,7 @@
   "miesto": "Šaľa",
   "psc": "92701",
   "web": "https://gymsala.edupage.org/",
-  "ziaci": 230
+  "ziaci": 249
  },
  {
   "eduid": "100006254",
@@ -1527,7 +1557,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://gymtop.edupage.org/",
-  "ziaci": 535
+  "ziaci": 540
  },
  {
   "eduid": "100006555",
@@ -1542,7 +1572,7 @@
   "miesto": "Zlaté Moravce",
   "psc": "95342",
   "web": "https://gjkzm.edupage.org/",
-  "ziaci": 221
+  "ziaci": 227
  },
  {
   "eduid": "100007023",
@@ -1557,22 +1587,7 @@
   "miesto": "Bytča",
   "psc": "01401",
   "web": "https://gymbytca.edupage.org/",
-  "ziaci": 273
- },
- {
-  "eduid": "100007094",
-  "kodsko": "000160563",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "štátna",
-  "nazov": "Gymnázium Jozefa Miloslava Hurbana",
-  "ulica": "17. novembra 1296",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "www.gymcadca.eu",
-  "ziaci": 767
+  "ziaci": 279
  },
  {
   "eduid": "100020955",
@@ -1587,7 +1602,22 @@
   "miesto": "Turzovka",
   "psc": "02354",
   "web": "https://gturzovka.edupage.org/",
-  "ziaci": 92
+  "ziaci": 84
+ },
+ {
+  "eduid": "100007094",
+  "kodsko": "000160563",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "štátna",
+  "nazov": "Gymnázium Jozefa Miloslava Hurbana",
+  "ulica": "17. novembra 1296",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "www.gymcadca.eu",
+  "ziaci": 768
  },
  {
   "eduid": "100007363",
@@ -1602,7 +1632,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02624",
   "web": "https://gympoh.edupage.org/",
-  "ziaci": 515
+  "ziaci": 528
  },
  {
   "eduid": "100007414",
@@ -1617,7 +1647,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02601",
   "web": "https://zcsradlin.edupage.org/",
-  "ziaci": 38
+  "ziaci": 28
  },
  {
   "eduid": "100020540",
@@ -1631,8 +1661,8 @@
   "ulica": "Hradná 497/23",
   "miesto": "Liptovský Hrádok",
   "psc": "03301",
-  "web": "https://gymnaziumlh.edupage.org/",
-  "ziaci": 126
+  "web": "www.spojenaskolalh.sk",
+  "ziaci": 136
  },
  {
   "eduid": "100007747",
@@ -1647,7 +1677,7 @@
   "miesto": "Liptovský Mikuláš",
   "psc": "03101",
   "web": "https://seslm.edupage.org/",
-  "ziaci": 503
+  "ziaci": 507
  },
  {
   "eduid": "100007754",
@@ -1662,7 +1692,7 @@
   "miesto": "Liptovský Mikuláš",
   "psc": "03136",
   "web": "https://gymlm.edupage.org/",
-  "ziaci": 416
+  "ziaci": 421
  },
  {
   "eduid": "100007976",
@@ -1677,7 +1707,7 @@
   "miesto": "Martin",
   "psc": "03601",
   "web": "https://gymlet.edupage.org/",
-  "ziaci": 405
+  "ziaci": 410
  },
  {
   "eduid": "100008009",
@@ -1692,22 +1722,22 @@
   "miesto": "Martin",
   "psc": "03601",
   "web": "https://essmt.edupage.org/",
-  "ziaci": 266
+  "ziaci": 288
  },
  {
-  "eduid": "100020779",
-  "kodsko": "057041997",
+  "eduid": "100021004",
+  "kodsko": "057292761",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Žilinský",
   "okres": "506",
   "zriadovatel": "krajská",
-  "nazov": "Gymnázium Viliama Paulinyho Tótha a Obchodná akadémia",
+  "nazov": "Gymnázium Viliama Paulinyho - Tótha, Obchodná akadémia a Stredná zdravotnícka škola",
   "ulica": "Malá hora 3",
   "miesto": "Martin",
   "psc": "03601",
-  "web": "https://gymmt.edupage.org/",
-  "ziaci": 786
+  "web": null,
+  "ziaci": 815
  },
  {
   "eduid": "100008117",
@@ -1722,7 +1752,7 @@
   "miesto": "Sučany",
   "psc": "03852",
   "web": "https://gbas.edupage.org/",
-  "ziaci": 482
+  "ziaci": 486
  },
  {
   "eduid": "100008164",
@@ -1737,7 +1767,7 @@
   "miesto": "Vrútky",
   "psc": "03861",
   "web": "https://gymvrutky.edupage.org/",
-  "ziaci": 78
+  "ziaci": 75
  },
  {
   "eduid": "100008264",
@@ -1752,7 +1782,7 @@
   "miesto": "Námestovo",
   "psc": "02901",
   "web": "https://gabna.edupage.org/",
-  "ziaci": 815
+  "ziaci": 823
  },
  {
   "eduid": "100007402",
@@ -1767,7 +1797,7 @@
   "miesto": "Ružomberok",
   "psc": "03401",
   "web": "https://sukromna-skola.edupage.org/",
-  "ziaci": 80
+  "ziaci": 75
  },
  {
   "eduid": "100008544",
@@ -1782,7 +1812,7 @@
   "miesto": "Ružomberok",
   "psc": "03450",
   "web": "https://gsa.edupage.org/",
-  "ziaci": 363
+  "ziaci": 377
  },
  {
   "eduid": "100008573",
@@ -1797,7 +1827,7 @@
   "miesto": "Ružomberok",
   "psc": "03401",
   "web": "https://gymrk.edupage.org/",
-  "ziaci": 360
+  "ziaci": 373
  },
  {
   "eduid": "100008684",
@@ -1812,7 +1842,7 @@
   "miesto": "Turčianske Teplice",
   "psc": "03901",
   "web": "https://gymtut.edupage.org/",
-  "ziaci": 81
+  "ziaci": 80
  },
  {
   "eduid": "100008798",
@@ -1827,7 +1857,7 @@
   "miesto": "Trstená",
   "psc": "02801",
   "web": "https://gmhtrstena.edupage.org/",
-  "ziaci": 504
+  "ziaci": 514
  },
  {
   "eduid": "100020360",
@@ -1842,7 +1872,7 @@
   "miesto": "Rajec",
   "psc": "01501",
   "web": "https://gymrajec.edupage.org/",
-  "ziaci": 94
+  "ziaci": 96
  },
  {
   "eduid": "100009129",
@@ -1857,7 +1887,7 @@
   "miesto": "Žilina",
   "psc": "01180",
   "web": "https://gymza.edupage.org/",
-  "ziaci": 381
+  "ziaci": 400
  },
  {
   "eduid": "100009144",
@@ -1872,7 +1902,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://gsf.edupage.org/",
-  "ziaci": 396
+  "ziaci": 409
  },
  {
   "eduid": "100009191",
@@ -1887,7 +1917,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://sskp.edupage.org/",
-  "ziaci": 164
+  "ziaci": 167
  },
  {
   "eduid": "100009201",
@@ -1917,7 +1947,7 @@
   "miesto": "Žilina",
   "psc": "01008",
   "web": "https://ssrosza.edupage.org/",
-  "ziaci": 319
+  "ziaci": 338
  },
  {
   "eduid": "100009256",
@@ -1932,7 +1962,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://gbza.edupage.org/",
-  "ziaci": 433
+  "ziaci": 434
  },
  {
   "eduid": "100009274",
@@ -1946,8 +1976,8 @@
   "ulica": "Varšavská 1677/1",
   "miesto": "Žilina",
   "psc": "01008",
-  "web": "https://gvarza.edupage.org/",
-  "ziaci": 467
+  "web": "gvarza.sk",
+  "ziaci": 471
  },
  {
   "eduid": "100009276",
@@ -1962,7 +1992,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://gvoza.edupage.org/",
-  "ziaci": 486
+  "ziaci": 489
  },
  {
   "eduid": "100009339",
@@ -1977,7 +2007,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97401",
   "web": "https://kgsm.edupage.org/",
-  "ziaci": 339
+  "ziaci": 362
  },
  {
   "eduid": "100009344",
@@ -1992,7 +2022,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97401",
   "web": "https://gasbb.edupage.org/",
-  "ziaci": 499
+  "ziaci": 507
  },
  {
   "eduid": "100009347",
@@ -2007,7 +2037,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97400",
   "web": "https://gjgt.edupage.org/",
-  "ziaci": 732
+  "ziaci": 742
  },
  {
   "eduid": "100009384",
@@ -2022,7 +2052,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97404",
   "web": "https://gmkbb.sk",
-  "ziaci": 351
+  "ziaci": 365
  },
  {
   "eduid": "100009485",
@@ -2037,7 +2067,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97411",
   "web": "https://sukromnygympel.edupage.org/",
-  "ziaci": 363
+  "ziaci": 373
  },
  {
   "eduid": "100009442",
@@ -2051,8 +2081,8 @@
   "ulica": "Skuteckého 5",
   "miesto": "Banská Bystrica",
   "psc": "97401",
-  "web": "www.egymbb.sk",
-  "ziaci": 329
+  "web": "https://egymbb.edupage.org/",
+  "ziaci": 328
  },
  {
   "eduid": "100009475",
@@ -2067,7 +2097,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97401",
   "web": "https://sgbb.edupage.org/",
-  "ziaci": 472
+  "ziaci": 478
  },
  {
   "eduid": "100009598",
@@ -2082,7 +2112,7 @@
   "miesto": "Banská Štiavnica",
   "psc": "96917",
   "web": "https://gymbs.edupage.org/",
-  "ziaci": 481
+  "ziaci": 499
  },
  {
   "eduid": "100009701",
@@ -2097,7 +2127,7 @@
   "miesto": "Brezno",
   "psc": "97718",
   "web": "https://gymbrezno.edupage.org/",
-  "ziaci": 272
+  "ziaci": 306
  },
  {
   "eduid": "100018797",
@@ -2112,7 +2142,7 @@
   "miesto": "Podbrezová",
   "psc": "97681",
   "web": "https://skolyzp.edupage.org/",
-  "ziaci": 393
+  "ziaci": 398
  },
  {
   "eduid": "100010049",
@@ -2126,8 +2156,8 @@
   "ulica": "Gemerská cesta 1",
   "miesto": "Lučenec",
   "psc": "98401",
-  "web": "www.sslc.sk",
-  "ziaci": 70
+  "web": "https://sgymlc1.edupage.org/",
+  "ziaci": 48
  },
  {
   "eduid": "100020697",
@@ -2142,7 +2172,7 @@
   "miesto": "Lučenec",
   "psc": "98403",
   "web": "https://gbstlc.edupage.org/",
-  "ziaci": 675
+  "ziaci": 684
  },
  {
   "eduid": "100019440",
@@ -2157,7 +2187,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97901",
   "web": "https://tmrg.edupage.org/",
-  "ziaci": 120
+  "ziaci": 119
  },
  {
   "eduid": "100020696",
@@ -2172,7 +2202,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97980",
   "web": "https://gymrs.edupage.org/",
-  "ziaci": 535
+  "ziaci": 557
  },
  {
   "eduid": "100010620",
@@ -2187,7 +2217,7 @@
   "miesto": "Tisovec",
   "psc": "98061",
   "web": "https://egt.edupage.org/",
-  "ziaci": 177
+  "ziaci": 185
  },
  {
   "eduid": "100010896",
@@ -2202,7 +2232,7 @@
   "miesto": "Zvolen",
   "psc": "96049",
   "web": "https://gymzv.edupage.org/",
-  "ziaci": 557
+  "ziaci": 574
  },
  {
   "eduid": "100010918",
@@ -2217,7 +2247,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://phsg.edupage.org/",
-  "ziaci": 25
+  "ziaci": 23
  },
  {
   "eduid": "100011004",
@@ -2232,7 +2262,7 @@
   "miesto": "Nová Baňa",
   "psc": "96801",
   "web": "https://gfsnbana.edupage.org/",
-  "ziaci": 119
+  "ziaci": 117
  },
  {
   "eduid": "100011121",
@@ -2247,7 +2277,7 @@
   "miesto": "Kremnica",
   "psc": "96701",
   "web": "https://sgkca.edupage.org/",
-  "ziaci": 21
+  "ziaci": 29
  },
  {
   "eduid": "100011224",
@@ -2262,7 +2292,7 @@
   "miesto": "Žiar nad Hronom",
   "psc": "96501",
   "web": "https://gymziar.edupage.org/",
-  "ziaci": 410
+  "ziaci": 413
  },
  {
   "eduid": "100011435",
@@ -2277,7 +2307,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://gymlsbj.edupage.org/",
-  "ziaci": 476
+  "ziaci": 477
  },
  {
   "eduid": "100014123",
@@ -2292,7 +2322,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://cigybar.edupage.org/",
-  "ziaci": 110
+  "ziaci": 116
  },
  {
   "eduid": "100011508",
@@ -2307,7 +2337,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://sgbj.edupage.org/",
-  "ziaci": 96
+  "ziaci": 97
  },
  {
   "eduid": "100017486",
@@ -2322,7 +2352,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://ssjh.edupage.org/",
-  "ziaci": 493
+  "ziaci": 488
  },
  {
   "eduid": "100011771",
@@ -2337,7 +2367,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://gymazshe.edupage.org/",
-  "ziaci": 146
+  "ziaci": 128
  },
  {
   "eduid": "100011791",
@@ -2352,7 +2382,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://gaglshe.edupage.org/",
-  "ziaci": 421
+  "ziaci": 423
  },
  {
   "eduid": "100011803",
@@ -2367,22 +2397,22 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://gjzhe.edupage.org/",
-  "ziaci": 236
+  "ziaci": 232
  },
  {
-  "eduid": "100012018",
-  "kodsko": "000160962",
+  "eduid": "100020983",
+  "kodsko": "057418063",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Prešovský",
   "okres": "703",
   "zriadovatel": "krajská",
-  "nazov": "Gymnázium Pavla Országha Hviezdoslava",
+  "nazov": "Gymnázium Pavla Országha Hviezdoslava a Škola umeleckého priemyslu",
   "ulica": "Hviezdoslavova 20",
   "miesto": "Kežmarok",
-  "psc": "06014",
-  "web": "https://gympohkk.edupage.org/",
-  "ziaci": 204
+  "psc": "06001",
+  "web": "https://gpohsupkk.edupage.org/",
+  "ziaci": 393
  },
  {
   "eduid": "100012102",
@@ -2397,7 +2427,7 @@
   "miesto": "Spišská Stará Ves",
   "psc": "06115",
   "web": "https://gssvznamky.edupage.org/",
-  "ziaci": 65
+  "ziaci": 69
  },
  {
   "eduid": "100012223",
@@ -2412,7 +2442,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://gsfalev.edupage.org/",
-  "ziaci": 138
+  "ziaci": 155
  },
  {
   "eduid": "100012238",
@@ -2427,7 +2457,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://gymjfrle.edupage.org/",
-  "ziaci": 210
+  "ziaci": 217
  },
  {
   "eduid": "100019428",
@@ -2441,8 +2471,8 @@
   "ulica": "Duchnovičova 524/117",
   "miesto": "Medzilaborce",
   "psc": "06801",
-  "web": "https://sosaw.edupage.org/",
-  "ziaci": 170
+  "web": "https://sosaw.sk/",
+  "ziaci": 165
  },
  {
   "eduid": "100012408",
@@ -2457,7 +2487,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://gympuo.edupage.org/",
-  "ziaci": 80
+  "ziaci": 82
  },
  {
   "eduid": "100018620",
@@ -2472,7 +2502,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://sportpp.edupage.org/",
-  "ziaci": 215
+  "ziaci": 231
  },
  {
   "eduid": "100012412",
@@ -2487,7 +2517,7 @@
   "miesto": "Poprad",
   "psc": "05819",
   "web": "https://gpdt.edupage.org/",
-  "ziaci": 766
+  "ziaci": 761
  },
  {
   "eduid": "100012434",
@@ -2502,7 +2532,7 @@
   "miesto": "Poprad",
   "psc": "05839",
   "web": "https://gpuk.edupage.org/",
-  "ziaci": 534
+  "ziaci": 555
  },
  {
   "eduid": "100018560",
@@ -2512,12 +2542,12 @@
   "kraj": "Prešovský",
   "okres": "706",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium ako organizačná zložka Spojenej školy",
+  "nazov": "Súkromné gymnázium ako organizačná zložka Súkromnej spojenej školy",
   "ulica": "Rovná 597/15",
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://lifeacademypp.edupage.org/",
-  "ziaci": 121
+  "ziaci": 122
  },
  {
   "eduid": "100018947",
@@ -2532,7 +2562,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://gppgpo.edupage.org/",
-  "ziaci": 102
+  "ziaci": 112
  },
  {
   "eduid": "100012816",
@@ -2547,7 +2577,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://gzsmikpresov.edupage.org/",
-  "ziaci": 221
+  "ziaci": 219
  },
  {
   "eduid": "100012852",
@@ -2561,23 +2591,8 @@
   "ulica": "Konštantínova 2",
   "miesto": "Prešov",
   "psc": "08001",
-  "web": "https://gk2-po.edupage.org/",
-  "ziaci": 892
- },
- {
-  "eduid": "100017505",
-  "kodsko": "037946765",
-  "typ": "gymnázium / športová",
-  "druh": "341",
-  "kraj": "Prešovský",
-  "okres": "707",
-  "zriadovatel": "krajská",
-  "nazov": "Spojená škola",
-  "ulica": "Ľ. Podjavorinskej 22",
-  "miesto": "Prešov",
-  "psc": "08005",
-  "web": "https://spojenask.edupage.org/",
-  "ziaci": 666
+  "web": "https://www.gk2-po.sk/www/",
+  "ziaci": 886
  },
  {
   "eduid": "100012905",
@@ -2592,7 +2607,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://gjar.edupage.org/",
-  "ziaci": 610
+  "ziaci": 603
  },
  {
   "eduid": "100012919",
@@ -2607,7 +2622,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://esspo.edupage.org/",
-  "ziaci": 243
+  "ziaci": 260
  },
  {
   "eduid": "100012952",
@@ -2622,7 +2637,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://gymtspo.edupage.org/",
-  "ziaci": 151
+  "ziaci": 159
  },
  {
   "eduid": "100012959",
@@ -2637,7 +2652,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://ssgelba.edupage.org/",
-  "ziaci": 216
+  "ziaci": 212
  },
  {
   "eduid": "100014475",
@@ -2652,7 +2667,7 @@
   "miesto": "Prešov",
   "psc": "08005",
   "web": "https://sg-presov.edupage.org/",
-  "ziaci": 161
+  "ziaci": 160
  },
  {
   "eduid": "100012985",
@@ -2666,8 +2681,23 @@
   "ulica": "Tarasa Ševčenka 1",
   "miesto": "Prešov",
   "psc": "08001",
-  "web": "https://gymonika.sk",
-  "ziaci": 512
+  "web": "https://gymonika.edupage.org/",
+  "ziaci": 521
+ },
+ {
+  "eduid": "100017505",
+  "kodsko": "037946765",
+  "typ": "gymnázium / športová",
+  "druh": "341",
+  "kraj": "Prešovský",
+  "okres": "707",
+  "zriadovatel": "krajská",
+  "nazov": "Spojená škola",
+  "ulica": "Ľ. Podjavorinskej 22",
+  "miesto": "Prešov",
+  "psc": "08005",
+  "web": "https://spojenask.edupage.org/",
+  "ziaci": 711
  },
  {
   "eduid": "100013185",
@@ -2682,7 +2712,7 @@
   "miesto": "Lipany",
   "psc": "08271",
   "web": "https://gymlipany.edupage.org/",
-  "ziaci": 305
+  "ziaci": 317
  },
  {
   "eduid": "100013251",
@@ -2697,7 +2727,7 @@
   "miesto": "Sabinov",
   "psc": "08301",
   "web": "https://gymkosb.edupage.org/",
-  "ziaci": 91
+  "ziaci": 92
  },
  {
   "eduid": "100013374",
@@ -2712,7 +2742,7 @@
   "miesto": "Snina",
   "psc": "06901",
   "web": "https://gymsnina.edupage.org/",
-  "ziaci": 166
+  "ziaci": 168
  },
  {
   "eduid": "100013376",
@@ -2727,7 +2757,7 @@
   "miesto": "Snina",
   "psc": "06901",
   "web": "https://csssnina.edupage.org/",
-  "ziaci": 254
+  "ziaci": 257
  },
  {
   "eduid": "100013509",
@@ -2742,7 +2772,7 @@
   "miesto": "Stará Ľubovňa",
   "psc": "06401",
   "web": "https://gymntvsl.edupage.org/",
-  "ziaci": 346
+  "ziaci": 341
  },
  {
   "eduid": "100020357",
@@ -2757,7 +2787,7 @@
   "miesto": "Stará Ľubovňa",
   "psc": "06401",
   "web": "https://cirkevnasl.edupage.org/",
-  "ziaci": 214
+  "ziaci": 208
  },
  {
   "eduid": "100013644",
@@ -2772,7 +2802,7 @@
   "miesto": "Stropkov",
   "psc": "09101",
   "web": "https://gymstrop.edupage.org/",
-  "ziaci": 150
+  "ziaci": 160
  },
  {
   "eduid": "100018817",
@@ -2787,22 +2817,22 @@
   "miesto": "Giraltovce",
   "psc": "08701",
   "web": "https://gymgir.edupage.org/",
-  "ziaci": 83
+  "ziaci": 91
  },
  {
   "eduid": "100013776",
-  "kodsko": "000161233",
+  "kodsko": "710299648",
   "typ": "gymnázium / športová",
   "druh": "321",
   "kraj": "Prešovský",
   "okres": "712",
   "zriadovatel": "krajská",
-  "nazov": "Gymnázium duklianskych hrdinov",
-  "ulica": "Komenského 16",
+  "nazov": "Gymnázium duklianskych hrdinov - organizačná zložka",
+  "ulica": "Centrálna 464",
   "miesto": "Svidník",
   "psc": "08901",
   "web": "https://gdh.edupage.org/",
-  "ziaci": 144
+  "ziaci": 137
  },
  {
   "eduid": "100014041",
@@ -2816,8 +2846,8 @@
   "ulica": "Dr. C. Daxnera 88/3",
   "miesto": "Vranov nad Topľou",
   "psc": "09380",
-  "web": "https://gcd.edupage.org/",
-  "ziaci": 356
+  "web": "www.gcd.sk",
+  "ziaci": 352
  },
  {
   "eduid": "100014083",
@@ -2832,7 +2862,7 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09301",
   "web": "https://cssvranov.edupage.org/",
-  "ziaci": 67
+  "ziaci": 52
  },
  {
   "eduid": "100014623",
@@ -2862,7 +2892,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://kovacska.edupage.org/",
-  "ziaci": 188
+  "ziaci": 190
  },
  {
   "eduid": "100014689",
@@ -2877,22 +2907,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04174",
   "web": "https://marai.edupage.org/",
-  "ziaci": 119
- },
- {
-  "eduid": "100004802",
-  "kodsko": "042407362",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Košický",
-  "okres": "802",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium FUTURUM",
-  "ulica": "Moyzesova 5",
-  "miesto": "Košice-Staré Mesto",
-  "psc": "04001",
-  "web": "https://sgfuturumke.edupage.org/",
-  "ziaci": 224
+  "ziaci": 120
  },
  {
   "eduid": "100014710",
@@ -2907,7 +2922,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04224",
   "web": "https://gmrske.edupage.org/",
-  "ziaci": 482
+  "ziaci": 515
  },
  {
   "eduid": "100014722",
@@ -2922,37 +2937,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04252",
   "web": "https://www.gympos.sk",
-  "ziaci": 502
- },
- {
-  "eduid": "100014729",
-  "kodsko": "031305288",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Košický",
-  "okres": "802",
-  "zriadovatel": "cirkevná",
-  "nazov": "Evanjelické gymnázium Jana Amosa Komenského",
-  "ulica": "Škultétyho 10",
-  "miesto": "Košice-Staré Mesto",
-  "psc": "04001",
-  "web": "https://egjak.com",
-  "ziaci": 495
- },
- {
-  "eduid": "100014731",
-  "kodsko": "000160989",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Košický",
-  "okres": "802",
-  "zriadovatel": "krajská",
-  "nazov": "Gymnázium",
-  "ulica": "Šrobárova 1",
-  "miesto": "Košice-Staré Mesto",
-  "psc": "04223",
-  "web": "https://srobarka.edupage.org/",
-  "ziaci": 655
+  "ziaci": 504
  },
  {
   "eduid": "100014745",
@@ -2967,7 +2952,52 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://gta.edupage.org/",
-  "ziaci": 398
+  "ziaci": 413
+ },
+ {
+  "eduid": "100014729",
+  "kodsko": "031305288",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Košický",
+  "okres": "802",
+  "zriadovatel": "cirkevná",
+  "nazov": "Evanjelické gymnázium Jana Amosa Komenského",
+  "ulica": "Škultétyho 10",
+  "miesto": "Košice-Staré Mesto",
+  "psc": "04001",
+  "web": "https://egjak.sk",
+  "ziaci": 492
+ },
+ {
+  "eduid": "100014731",
+  "kodsko": "000160989",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Košický",
+  "okres": "802",
+  "zriadovatel": "krajská",
+  "nazov": "Gymnázium",
+  "ulica": "Šrobárova 1",
+  "miesto": "Košice-Staré Mesto",
+  "psc": "04223",
+  "web": "https://srobarka.edupage.org/",
+  "ziaci": 690
+ },
+ {
+  "eduid": "100004802",
+  "kodsko": "042407362",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Košický",
+  "okres": "802",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromné gymnázium FUTURUM",
+  "ulica": "Štúrova 1391/21",
+  "miesto": "Košice-Staré Mesto",
+  "psc": "04001",
+  "web": "https://sgfuturumke.edupage.org/",
+  "ziaci": 210
  },
  {
   "eduid": "100014783",
@@ -2981,8 +3011,8 @@
   "ulica": "Čordákova 50",
   "miesto": "Košice-Sídlisko KVP",
   "psc": "04023",
-  "web": "gkmke.sk",
-  "ziaci": 90
+  "web": "https://gkm.edupage.org/",
+  "ziaci": 98
  },
  {
   "eduid": "100014838",
@@ -2996,8 +3026,8 @@
   "ulica": "Katkin park 2",
   "miesto": "Košice-Západ",
   "psc": "04011",
-  "web": "https://sgcr.edupage.org/",
-  "ziaci": 191
+  "web": "www.sgcr.sk",
+  "ziaci": 194
  },
  {
   "eduid": "100014886",
@@ -3012,7 +3042,7 @@
   "miesto": "Košice-Západ",
   "psc": "04011",
   "web": "https://gt12.edupage.org/",
-  "ziaci": 589
+  "ziaci": 595
  },
  {
   "eduid": "100014891",
@@ -3026,8 +3056,8 @@
   "ulica": "Trieda SNP 104",
   "miesto": "Košice-Západ",
   "psc": "04011",
-  "web": "https://sportgymke.edupage.org/",
-  "ziaci": 394
+  "web": "https://ssske.sk",
+  "ziaci": 406
  },
  {
   "eduid": "100014912",
@@ -3042,7 +3072,7 @@
   "miesto": "Košice-Dargovských hrdino",
   "psc": "04022",
   "web": "https://gymes.edupage.org/",
-  "ziaci": 467
+  "ziaci": 488
  },
  {
   "eduid": "100020690",
@@ -3057,7 +3087,7 @@
   "miesto": "Košice-Košická Nová Ves",
   "psc": "04014",
   "web": "https://www.keis.sk",
-  "ziaci": 11
+  "ziaci": 12
  },
  {
   "eduid": "100014964",
@@ -3072,7 +3102,7 @@
   "miesto": "Košice-Juh",
   "psc": "04149",
   "web": "https://gymalke.edupage.org/",
-  "ziaci": 484
+  "ziaci": 512
  },
  {
   "eduid": "100015015",
@@ -3086,8 +3116,8 @@
   "ulica": "Užhorodská 39",
   "miesto": "Košice-Juh",
   "psc": "04011",
-  "web": "https://sssske.edupage.org/",
-  "ziaci": 146
+  "web": "https://sssske.sk/",
+  "ziaci": 156
  },
  {
   "eduid": "100015039",
@@ -3102,7 +3132,7 @@
   "miesto": "Košice-Nad jazerom",
   "psc": "04012",
   "web": "https://gymbosak.edupage.org/",
-  "ziaci": 167
+  "ziaci": 169
  },
  {
   "eduid": "100015071",
@@ -3117,7 +3147,7 @@
   "miesto": "Košice-Vyšné Opátske",
   "psc": "04001",
   "web": "https://gymopatke.edupage.org/",
-  "ziaci": 454
+  "ziaci": 464
  },
  {
   "eduid": "100017312",
@@ -3132,22 +3162,7 @@
   "miesto": "Moldava nad Bodvou",
   "psc": "04501",
   "web": "https://salkahazi-sara.edupage.org/",
-  "ziaci": 34
- },
- {
-  "eduid": "100015539",
-  "kodsko": "017151341",
-  "typ": "gymnázium / športová",
-  "druh": "321",
-  "kraj": "Košický",
-  "okres": "807",
-  "zriadovatel": "krajská",
-  "nazov": "Gymnázium",
-  "ulica": "Ľ. Štúra 26",
-  "miesto": "Michalovce",
-  "psc": "07101",
-  "web": "https://gymmi.edupage.org/",
-  "ziaci": 390
+  "ziaci": 19
  },
  {
   "eduid": "100015543",
@@ -3162,7 +3177,22 @@
   "miesto": "Michalovce",
   "psc": "07179",
   "web": "https://gphmi.edupage.org/",
-  "ziaci": 633
+  "ziaci": 654
+ },
+ {
+  "eduid": "100015539",
+  "kodsko": "017151341",
+  "typ": "gymnázium / športová",
+  "druh": "321",
+  "kraj": "Košický",
+  "okres": "807",
+  "zriadovatel": "krajská",
+  "nazov": "Gymnázium",
+  "ulica": "Ľ. Štúra 26",
+  "miesto": "Michalovce",
+  "psc": "07101",
+  "web": "https://gymmi.edupage.org/",
+  "ziaci": 389
  },
  {
   "eduid": "100015903",
@@ -3176,8 +3206,8 @@
   "ulica": "Akademika Hronca 1",
   "miesto": "Rožňava",
   "psc": "04801",
-  "web": "https://gymrv.edupage.org/",
-  "ziaci": 446
+  "web": "https://gymrv.edupage.org",
+  "ziaci": 445
  },
  {
   "eduid": "100020736",
@@ -3192,7 +3222,7 @@
   "miesto": "Sobrance",
   "psc": "07301",
   "web": "https://sossobrance.edupage.org/",
-  "ziaci": 427
+  "ziaci": 435
  },
  {
   "eduid": "100016216",
@@ -3207,7 +3237,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://javorka.edupage.org/",
-  "ziaci": 337
+  "ziaci": 325
  },
  {
   "eduid": "100016250",
@@ -3222,7 +3252,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://cgymmisikasnv.edupage.org/",
-  "ziaci": 87
+  "ziaci": 95
  },
  {
   "eduid": "100016264",
@@ -3237,7 +3267,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://gymsnv.edupage.org/",
-  "ziaci": 359
+  "ziaci": 360
  },
  {
   "eduid": "100016393",
@@ -3252,7 +3282,7 @@
   "miesto": "Kráľovský Chlmec",
   "psc": "07701",
   "web": "https://gymkch.edupage.org/",
-  "ziaci": 387
+  "ziaci": 405
  },
  {
   "eduid": "100017546",
@@ -3267,7 +3297,7 @@
   "miesto": "Sečovce",
   "psc": "07801",
   "web": "https://gdusecovce.edupage.org/",
-  "ziaci": 820
+  "ziaci": 856
  },
  {
   "eduid": "100020737",
@@ -3282,7 +3312,7 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://go32tv.edupage.org/",
-  "ziaci": 276
+  "ziaci": 286
  },
  {
   "eduid": "100016557",
@@ -3297,7 +3327,7 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://cgymtv.edupage.org/",
-  "ziaci": 155
+  "ziaci": 167
  },
  {
   "eduid": "100000035",
@@ -3312,7 +3342,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81104",
   "web": "https://tankonba.edupage.org/",
-  "ziaci": 160
+  "ziaci": 166
  },
  {
   "eduid": "100000136",
@@ -3327,7 +3357,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81106",
   "web": "https://konzervatoriumba.edupage.org/",
-  "ziaci": 483
+  "ziaci": 477
  },
  {
   "eduid": "100000629",
@@ -3357,7 +3387,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85106",
   "web": "https://ckba.edupage.org/",
-  "ziaci": 172
+  "ziaci": 176
  },
  {
   "eduid": "100002946",
@@ -3372,7 +3402,7 @@
   "miesto": "Trnava",
   "psc": "91701",
   "web": "https://stkdn.edupage.org/",
-  "ziaci": 52
+  "ziaci": 59
  },
  {
   "eduid": "100005778",
@@ -3387,7 +3417,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://konzervatoriumnitra.edupage.org/",
-  "ziaci": 181
+  "ziaci": 171
  },
  {
   "eduid": "100006256",
@@ -3402,7 +3432,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://skdk-to.edupage.org/",
-  "ziaci": 257
+  "ziaci": 220
  },
  {
   "eduid": "100007691",
@@ -3417,7 +3447,7 @@
   "miesto": "Liptovský Hrádok",
   "psc": "03301",
   "web": "https://stklh.edupage.org/",
-  "ziaci": 52
+  "ziaci": 48
  },
  {
   "eduid": "100009145",
@@ -3431,8 +3461,8 @@
   "ulica": "J. M. Hurbana 48",
   "miesto": "Žilina",
   "psc": "01001",
-  "web": "https://konza.edupage.org/",
-  "ziaci": 170
+  "web": "www.konza.sk",
+  "ziaci": 157
  },
  {
   "eduid": "100009439",
@@ -3462,7 +3492,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97901",
   "web": "https://shdkrs.edupage.org/",
-  "ziaci": 76
+  "ziaci": 77
  },
  {
   "eduid": "100010919",
@@ -3477,7 +3507,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://phsk.edupage.org/",
-  "ziaci": 72
+  "ziaci": 81
  },
  {
   "eduid": "100006906",
@@ -3491,8 +3521,8 @@
   "ulica": "M. Benku 7",
   "miesto": "Prešov",
   "psc": "08001",
-  "web": "https://www.skpo.sk/",
-  "ziaci": 199
+  "web": "www.skpo.sk",
+  "ziaci": 213
  },
  {
   "eduid": "100020729",
@@ -3507,7 +3537,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://konke.edupage.org/",
-  "ziaci": 495
+  "ziaci": 426
  },
  {
   "eduid": "100014685",
@@ -3522,7 +3552,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://skke.edupage.org/",
-  "ziaci": 71
+  "ziaci": 70
  },
  {
   "eduid": "100014996",
@@ -3537,7 +3567,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://shdkke.edupage.org/",
-  "ziaci": 154
+  "ziaci": 152
  },
  {
   "eduid": "100000027",
@@ -3552,7 +3582,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81475",
   "web": "https://fajnorka.edupage.org/",
-  "ziaci": 383
+  "ziaci": 427
  },
  {
   "eduid": "100000148",
@@ -3567,7 +3597,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81107",
   "web": "https://soufrasba.edupage.org/",
-  "ziaci": 239
+  "ziaci": 240
  },
  {
   "eduid": "100000160",
@@ -3582,22 +3612,7 @@
   "miesto": "Bratislava-Staré Mesto",
   "psc": "81103",
   "web": "https://spsezoska.edupage.org/",
-  "ziaci": 533
- },
- {
-  "eduid": "100000170",
-  "kodsko": "030795290",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Bratislavský",
-  "okres": "102",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola - Gastroškola",
-  "ulica": "Bieloruská 1",
-  "miesto": "Bratislava-Podunajské Bis",
-  "psc": "82106",
-  "web": "https://gastroskola.edupage.org/",
-  "ziaci": 164
+  "ziaci": 523
  },
  {
   "eduid": "100000171",
@@ -3612,7 +3627,22 @@
   "miesto": "Bratislava-Podunajské Bis",
   "psc": "82106",
   "web": "https://ssospedagogba.edupage.org/",
-  "ziaci": 495
+  "ziaci": 426
+ },
+ {
+  "eduid": "100000170",
+  "kodsko": "030795290",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Bratislavský",
+  "okres": "102",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná stredná odborná škola - Gastroškola",
+  "ulica": "Bieloruská 1",
+  "miesto": "Bratislava-Podunajské Bis",
+  "psc": "82106",
+  "web": "www.gastroskola.sk",
+  "ziaci": 145
  },
  {
   "eduid": "100020248",
@@ -3626,8 +3656,8 @@
   "ulica": "Biskupická 21",
   "miesto": "Bratislava-Podunajské Bis",
   "psc": "82106",
-  "web": "https://skyro.ai",
-  "ziaci": 106
+  "web": "https://skyro.edupage.org/",
+  "ziaci": 182
  },
  {
   "eduid": "100000183",
@@ -3642,7 +3672,7 @@
   "miesto": "Bratislava-Podunajské Bis",
   "psc": "82107",
   "web": "www.dudva.sk",
-  "ziaci": 80
+  "ziaci": 98
  },
  {
   "eduid": "100000233",
@@ -3657,7 +3687,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82664",
   "web": "https://stav-geo.edupage.org/",
-  "ziaci": 430
+  "ziaci": 468
  },
  {
   "eduid": "100000235",
@@ -3672,7 +3702,22 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82601",
   "web": "https://ssosexnarova.edupage.org/",
-  "ziaci": 424
+  "ziaci": 430
+ },
+ {
+  "eduid": "100000257",
+  "kodsko": "042128790",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Bratislavský",
+  "okres": "102",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola technológií a remesiel",
+  "ulica": "Ivanská cesta 21",
+  "miesto": "Bratislava-Ružinov",
+  "psc": "82375",
+  "web": "https://sousk.edupage.org/, https://sostar.sk/",
+  "ziaci": 829
  },
  {
   "eduid": "100000255",
@@ -3690,19 +3735,19 @@
   "ziaci": 373
  },
  {
-  "eduid": "100000257",
-  "kodsko": "042128790",
+  "eduid": "100000347",
+  "kodsko": "031797920",
   "typ": "odborná",
   "druh": "410",
   "kraj": "Bratislavský",
   "okres": "102",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola technológií a remesiel",
-  "ulica": "Ivanská cesta 21",
+  "nazov": "Stredná odborná škola dopravná",
+  "ulica": "Kvačalova 20",
   "miesto": "Bratislava-Ružinov",
-  "psc": "82375",
-  "web": "https://sousk.edupage.org/",
-  "ziaci": 616
+  "psc": "82108",
+  "web": "https://sosdba.edupage.org/",
+  "ziaci": 517
  },
  {
   "eduid": "100000276",
@@ -3717,22 +3762,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82108",
   "web": "https://spsdkvacalova.edupage.org/",
-  "ziaci": 352
- },
- {
-  "eduid": "100000347",
-  "kodsko": "031797920",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Bratislavský",
-  "okres": "102",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola dopravná",
-  "ulica": "Kvačalova 20",
-  "miesto": "Bratislava-Ružinov",
-  "psc": "82108",
-  "web": "https://sosdba.edupage.org/",
-  "ziaci": 498
+  "ziaci": 355
  },
  {
   "eduid": "100000305",
@@ -3747,7 +3777,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82007",
   "web": "https://oanba.edupage.org/",
-  "ziaci": 366
+  "ziaci": 367
  },
  {
   "eduid": "100000342",
@@ -3762,7 +3792,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82109",
   "web": "https://sossklenarova.edupage.org/",
-  "ziaci": 554
+  "ziaci": 591
  },
  {
   "eduid": "100000346",
@@ -3777,7 +3807,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82489",
   "web": "https://scenickevytvarnictvo.edupage.org/",
-  "ziaci": 403
+  "ziaci": 626
  },
  {
   "eduid": "100000363",
@@ -3792,22 +3822,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82108",
   "web": "https://beautycare.edupage.org/",
-  "ziaci": 555
- },
- {
-  "eduid": "100020654",
-  "kodsko": "056901054",
-  "typ": "odborná",
-  "druh": "473",
-  "kraj": "Bratislavský",
-  "okres": "102",
-  "zriadovatel": "krajská",
-  "nazov": "Škola umeleckého priemyslu",
-  "ulica": "Tokajícka 24",
-  "miesto": "Bratislava-Ružinov",
-  "psc": "82103",
-  "web": "https://tokajicka.edupage.org/",
-  "ziaci": 288
+  "ziaci": 552
  },
  {
   "eduid": "100000381",
@@ -3822,7 +3837,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82107",
   "web": "https://chemiraba.edupage.org/",
-  "ziaci": 423
+  "ziaci": 484
  },
  {
   "eduid": "100000388",
@@ -3837,7 +3852,7 @@
   "miesto": "Bratislava-Ružinov",
   "psc": "82108",
   "web": "https://szsbaza.edupage.org/",
-  "ziaci": 642
+  "ziaci": 681
  },
  {
   "eduid": "100000471",
@@ -3852,7 +3867,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83102",
   "web": "https://hamikoviniho.edupage.org/",
-  "ziaci": 620
+  "ziaci": 625
  },
  {
   "eduid": "100000498",
@@ -3867,7 +3882,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83102",
   "web": "https://skolahost.edupage.org/",
-  "ziaci": 176
+  "ziaci": 204
  },
  {
   "eduid": "100000486",
@@ -3882,7 +3897,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83102",
   "web": "https://sosracianska105.edupage.org/",
-  "ziaci": 388
+  "ziaci": 446
  },
  {
   "eduid": "100000488",
@@ -3897,7 +3912,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83102",
   "web": "https://oarba.edupage.org/",
-  "ziaci": 476
+  "ziaci": 482
  },
  {
   "eduid": "100000544",
@@ -3927,7 +3942,7 @@
   "miesto": "Bratislava-Rača",
   "psc": "83414",
   "web": "https://sosmis.edupage.org/",
-  "ziaci": 349
+  "ziaci": 358
  },
  {
   "eduid": "100000490",
@@ -3942,7 +3957,7 @@
   "miesto": "Bratislava-Rača",
   "psc": "83526",
   "web": "https://polygraficka.edupage.org/",
-  "ziaci": 420
+  "ziaci": 437
  },
  {
   "eduid": "100000613",
@@ -3957,7 +3972,7 @@
   "miesto": "Bratislava-Devínska Nová",
   "psc": "84306",
   "web": "https://sosaba.edupage.org/",
-  "ziaci": 475
+  "ziaci": 539
  },
  {
   "eduid": "100000648",
@@ -3971,8 +3986,8 @@
   "ulica": "Bullova 2",
   "miesto": "Bratislava-Dúbravka",
   "psc": "84011",
-  "web": "https://psabuba.sk/",
-  "ziaci": 551
+  "web": "https://pasaba.edupage.org/",
+  "ziaci": 568
  },
  {
   "eduid": "100000669",
@@ -3987,7 +4002,7 @@
   "miesto": "Bratislava-Dúbravka",
   "psc": "84102",
   "web": "https://spseadlerka.edupage.org/",
-  "ziaci": 566
+  "ziaci": 547
  },
  {
   "eduid": "100000650",
@@ -4002,7 +4017,7 @@
   "miesto": "Bratislava-Dúbravka",
   "psc": "84420",
   "web": "https://veterinarnaskola.edupage.org/",
-  "ziaci": 106
+  "ziaci": 109
  },
  {
   "eduid": "100000711",
@@ -4017,7 +4032,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84532",
   "web": "https://suvba.edupage.org/",
-  "ziaci": 388
+  "ziaci": 409
  },
  {
   "eduid": "100000338",
@@ -4032,7 +4047,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84104",
   "web": "https://paneuropasa.sk/",
-  "ziaci": 263
+  "ziaci": 247
  },
  {
   "eduid": "100000844",
@@ -4047,7 +4062,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85102",
   "web": "https://oadudova.edupage.org/",
-  "ziaci": 602
+  "ziaci": 592
  },
  {
   "eduid": "100000848",
@@ -4062,7 +4077,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://farskehozssp.edupage.org/",
-  "ziaci": 640
+  "ziaci": 678
  },
  {
   "eduid": "100019525",
@@ -4077,22 +4092,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85104",
   "web": "https://lyceum.edupage.org/",
-  "ziaci": 204
- },
- {
-  "eduid": "100000870",
-  "kodsko": "017327661",
-  "typ": "odborná",
-  "druh": "416",
-  "kraj": "Bratislavský",
-  "okres": "105",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná priemyselná škola elektrotechnická",
-  "ulica": "Hálova 16",
-  "miesto": "Bratislava-Petržalka",
-  "psc": "85101",
-  "web": "https://spsehalova.edupage.org/",
-  "ziaci": 547
+  "ziaci": 207
  },
  {
   "eduid": "100000880",
@@ -4107,7 +4107,22 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85102",
   "web": "https://oaikba.edupage.org/",
-  "ziaci": 523
+  "ziaci": 550
+ },
+ {
+  "eduid": "100000870",
+  "kodsko": "017327661",
+  "typ": "odborná",
+  "druh": "416",
+  "kraj": "Bratislavský",
+  "okres": "105",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná priemyselná škola elektrotechnická",
+  "ulica": "Hálova 16",
+  "miesto": "Bratislava-Petržalka",
+  "psc": "85101",
+  "web": "https://spsehalova.sk/",
+  "ziaci": 580
  },
  {
   "eduid": "100000898",
@@ -4122,7 +4137,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85103",
   "web": "www.jss.sk",
-  "ziaci": 47
+  "ziaci": 56
  },
  {
   "eduid": "100000891",
@@ -4137,7 +4152,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://kremnickasoa.edupage.org/",
-  "ziaci": 527
+  "ziaci": 582
  },
  {
   "eduid": "100000937",
@@ -4152,7 +4167,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85105",
   "web": "https://szsba.edupage.org/",
-  "ziaci": 796
+  "ziaci": 854
  },
  {
   "eduid": "100000967",
@@ -4167,22 +4182,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://ssuat.edupage.org/",
-  "ziaci": 310
- },
- {
-  "eduid": "100000975",
-  "kodsko": "017050332",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Bratislavský",
-  "okres": "105",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola technická",
-  "ulica": "Vranovská 4",
-  "miesto": "Bratislava-Petržalka",
-  "psc": "85102",
-  "web": "www.sosvranovska.sk",
-  "ziaci": 236
+  "ziaci": 299
  },
  {
   "eduid": "100000972",
@@ -4197,7 +4197,7 @@
   "miesto": "Bratislava-Petržalka",
   "psc": "85101",
   "web": "https://ssosoom.edupage.org/",
-  "ziaci": 405
+  "ziaci": 430
  },
  {
   "eduid": "100001204",
@@ -4212,7 +4212,7 @@
   "miesto": "Modra",
   "psc": "90001",
   "web": "https://svosmo.edupage.org/",
-  "ziaci": 157
+  "ziaci": 162
  },
  {
   "eduid": "100001212",
@@ -4227,7 +4227,7 @@
   "miesto": "Modra",
   "psc": "90001",
   "web": "https://pakamodra.edupage.org/",
-  "ziaci": 440
+  "ziaci": 424
  },
  {
   "eduid": "100020241",
@@ -4242,7 +4242,7 @@
   "miesto": "Pezinok",
   "psc": "90201",
   "web": "https://oapk.edupage.org/",
-  "ziaci": 335
+  "ziaci": 374
  },
  {
   "eduid": "100017393",
@@ -4257,7 +4257,7 @@
   "miesto": "Ivanka pri Dunaji",
   "psc": "90028",
   "web": "https://sosivanka.edupage.org/",
-  "ziaci": 1017
+  "ziaci": 1081
  },
  {
   "eduid": "100001473",
@@ -4272,7 +4272,7 @@
   "miesto": "Senec",
   "psc": "90301",
   "web": "https://sossenec.edupage.org/",
-  "ziaci": 263
+  "ziaci": 301
  },
  {
   "eduid": "100020655",
@@ -4287,7 +4287,7 @@
   "miesto": "Senec",
   "psc": "90301",
   "web": "https://sosepvjmsc.edupage.org/",
-  "ziaci": 177
+  "ziaci": 170
  },
  {
   "eduid": "100019122",
@@ -4302,7 +4302,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://sosds.edupage.org/",
-  "ziaci": 751
+  "ziaci": 771
  },
  {
   "eduid": "100018491",
@@ -4317,7 +4317,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://ssosadventim.edupage.org/",
-  "ziaci": 186
+  "ziaci": 191
  },
  {
   "eduid": "100001627",
@@ -4327,7 +4327,7 @@
   "kraj": "Trnavský",
   "okres": "201",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola technická - Múszaki Szakközépiskola",
+  "nazov": "Stredná odborná škola technická - Műszaki Szakközépiskola",
   "ulica": "Kračanská cesta 1240/36",
   "miesto": "Dunajská Streda",
   "psc": "92901",
@@ -4347,7 +4347,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://ssossvjm.edupage.org/",
-  "ziaci": 426
+  "ziaci": 444
  },
  {
   "eduid": "100001661",
@@ -4362,37 +4362,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://szsds.edupage.org/",
-  "ziaci": 231
- },
- {
-  "eduid": "100001841",
-  "kodsko": "000686476",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Trnavský",
-  "okres": "201",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola SD Jednota",
-  "ulica": "Vinohradská 48",
-  "miesto": "Šamorín",
-  "psc": "93101",
-  "web": "https://hasossamorin.edupage.org/",
-  "ziaci": 144
- },
- {
-  "eduid": "100001842",
-  "kodsko": "036082040",
-  "typ": "odborná",
-  "druh": "452",
-  "kraj": "Trnavský",
-  "okres": "201",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná hotelová akadémia SD Jednota",
-  "ulica": "Vinohradská 48",
-  "miesto": "Šamorín",
-  "psc": "93101",
-  "web": "https://hasamorin.edupage.org/",
-  "ziaci": 64
+  "ziaci": 244
  },
  {
   "eduid": "100001877",
@@ -4407,7 +4377,37 @@
   "miesto": "Veľký Meder",
   "psc": "93201",
   "web": "https://oavm.edupage.org/",
-  "ziaci": 205
+  "ziaci": 209
+ },
+ {
+  "eduid": "100001841",
+  "kodsko": "000686476",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Trnavský",
+  "okres": "201",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná stredná odborná škola SD Jednota",
+  "ulica": "Vinohradská 48",
+  "miesto": "Šamorín",
+  "psc": "93101",
+  "web": "https://hasossamorin.edupage.org/",
+  "ziaci": 167
+ },
+ {
+  "eduid": "100001842",
+  "kodsko": "036082040",
+  "typ": "odborná",
+  "druh": "452",
+  "kraj": "Trnavský",
+  "okres": "201",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná hotelová akadémia SD Jednota",
+  "ulica": "Vinohradská 48",
+  "miesto": "Šamorín",
+  "psc": "93101",
+  "web": "https://hasamorin.edupage.org/",
+  "ziaci": 69
  },
  {
   "eduid": "100001957",
@@ -4422,7 +4422,7 @@
   "miesto": "Galanta",
   "psc": "92434",
   "web": "https://sostechga.edupage.org/",
-  "ziaci": 348
+  "ziaci": 311
  },
  {
   "eduid": "100001990",
@@ -4437,7 +4437,7 @@
   "miesto": "Galanta",
   "psc": "92447",
   "web": "https://sosoasga.edupage.org/",
-  "ziaci": 406
+  "ziaci": 413
  },
  {
   "eduid": "100002051",
@@ -4452,7 +4452,7 @@
   "miesto": "Mostová",
   "psc": "92507",
   "web": "https://ssosmostova.edupage.org/",
-  "ziaci": 189
+  "ziaci": 167
  },
  {
   "eduid": "100002075",
@@ -4467,7 +4467,7 @@
   "miesto": "Sereď",
   "psc": "92601",
   "web": "https://oasered.edupage.org/",
-  "ziaci": 208
+  "ziaci": 221
  },
  {
   "eduid": "100002101",
@@ -4497,7 +4497,7 @@
   "miesto": "Hlohovec",
   "psc": "92001",
   "web": "https://sosthc.edupage.org/",
-  "ziaci": 165
+  "ziaci": 174
  },
  {
   "eduid": "100020043",
@@ -4512,7 +4512,7 @@
   "miesto": "Hlohovec",
   "psc": "92001",
   "web": "https://soshc.edupage.org/",
-  "ziaci": 272
+  "ziaci": 291
  },
  {
   "eduid": "100002394",
@@ -4527,7 +4527,7 @@
   "miesto": "Piešťany",
   "psc": "92177",
   "web": "https://info-spsepn.edupage.org/",
-  "ziaci": 407
+  "ziaci": 397
  },
  {
   "eduid": "100002392",
@@ -4542,7 +4542,7 @@
   "miesto": "Piešťany",
   "psc": "92101",
   "web": "https://sosoasmojmir.edupage.org/",
-  "ziaci": 319
+  "ziaci": 318
  },
  {
   "eduid": "100002397",
@@ -4557,7 +4557,7 @@
   "miesto": "Piešťany",
   "psc": "92101",
   "web": "https://sostpn.edupage.org/",
-  "ziaci": 286
+  "ziaci": 304
  },
  {
   "eduid": "100002404",
@@ -4572,7 +4572,7 @@
   "miesto": "Piešťany",
   "psc": "92101",
   "web": "www.halw.sk",
-  "ziaci": 613
+  "ziaci": 642
  },
  {
   "eduid": "100019117",
@@ -4587,7 +4587,7 @@
   "miesto": "Rakovice",
   "psc": "92208",
   "web": "https://sosrakovice.edupage.org/",
-  "ziaci": 236
+  "ziaci": 263
  },
  {
   "eduid": "100002577",
@@ -4602,7 +4602,7 @@
   "miesto": "Senica",
   "psc": "90580",
   "web": "https://oasenica.edupage.org/",
-  "ziaci": 446
+  "ziaci": 463
  },
  {
   "eduid": "100002578",
@@ -4617,7 +4617,7 @@
   "miesto": "Senica",
   "psc": "90501",
   "web": "https://sssp.edupage.org/",
-  "ziaci": 221
+  "ziaci": 224
  },
  {
   "eduid": "100002595",
@@ -4632,7 +4632,7 @@
   "miesto": "Senica",
   "psc": "90501",
   "web": "https://sosse.edupage.org/",
-  "ziaci": 443
+  "ziaci": 445
  },
  {
   "eduid": "100002655",
@@ -4647,7 +4647,7 @@
   "miesto": "Gbely",
   "psc": "90845",
   "web": "https://sosegbely.edupage.org/",
-  "ziaci": 199
+  "ziaci": 209
  },
  {
   "eduid": "100019127",
@@ -4662,7 +4662,7 @@
   "miesto": "Holíč",
   "psc": "90851",
   "web": "https://sososholic.edupage.org/",
-  "ziaci": 582
+  "ziaci": 553
  },
  {
   "eduid": "100002732",
@@ -4677,7 +4677,7 @@
   "miesto": "Skalica",
   "psc": "90901",
   "web": "www.viahumana.sk",
-  "ziaci": 282
+  "ziaci": 279
  },
  {
   "eduid": "100002728",
@@ -4692,7 +4692,7 @@
   "miesto": "Skalica",
   "psc": "90901",
   "web": "https://szsskalica.edupage.org/",
-  "ziaci": 232
+  "ziaci": 230
  },
  {
   "eduid": "100002744",
@@ -4707,7 +4707,7 @@
   "miesto": "Skalica",
   "psc": "90901",
   "web": "https://sosskalica.edupage.org/",
-  "ziaci": 228
+  "ziaci": 214
  },
  {
   "eduid": "100002924",
@@ -4722,7 +4722,7 @@
   "miesto": "Trnava",
   "psc": "91702",
   "web": "https://sosatt.edupage.org/",
-  "ziaci": 412
+  "ziaci": 407
  },
  {
   "eduid": "100002935",
@@ -4737,7 +4737,7 @@
   "miesto": "Trnava",
   "psc": "91792",
   "web": "https://szstt.edupage.org/",
-  "ziaci": 704
+  "ziaci": 728
  },
  {
   "eduid": "100020893",
@@ -4752,7 +4752,7 @@
   "miesto": "Trnava",
   "psc": "91701",
   "web": "https://pasa.edupage.org/",
-  "ziaci": 695
+  "ziaci": 680
  },
  {
   "eduid": "100002964",
@@ -4767,7 +4767,7 @@
   "miesto": "Trnava",
   "psc": "91731",
   "web": "https://spstt.edupage.org/",
-  "ziaci": 570
+  "ziaci": 612
  },
  {
   "eduid": "100002966",
@@ -4782,7 +4782,7 @@
   "miesto": "Trnava",
   "psc": "91850",
   "web": "https://sospolytechnicka-tt.edupage.org/",
-  "ziaci": 266
+  "ziaci": 364
  },
  {
   "eduid": "100002977",
@@ -4812,7 +4812,7 @@
   "miesto": "Trnava",
   "psc": "91854",
   "web": "https://sosostrnava.edupage.org/",
-  "ziaci": 973
+  "ziaci": 1017
  },
  {
   "eduid": "100002989",
@@ -4827,7 +4827,7 @@
   "miesto": "Trnava",
   "psc": "91708",
   "web": "https://spsstt.edupage.org/",
-  "ziaci": 378
+  "ziaci": 400
  },
  {
   "eduid": "100003028",
@@ -4842,7 +4842,22 @@
   "miesto": "Trnava",
   "psc": "91701",
   "web": "https://sose-trnava.edupage.org/",
-  "ziaci": 609
+  "ziaci": 627
+ },
+ {
+  "eduid": "100003067",
+  "kodsko": "000162451",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Trnavský",
+  "okres": "207",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola poľnohospodárstva a služieb na vidieku",
+  "ulica": "Zavarská 9",
+  "miesto": "Trnava",
+  "psc": "91728",
+  "web": "https://spostt.edupage.org/",
+  "ziaci": 304
  },
  {
   "eduid": "100003049",
@@ -4860,21 +4875,6 @@
   "ziaci": 688
  },
  {
-  "eduid": "100003067",
-  "kodsko": "000162451",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Trnavský",
-  "okres": "207",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola poľnohospodárstva a služieb na vidieku",
-  "ulica": "Zavarská 9",
-  "miesto": "Trnava",
-  "psc": "91728",
-  "web": "https://spostt.edupage.org/",
-  "ziaci": 273
- },
- {
   "eduid": "100018692",
   "kodsko": "052089291",
   "typ": "odborná",
@@ -4885,9 +4885,9 @@
   "nazov": "Cirkevná stredná odborná škola sv.Terézie z Lisieux",
   "ulica": "Farská 5",
   "miesto": "Bánovce nad Bebravou",
-  "psc": "95704",
+  "psc": "95701",
   "web": "https://cirkevnaskolabn.edupage.org/",
-  "ziaci": 62
+  "ziaci": 61
  },
  {
   "eduid": "100003312",
@@ -4902,7 +4902,7 @@
   "miesto": "Bánovce nad Bebravou",
   "psc": "95701",
   "web": "https://spsbn.edupage.org/",
-  "ziaci": 343
+  "ziaci": 359
  },
  {
   "eduid": "100003442",
@@ -4917,7 +4917,7 @@
   "miesto": "Dubnica nad Váhom",
   "psc": "01841",
   "web": "https://sosdca.edupage.org/",
-  "ziaci": 527
+  "ziaci": 526
  },
  {
   "eduid": "100003425",
@@ -4932,7 +4932,7 @@
   "miesto": "Dubnica nad Váhom",
   "psc": "01841",
   "web": "https://spsdub.edupage.org/",
-  "ziaci": 604
+  "ziaci": 610
  },
  {
   "eduid": "100003502",
@@ -4946,8 +4946,8 @@
   "ulica": "Pruské 294",
   "miesto": "Pruské",
   "psc": "01852",
-  "web": "www.sospruske.sk",
-  "ziaci": 308
+  "web": "https://sospruske.sk",
+  "ziaci": 314
  },
  {
   "eduid": "100003575",
@@ -4962,7 +4962,7 @@
   "miesto": "Myjava",
   "psc": "90701",
   "web": "https://spsmyj.edupage.org/",
-  "ziaci": 266
+  "ziaci": 302
  },
  {
   "eduid": "100003685",
@@ -4977,7 +4977,7 @@
   "miesto": "Nové Mesto nad Váhom",
   "psc": "91501",
   "web": "https://zspsnmnv.edupage.org/",
-  "ziaci": 340
+  "ziaci": 367
  },
  {
   "eduid": "100003711",
@@ -4992,7 +4992,7 @@
   "miesto": "Nové Mesto nad Váhom",
   "psc": "91501",
   "web": "https://prvasosnmnv.edupage.org/",
-  "ziaci": 396
+  "ziaci": 412
  },
  {
   "eduid": "100003752",
@@ -5007,7 +5007,7 @@
   "miesto": "Stará Turá",
   "psc": "91601",
   "web": "https://sosst.edupage.org/",
-  "ziaci": 283
+  "ziaci": 298
  },
  {
   "eduid": "100017787",
@@ -5020,9 +5020,9 @@
   "nazov": "Stredná odborná škola Jána Antonína Baťu",
   "ulica": "Námestie SNP 5",
   "miesto": "Partizánske",
-  "psc": "95823",
+  "psc": "95801",
   "web": "https://sospe.edupage.org/",
-  "ziaci": 484
+  "ziaci": 481
  },
  {
   "eduid": "100003917",
@@ -5036,8 +5036,8 @@
   "ulica": "Jesenského 259/6",
   "miesto": "Považská Bystrica",
   "psc": "01744",
-  "web": "https://oapb.edupage.org/",
-  "ziaci": 356
+  "web": "https://oapovazska.sk",
+  "ziaci": 362
  },
  {
   "eduid": "100003938",
@@ -5052,7 +5052,7 @@
   "miesto": "Považská Bystrica",
   "psc": "01701",
   "web": "https://ssspb.edupage.org/",
-  "ziaci": 33
+  "ziaci": 34
  },
  {
   "eduid": "100003939",
@@ -5067,52 +5067,7 @@
   "miesto": "Považská Bystrica",
   "psc": "01701",
   "web": "https://ssspb.edupage.org/",
-  "ziaci": 121
- },
- {
-  "eduid": "100003980",
-  "kodsko": "000161594",
-  "typ": "odborná",
-  "druh": "416",
-  "kraj": "Trenčiansky",
-  "okres": "306",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná priemyselná škola",
-  "ulica": "slovenských partizánov 11",
-  "miesto": "Považská Bystrica",
-  "psc": "01701",
-  "web": "https://spspb.edupage.org/",
-  "ziaci": 301
- },
- {
-  "eduid": "100003951",
-  "kodsko": "000607002",
-  "typ": "odborná",
-  "druh": "487",
-  "kraj": "Trenčiansky",
-  "okres": "306",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná zdravotnícka škola",
-  "ulica": "Školská 230",
-  "miesto": "Považská Bystrica",
-  "psc": "01701",
-  "web": "https://szspovb.edupage.org/",
-  "ziaci": 402
- },
- {
-  "eduid": "100003993",
-  "kodsko": "017050561",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Trenčiansky",
-  "okres": "306",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola strojnícka",
-  "ulica": "Športovcov 341/2",
-  "miesto": "Považská Bystrica",
-  "psc": "01749",
-  "web": "https://soujpb.edupage.org/",
-  "ziaci": 575
+  "ziaci": 124
  },
  {
   "eduid": "100003977",
@@ -5127,7 +5082,52 @@
   "miesto": "Považská Bystrica",
   "psc": "01701",
   "web": "https://sospb.edupage.org/",
-  "ziaci": 297
+  "ziaci": 296
+ },
+ {
+  "eduid": "100003980",
+  "kodsko": "000161594",
+  "typ": "odborná",
+  "druh": "416",
+  "kraj": "Trenčiansky",
+  "okres": "306",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná priemyselná škola",
+  "ulica": "slovenských partizánov 11",
+  "miesto": "Považská Bystrica",
+  "psc": "01701",
+  "web": "https://spspb.edupage.org/",
+  "ziaci": 292
+ },
+ {
+  "eduid": "100003951",
+  "kodsko": "000607002",
+  "typ": "odborná",
+  "druh": "487",
+  "kraj": "Trenčiansky",
+  "okres": "306",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná zdravotnícka škola",
+  "ulica": "Školská 230",
+  "miesto": "Považská Bystrica",
+  "psc": "01701",
+  "web": "https://szspovb.edupage.org/",
+  "ziaci": 410
+ },
+ {
+  "eduid": "100003993",
+  "kodsko": "017050561",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Trenčiansky",
+  "okres": "306",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola strojnícka",
+  "ulica": "Športovcov 341/2",
+  "miesto": "Považská Bystrica",
+  "psc": "01749",
+  "web": "https://soujpb.edupage.org/",
+  "ziaci": 583
  },
  {
   "eduid": "100004073",
@@ -5141,7 +5141,7 @@
   "ulica": "Lipová 8",
   "miesto": "Handlová",
   "psc": "97251",
-  "web": "https://zssosha.edupage.org/",
+  "web": "https://www.sosha.sk",
   "ziaci": 446
  },
  {
@@ -5157,7 +5157,7 @@
   "miesto": "Nováky",
   "psc": "97271",
   "web": "https://sosnovaky.edupage.org/",
-  "ziaci": 335
+  "ziaci": 347
  },
  {
   "eduid": "100004222",
@@ -5172,7 +5172,7 @@
   "miesto": "Prievidza",
   "psc": "97129",
   "web": "https://oaprievidza.edupage.org/",
-  "ziaci": 323
+  "ziaci": 333
  },
  {
   "eduid": "100004251",
@@ -5186,7 +5186,7 @@
   "ulica": "Nábrežie J. Kalinčiaka 1",
   "miesto": "Prievidza",
   "psc": "97101",
-  "web": "https://www.kalina.sk/",
+  "web": "https://kalina.edupage.org/",
   "ziaci": 547
  },
  {
@@ -5201,7 +5201,7 @@
   "ulica": "T. Vansovej 32",
   "miesto": "Prievidza",
   "psc": "97101",
-  "web": "https://sospd.edupage.org/",
+  "web": "https://www.sospd.sk",
   "ziaci": 557
  },
  {
@@ -5215,9 +5215,9 @@
   "nazov": "Stredná zdravotnícka škola",
   "ulica": "Vinohradnícka 8A",
   "miesto": "Prievidza",
-  "psc": "97158",
-  "web": "https://www.szspd.sk",
-  "ziaci": 198
+  "psc": "97101",
+  "web": "https://szspd.edupage.org/",
+  "ziaci": 230
  },
  {
   "eduid": "100020669",
@@ -5231,8 +5231,8 @@
   "ulica": "I. Krasku 491",
   "miesto": "Púchov",
   "psc": "02032",
-  "web": "www.sosptpuchov.sk",
-  "ziaci": 347
+  "web": "https://sospuchov.edupage.org/",
+  "ziaci": 374
  },
  {
   "eduid": "100004424",
@@ -5247,7 +5247,7 @@
   "miesto": "Púchov",
   "psc": "02001",
   "web": "https://sosospu.edupage.org/",
-  "ziaci": 400
+  "ziaci": 415
  },
  {
   "eduid": "100004600",
@@ -5262,7 +5262,7 @@
   "miesto": "Trenčín",
   "psc": "91101",
   "web": "https://pasatn.edupage.org/",
-  "ziaci": 301
+  "ziaci": 298
  },
  {
   "eduid": "100004621",
@@ -5277,7 +5277,7 @@
   "miesto": "Trenčín",
   "psc": "91250",
   "web": "https://jilemak.edupage.org/",
-  "ziaci": 712
+  "ziaci": 748
  },
  {
   "eduid": "100004629",
@@ -5292,7 +5292,7 @@
   "miesto": "Trenčín",
   "psc": "91104",
   "web": "https://soslt.edupage.org/",
-  "ziaci": 338
+  "ziaci": 357
  },
  {
   "eduid": "100004641",
@@ -5307,7 +5307,7 @@
   "miesto": "Trenčín",
   "psc": "91129",
   "web": "https://oa-tn.edupage.org/",
-  "ziaci": 539
+  "ziaci": 564
  },
  {
   "eduid": "100004670",
@@ -5322,7 +5322,7 @@
   "miesto": "Trenčín",
   "psc": "91101",
   "web": "https://souspstn.edupage.org/",
-  "ziaci": 370
+  "ziaci": 385
  },
  {
   "eduid": "100004681",
@@ -5337,7 +5337,7 @@
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "https://sstn.edupage.org/",
-  "ziaci": 502
+  "ziaci": 507
  },
  {
   "eduid": "100004685",
@@ -5352,7 +5352,37 @@
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "https://suptn.edupage.org/",
-  "ziaci": 458
+  "ziaci": 459
+ },
+ {
+  "eduid": "100004616",
+  "kodsko": "000607363",
+  "typ": "odborná",
+  "druh": "487",
+  "kraj": "Trenčiansky",
+  "okres": "309",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná zdravotnícka škola Celestíny Šimurkovej v Trenčíne",
+  "ulica": "Veľkomoravská 14",
+  "miesto": "Trenčín",
+  "psc": "91134",
+  "web": "www.szstn.sk",
+  "ziaci": 600
+ },
+ {
+  "eduid": "100004697",
+  "kodsko": "042019427",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Trenčiansky",
+  "okres": "309",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná stredná odborná škola",
+  "ulica": "Zlatovská cesta 35",
+  "miesto": "Trenčín",
+  "psc": "91105",
+  "web": "https://ssostn.edupage.org/",
+  "ziaci": 184
  },
  {
   "eduid": "100004690",
@@ -5367,37 +5397,7 @@
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "https://dopravna.edupage.org/",
-  "ziaci": 322
- },
- {
-  "eduid": "100004616",
-  "kodsko": "000607363",
-  "typ": "odborná",
-  "druh": "487",
-  "kraj": "Trenčiansky",
-  "okres": "309",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná zdravotnícka škola Celestíny Šimurkovej v Trenčíne",
-  "ulica": "Veľkomoravská 14",
-  "miesto": "Trenčín",
-  "psc": "91167",
-  "web": "https://szstn.edupage.org/",
-  "ziaci": 586
- },
- {
-  "eduid": "100004697",
-  "kodsko": "042019427",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Trenčiansky",
-  "okres": "309",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola",
-  "ulica": "Zlatovská cesta 35",
-  "miesto": "Trenčín",
-  "psc": "91101",
-  "web": "https://ssostn.edupage.org/",
-  "ziaci": 191
+  "ziaci": 357
  },
  {
   "eduid": "100003113",
@@ -5412,22 +5412,7 @@
   "miesto": "Bátorove Kosihy",
   "psc": "94634",
   "web": "https://ssosbk.edupage.org/",
-  "ziaci": 135
- },
- {
-  "eduid": "100005174",
-  "kodsko": "000159026",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Nitriansky",
-  "okres": "401",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola techniky a mechanizácie - Műszaki és Gépesítési Szakközépiskola",
-  "ulica": "1. mája 1",
-  "miesto": "Hurbanovo",
-  "psc": "94701",
-  "web": "https://soshu.edupage.org/",
-  "ziaci": 85
+  "ziaci": 119
  },
  {
   "eduid": "100005181",
@@ -5442,7 +5427,7 @@
   "miesto": "Hurbanovo",
   "psc": "94701",
   "web": "https://spsstav.edupage.org/",
-  "ziaci": 337
+  "ziaci": 331
  },
  {
   "eduid": "100019954",
@@ -5457,7 +5442,7 @@
   "miesto": "Kolárovo",
   "psc": "94603",
   "web": "https://scholaprivata.edupage.org/",
-  "ziaci": 377
+  "ziaci": 369
  },
  {
   "eduid": "100005340",
@@ -5472,7 +5457,7 @@
   "miesto": "Komárno",
   "psc": "94525",
   "web": "https://soskn.edupage.org/",
-  "ziaci": 441
+  "ziaci": 444
  },
  {
   "eduid": "100005343",
@@ -5487,7 +5472,7 @@
   "miesto": "Komárno",
   "psc": "94501",
   "web": "https://sosoaskn.edupage.org/",
-  "ziaci": 355
+  "ziaci": 377
  },
  {
   "eduid": "100005393",
@@ -5502,11 +5487,11 @@
   "miesto": "Komárno",
   "psc": "94550",
   "web": "https://spskn.edupage.org/",
-  "ziaci": 533
+  "ziaci": 528
  },
  {
-  "eduid": "100005436",
-  "kodsko": "000159042",
+  "eduid": "100021057",
+  "kodsko": "057414149",
   "typ": "odborná",
   "druh": "410",
   "kraj": "Nitriansky",
@@ -5517,7 +5502,7 @@
   "miesto": "Kravany nad Dunajom",
   "psc": "94636",
   "web": "https://soskravany.edupage.org/",
-  "ziaci": 216
+  "ziaci": 292
  },
  {
   "eduid": "100005498",
@@ -5532,7 +5517,7 @@
   "miesto": "Levice",
   "psc": "93440",
   "web": "https://oalevice.edupage.org/",
-  "ziaci": 213
+  "ziaci": 223
  },
  {
   "eduid": "100005506",
@@ -5547,7 +5532,7 @@
   "miesto": "Levice",
   "psc": "93401",
   "web": "https://sposlv.edupage.org/",
-  "ziaci": 217
+  "ziaci": 214
  },
  {
   "eduid": "100020767",
@@ -5562,7 +5547,7 @@
   "miesto": "Levice",
   "psc": "93401",
   "web": "https://sos-levice.edupage.org/",
-  "ziaci": 389
+  "ziaci": 366
  },
  {
   "eduid": "100005534",
@@ -5577,7 +5562,7 @@
   "miesto": "Levice",
   "psc": "93480",
   "web": "https://soslevice.edupage.org/",
-  "ziaci": 362
+  "ziaci": 379
  },
  {
   "eduid": "100005486",
@@ -5592,7 +5577,7 @@
   "miesto": "Levice",
   "psc": "93429",
   "web": "https://pasalevice.edupage.org/",
-  "ziaci": 373
+  "ziaci": 384
  },
  {
   "eduid": "100005549",
@@ -5607,22 +5592,7 @@
   "miesto": "Levice",
   "psc": "93401",
   "web": "https://suplbielika.edupage.org/",
-  "ziaci": 148
- },
- {
-  "eduid": "100020785",
-  "kodsko": "057045461",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Nitriansky",
-  "okres": "402",
-  "zriadovatel": "krajská",
-  "nazov": "Gymnázium a Stredná odborná škola techniky a služieb - Műszaki és Szolgáltatóipari Szakközépiskola, Mládežnícka 22, Šahy",
-  "ulica": "Mládežnícka 22",
-  "miesto": "Šahy",
-  "psc": "93601",
-  "web": "https://gymsahy.edupage.org/",
-  "ziaci": 253
+  "ziaci": 149
  },
  {
   "eduid": "100006241",
@@ -5637,7 +5607,22 @@
   "miesto": "Tlmače",
   "psc": "93521",
   "web": "https://soustlmace.edupage.org/",
-  "ziaci": 358
+  "ziaci": 377
+ },
+ {
+  "eduid": "100020785",
+  "kodsko": "057045461",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Nitriansky",
+  "okres": "402",
+  "zriadovatel": "krajská",
+  "nazov": "Gymnázium a Stredná odborná škola techniky a služieb - Műszaki és Szolgáltatóipari Szakközépiskola, Mládežnícka 22, Šahy",
+  "ulica": "Mládežnícka 22",
+  "miesto": "Šahy",
+  "psc": "93601",
+  "web": "https://gymsahy.edupage.org/",
+  "ziaci": 227
  },
  {
   "eduid": "100005783",
@@ -5652,7 +5637,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://animus.sk",
-  "ziaci": 155
+  "ziaci": 169
  },
  {
   "eduid": "100005731",
@@ -5667,7 +5652,7 @@
   "miesto": "Nitra",
   "psc": "95050",
   "web": "https://oanitra.edupage.org/",
-  "ziaci": 454
+  "ziaci": 486
  },
  {
   "eduid": "100005737",
@@ -5682,7 +5667,7 @@
   "miesto": "Nitra",
   "psc": "95050",
   "web": "https://spssnr.edupage.org/",
-  "ziaci": 545
+  "ziaci": 562
  },
  {
   "eduid": "100005738",
@@ -5697,7 +5682,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://sospotravinarska.edupage.org/",
-  "ziaci": 359
+  "ziaci": 364
  },
  {
   "eduid": "100005742",
@@ -5712,7 +5697,7 @@
   "miesto": "Nitra",
   "psc": "95050",
   "web": "https://sosnr.edupage.org/",
-  "ziaci": 541
+  "ziaci": 554
  },
  {
   "eduid": "100005753",
@@ -5727,7 +5712,7 @@
   "miesto": "Nitra",
   "psc": "95012",
   "web": "https://sosvetnr.edupage.org/",
-  "ziaci": 524
+  "ziaci": 528
  },
  {
   "eduid": "100005760",
@@ -5742,7 +5727,7 @@
   "miesto": "Nitra",
   "psc": "95050",
   "web": "https://ezkszsnr.edupage.org/",
-  "ziaci": 496
+  "ziaci": 494
  },
  {
   "eduid": "100005767",
@@ -5757,7 +5742,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://spsnitra.edupage.org/",
-  "ziaci": 406
+  "ziaci": 424
  },
  {
   "eduid": "100005781",
@@ -5772,22 +5757,7 @@
   "miesto": "Nitra",
   "psc": "95003",
   "web": "https://sosnrlev.edupage.org/",
-  "ziaci": 323
- },
- {
-  "eduid": "100005803",
-  "kodsko": "000893293",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Nitriansky",
-  "okres": "403",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola stavebná",
-  "ulica": "Nábrežie mládeže 1",
-  "miesto": "Nitra",
-  "psc": "95028",
-  "web": "https://sosnabrmladezenr.edupage.org/",
-  "ziaci": 263
+  "ziaci": 322
  },
  {
   "eduid": "100005802",
@@ -5802,7 +5772,22 @@
   "miesto": "Nitra",
   "psc": "94905",
   "web": "sospnitra.edupage.org",
-  "ziaci": 551
+  "ziaci": 595
+ },
+ {
+  "eduid": "100005803",
+  "kodsko": "000893293",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Nitriansky",
+  "okres": "403",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola stavebná",
+  "ulica": "Nábrežie mládeže 1",
+  "miesto": "Nitra",
+  "psc": "95028",
+  "web": "https://sosnabrmladezenr.edupage.org/",
+  "ziaci": 258
  },
  {
   "eduid": "100005868",
@@ -5817,7 +5802,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://ssusnitra.edupage.org/",
-  "ziaci": 254
+  "ziaci": 253
  },
  {
   "eduid": "100006484",
@@ -5832,7 +5817,7 @@
   "miesto": "Vráble",
   "psc": "95201",
   "web": "https://sosvrable.edupage.org/",
-  "ziaci": 329
+  "ziaci": 348
  },
  {
   "eduid": "100005923",
@@ -5847,7 +5832,7 @@
   "miesto": "Nové Zámky",
   "psc": "94062",
   "web": "https://sosdasnz.edupage.org/",
-  "ziaci": 486
+  "ziaci": 459
  },
  {
   "eduid": "100017435",
@@ -5862,7 +5847,7 @@
   "miesto": "Nové Zámky",
   "psc": "94075",
   "web": "https://spojenaskolanz.edupage.org/",
-  "ziaci": 533
+  "ziaci": 536
  },
  {
   "eduid": "100005934",
@@ -5877,7 +5862,7 @@
   "miesto": "Nové Zámky",
   "psc": "94001",
   "web": "https://sosstavnz.edupage.org/",
-  "ziaci": 338
+  "ziaci": 315
  },
  {
   "eduid": "100005948",
@@ -5892,7 +5877,7 @@
   "miesto": "Nové Zámky",
   "psc": "94001",
   "web": "https://szsnz.edupage.org/",
-  "ziaci": 602
+  "ziaci": 592
  },
  {
   "eduid": "100005956",
@@ -5906,8 +5891,8 @@
   "ulica": "Zdravotnícka 3",
   "miesto": "Nové Zámky",
   "psc": "94051",
-  "web": "https://hosnz.edupage.org/; www.hosnz.sk",
-  "ziaci": 507
+  "web": "https://hosnz.edupage.org/",
+  "ziaci": 535
  },
  {
   "eduid": "100017437",
@@ -5922,7 +5907,7 @@
   "miesto": "Štúrovo",
   "psc": "94301",
   "web": "sss-sturovo.edupage.org",
-  "ziaci": 384
+  "ziaci": 375
  },
  {
   "eduid": "100006831",
@@ -5937,22 +5922,7 @@
   "miesto": "Šurany",
   "psc": "94201",
   "web": "https://zss-surany.edupage.org/",
-  "ziaci": 215
- },
- {
-  "eduid": "100006837",
-  "kodsko": "000161951",
-  "typ": "odborná",
-  "druh": "451",
-  "kraj": "Nitriansky",
-  "okres": "404",
-  "zriadovatel": "krajská",
-  "nazov": "Obchodná akadémia",
-  "ulica": "Nám. hrdinov 7",
-  "miesto": "Šurany",
-  "psc": "94201",
-  "web": "https://oasurany.edupage.org/",
-  "ziaci": 249
+  "ziaci": 207
  },
  {
   "eduid": "100006829",
@@ -5967,7 +5937,22 @@
   "miesto": "Šurany",
   "psc": "94201",
   "web": "https://sostsurany.edupage.org/",
-  "ziaci": 145
+  "ziaci": 129
+ },
+ {
+  "eduid": "100006837",
+  "kodsko": "000161951",
+  "typ": "odborná",
+  "druh": "451",
+  "kraj": "Nitriansky",
+  "okres": "404",
+  "zriadovatel": "krajská",
+  "nazov": "Obchodná akadémia",
+  "ulica": "Nám. hrdinov 7",
+  "miesto": "Šurany",
+  "psc": "94201",
+  "web": "https://oasurany.edupage.org/",
+  "ziaci": 262
  },
  {
   "eduid": "100017440",
@@ -5981,8 +5966,8 @@
   "ulica": "Nivy 2",
   "miesto": "Šaľa",
   "psc": "92705",
-  "web": "https://spojenaskolanivysala.edupage.org/",
-  "ziaci": 401
+  "web": "spojenaskolanivysala.edupage.org",
+  "ziaci": 419
  },
  {
   "eduid": "100006782",
@@ -5997,7 +5982,7 @@
   "miesto": "Šaľa",
   "psc": "92701",
   "web": "https://sossala.edupage.org/",
-  "ziaci": 193
+  "ziaci": 199
  },
  {
   "eduid": "100006252",
@@ -6012,7 +5997,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://szsto.edupage.org/",
-  "ziaci": 307
+  "ziaci": 317
  },
  {
   "eduid": "100006314",
@@ -6042,7 +6027,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://ssup-to.edupage.org/",
-  "ziaci": 130
+  "ziaci": 136
  },
  {
   "eduid": "100006267",
@@ -6057,7 +6042,7 @@
   "miesto": "Topoľčany",
   "psc": "95594",
   "web": "https://oato.edupage.org/",
-  "ziaci": 309
+  "ziaci": 322
  },
  {
   "eduid": "100006299",
@@ -6072,7 +6057,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://sosdrevarska.edupage.org/",
-  "ziaci": 234
+  "ziaci": 205
  },
  {
   "eduid": "100020749",
@@ -6087,7 +6072,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "www.sosoasto.sk",
-  "ziaci": 486
+  "ziaci": 500
  },
  {
   "eduid": "100006304",
@@ -6102,7 +6087,7 @@
   "miesto": "Topoľčany",
   "psc": "95582",
   "web": "https://sostovar.edupage.org/",
-  "ziaci": 388
+  "ziaci": 385
  },
  {
   "eduid": "100006306",
@@ -6117,7 +6102,7 @@
   "miesto": "Topoľčany",
   "psc": "95529",
   "web": "https://sosagro.edupage.org/",
-  "ziaci": 319
+  "ziaci": 334
  },
  {
   "eduid": "100020776",
@@ -6131,8 +6116,8 @@
   "ulica": "SNP 5",
   "miesto": "Zlaté Moravce",
   "psc": "95301",
-  "web": null,
-  "ziaci": 442
+  "web": "https://doszm.edupage.org/",
+  "ziaci": 462
  },
  {
   "eduid": "100006559",
@@ -6147,7 +6132,7 @@
   "miesto": "Zlaté Moravce",
   "psc": "95301",
   "web": "https://sostzm.edupage.org/",
-  "ziaci": 204
+  "ziaci": 217
  },
  {
   "eduid": "100006566",
@@ -6157,12 +6142,12 @@
   "kraj": "Nitriansky",
   "okres": "407",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola polytechnická",
+  "nazov": "Stredná odborná škola polytechnická, Ul. SNP 2, Zlaté Moravce",
   "ulica": "Ul. SNP 2",
   "miesto": "Zlaté Moravce",
   "psc": "95330",
   "web": "https://soszm.edupage.org/",
-  "ziaci": 449
+  "ziaci": 426
  },
  {
   "eduid": "100007021",
@@ -6176,83 +6161,8 @@
   "ulica": "Sidónie Sakalovej 182",
   "miesto": "Bytča",
   "psc": "01438",
-  "web": "https://sukromnasos.edupage.org/",
-  "ziaci": 279
- },
- {
-  "eduid": "100007097",
-  "kodsko": "000162043",
-  "typ": "odborná",
-  "druh": "451",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "krajská",
-  "nazov": "Obchodná akadémia Dušana Metoda Janotu",
-  "ulica": "17. novembra 2701",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://oadmj.edupage.org/",
-  "ziaci": 296
- },
- {
-  "eduid": "100007107",
-  "kodsko": "000614866",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "cirkevná",
-  "nazov": "Stredná odborná škola pedagogická sv. Márie Goretti",
-  "ulica": "Horná 137",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://sospgca.edupage.org/",
-  "ziaci": 330
- },
- {
-  "eduid": "100007109",
-  "kodsko": "017059852",
-  "typ": "odborná",
-  "druh": "487",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "cirkevná",
-  "nazov": "Stredná zdravotnícka škola sv. Františka z Assisi",
-  "ulica": "Horná 137",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://szsfaca.edupage.org/",
-  "ziaci": 327
- },
- {
-  "eduid": "100007127",
-  "kodsko": "000891452",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola technická",
-  "ulica": "Okružná 693",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://sostca.edupage.org/",
-  "ziaci": 473
- },
- {
-  "eduid": "100007145",
-  "kodsko": "000695041",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola obchodu a služieb",
-  "ulica": "Ul. 17. novembra 2579",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://sosca.edupage.org/",
-  "ziaci": 361
+  "web": "www.sukromnasos.sk",
+  "ziaci": 264
  },
  {
   "eduid": "100007193",
@@ -6267,7 +6177,82 @@
   "miesto": "Krásno nad Kysucou",
   "psc": "02302",
   "web": "https://sosdkrasno.edupage.org/",
-  "ziaci": 323
+  "ziaci": 321
+ },
+ {
+  "eduid": "100007097",
+  "kodsko": "000162043",
+  "typ": "odborná",
+  "druh": "451",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "krajská",
+  "nazov": "Obchodná akadémia Dušana Metoda Janotu",
+  "ulica": "17. novembra 2701",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://oadmj.edupage.org/",
+  "ziaci": 305
+ },
+ {
+  "eduid": "100007107",
+  "kodsko": "000614866",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "cirkevná",
+  "nazov": "Stredná odborná škola pedagogická sv. Márie Goretti",
+  "ulica": "Horná 137",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://sospgca.edupage.org/",
+  "ziaci": 332
+ },
+ {
+  "eduid": "100007109",
+  "kodsko": "017059852",
+  "typ": "odborná",
+  "druh": "487",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "cirkevná",
+  "nazov": "Stredná zdravotnícka škola sv. Františka z Assisi",
+  "ulica": "Horná 137",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://szsfaca.edupage.org/",
+  "ziaci": 336
+ },
+ {
+  "eduid": "100007127",
+  "kodsko": "000891452",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola technická",
+  "ulica": "Okružná 693",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://sostca.edupage.org/",
+  "ziaci": 482
+ },
+ {
+  "eduid": "100007145",
+  "kodsko": "000695041",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola obchodu a služieb",
+  "ulica": "Ul. 17. novembra 2579",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://sosca.edupage.org/",
+  "ziaci": 336
  },
  {
   "eduid": "100007371",
@@ -6282,7 +6267,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02601",
   "web": "https://sospknazia.edupage.org/",
-  "ziaci": 298
+  "ziaci": 324
  },
  {
   "eduid": "100007383",
@@ -6297,7 +6282,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02601",
   "web": "https://szsdk.edupage.org/",
-  "ziaci": 301
+  "ziaci": 306
  },
  {
   "eduid": "100007422",
@@ -6312,7 +6297,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02680",
   "web": "https://sosdk.edupage.org/",
-  "ziaci": 412
+  "ziaci": 417
  },
  {
   "eduid": "100007425",
@@ -6327,7 +6312,7 @@
   "miesto": "Dolný Kubín",
   "psc": "02636",
   "web": "https://oadk.edupage.org/",
-  "ziaci": 257
+  "ziaci": 256
  },
  {
   "eduid": "100020778",
@@ -6342,7 +6327,7 @@
   "miesto": "Kysucké Nové Mesto",
   "psc": "02401",
   "web": "https://spsknm.edupage.org/",
-  "ziaci": 891
+  "ziaci": 900
  },
  {
   "eduid": "100007556",
@@ -6357,7 +6342,7 @@
   "miesto": "Kysucké Nové Mesto",
   "psc": "02401",
   "web": "https://sossknm.edupage.org/",
-  "ziaci": 503
+  "ziaci": 482
  },
  {
   "eduid": "100007698",
@@ -6372,7 +6357,7 @@
   "miesto": "Liptovský Hrádok",
   "psc": "03301",
   "web": "https://slslhr.edupage.org/",
-  "ziaci": 308
+  "ziaci": 302
  },
  {
   "eduid": "100007675",
@@ -6387,22 +6372,7 @@
   "miesto": "Liptovský Hrádok",
   "psc": "03315",
   "web": "https://soselh.edupage.org/",
-  "ziaci": 445
- },
- {
-  "eduid": "100007726",
-  "kodsko": "000893528",
-  "typ": "odborná",
-  "druh": "452",
-  "kraj": "Žilinský",
-  "okres": "505",
-  "zriadovatel": "krajská",
-  "nazov": "Hotelová akadémia",
-  "ulica": "Čs. brigády 1804",
-  "miesto": "Liptovský Mikuláš",
-  "psc": "03101",
-  "web": "https://halm.edupage.org/",
-  "ziaci": 402
+  "ziaci": 452
  },
  {
   "eduid": "100020781",
@@ -6416,8 +6386,8 @@
   "ulica": "Demänovská cesta 669",
   "miesto": "Liptovský Mikuláš",
   "psc": "03101",
-  "web": null,
-  "ziaci": 400
+  "web": "https://spslm.edupage.org/",
+  "ziaci": 413
  },
  {
   "eduid": "100007770",
@@ -6432,7 +6402,7 @@
   "miesto": "Liptovský Mikuláš",
   "psc": "03147",
   "web": "https://oalm.edupage.org/",
-  "ziaci": 186
+  "ziaci": 190
  },
  {
   "eduid": "100007806",
@@ -6446,23 +6416,23 @@
   "ulica": "Vrbická 632",
   "miesto": "Liptovský Mikuláš",
   "psc": "03101",
-  "web": "https://szslm.sk",
-  "ziaci": 373
+  "web": "szslm.sk",
+  "ziaci": 399
  },
  {
-  "eduid": "100020925",
-  "kodsko": "057164576",
+  "eduid": "100007726",
+  "kodsko": "000893528",
   "typ": "odborná",
-  "druh": "410",
+  "druh": "452",
   "kraj": "Žilinský",
-  "okres": "506",
+  "okres": "505",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola polytechnická",
-  "ulica": "Československej armády 24",
-  "miesto": "Martin",
-  "psc": "03601",
-  "web": "https://ssmt.edupage.org/",
-  "ziaci": 553
+  "nazov": "Hotelová akadémia",
+  "ulica": "Čs. brigády 1804",
+  "miesto": "Liptovský Mikuláš",
+  "psc": "03101",
+  "web": "https://halm.edupage.org/",
+  "ziaci": 393
  },
  {
   "eduid": "100008004",
@@ -6477,7 +6447,7 @@
   "miesto": "Martin",
   "psc": "03636",
   "web": "https://spsmtzk.edupage.org/",
-  "ziaci": 418
+  "ziaci": 429
  },
  {
   "eduid": "100008038",
@@ -6492,7 +6462,7 @@
   "miesto": "Martin",
   "psc": "03601",
   "web": "https://sosmt.edupage.org/",
-  "ziaci": 485
+  "ziaci": 455
  },
  {
   "eduid": "100017454",
@@ -6507,7 +6477,7 @@
   "miesto": "Martin",
   "psc": "03601",
   "web": "https://ssusmartin.edupage.org/",
-  "ziaci": 87
+  "ziaci": 84
  },
  {
   "eduid": "100008085",
@@ -6522,7 +6492,22 @@
   "miesto": "Martin",
   "psc": "03608",
   "web": "https://sosdmt1.edupage.org/",
-  "ziaci": 297
+  "ziaci": 320
+ },
+ {
+  "eduid": "100020925",
+  "kodsko": "057164576",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Žilinský",
+  "okres": "506",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola polytechnická",
+  "ulica": "Československej armády 24",
+  "miesto": "Martin",
+  "psc": "03601",
+  "web": "https://ssmt.edupage.org/",
+  "ziaci": 576
  },
  {
   "eduid": "100008249",
@@ -6536,8 +6521,8 @@
   "ulica": "Hattalova 968/33",
   "miesto": "Námestovo",
   "psc": "02901",
-  "web": "https://sosno.sk",
-  "ziaci": 367
+  "web": "https://sosno.edupage.org/",
+  "ziaci": 374
  },
  {
   "eduid": "100008261",
@@ -6552,7 +6537,7 @@
   "miesto": "Námestovo",
   "psc": "02901",
   "web": "https://sousno.edupage.org/",
-  "ziaci": 491
+  "ziaci": 499
  },
  {
   "eduid": "100017457",
@@ -6567,7 +6552,7 @@
   "miesto": "Námestovo",
   "psc": "02901",
   "web": "https://slanica.edupage.org/",
-  "ziaci": 405
+  "ziaci": 420
  },
  {
   "eduid": "100007396",
@@ -6582,7 +6567,7 @@
   "miesto": "Ružomberok",
   "psc": "03401",
   "web": "https://skola-podnikania.edupage.org/",
-  "ziaci": 12
+  "ziaci": 10
  },
  {
   "eduid": "100008508",
@@ -6597,67 +6582,22 @@
   "miesto": "Ružomberok",
   "psc": "03401",
   "web": "https://szsmtsrbk.edupage.org/",
-  "ziaci": 334
+  "ziaci": 333
  },
  {
-  "eduid": "100008560",
-  "kodsko": "030232953",
-  "typ": "odborná",
-  "druh": "451",
-  "kraj": "Žilinský",
-  "okres": "508",
-  "zriadovatel": "krajská",
-  "nazov": "Obchodná akadémia",
-  "ulica": "Scota Viatora 4",
-  "miesto": "Ružomberok",
-  "psc": "03401",
-  "web": "https://oark.edupage.org/",
-  "ziaci": 182
- },
- {
-  "eduid": "100008561",
-  "kodsko": "000161551",
-  "typ": "odborná",
-  "druh": "473",
-  "kraj": "Žilinský",
-  "okres": "508",
-  "zriadovatel": "krajská",
-  "nazov": "Škola umeleckého priemyslu",
-  "ulica": "Scota Viatora 6",
-  "miesto": "Ružomberok",
-  "psc": "03401",
-  "web": "https://suvrk.edupage.org/",
-  "ziaci": 252
- },
- {
-  "eduid": "100017459",
-  "kodsko": "000894826",
+  "eduid": "100021236",
+  "kodsko": "057549800",
   "typ": "odborná",
   "druh": "410",
   "kraj": "Žilinský",
   "okres": "508",
   "zriadovatel": "krajská",
-  "nazov": "Spojená škola",
+  "nazov": "Stredná odborná škola polytechnická, Stredná odborná škola obchodu a služieb, Obchodná akadémia a Škola umeleckého priem",
   "ulica": "Scota Viatora 8",
   "miesto": "Ružomberok",
   "psc": "03401",
   "web": "https://zssos.edupage.org/",
-  "ziaci": 422
- },
- {
-  "eduid": "100008570",
-  "kodsko": "000891894",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Žilinský",
-  "okres": "508",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola polytechnická",
-  "ulica": "Sládkovičova ulica 104",
-  "miesto": "Ružomberok",
-  "psc": "03401",
-  "web": "https://sosprk.edupage.org/",
-  "ziaci": 223
+  "ziaci": 1029
  },
  {
   "eduid": "100008690",
@@ -6672,7 +6612,7 @@
   "miesto": "Turčianske Teplice",
   "psc": "03914",
   "web": "https://sosptr.edupage.org/",
-  "ziaci": 461
+  "ziaci": 462
  },
  {
   "eduid": "100017462",
@@ -6687,7 +6627,7 @@
   "miesto": "Nižná",
   "psc": "02743",
   "web": "https://ssnizna.edupage.org/",
-  "ziaci": 523
+  "ziaci": 517
  },
  {
   "eduid": "100020780",
@@ -6702,22 +6642,22 @@
   "miesto": "Tvrdošín",
   "psc": "02744",
   "web": null,
-  "ziaci": 904
+  "ziaci": 905
  },
  {
-  "eduid": "100009125",
-  "kodsko": "042065739",
+  "eduid": "100009236",
+  "kodsko": "037982354",
   "typ": "odborná",
-  "druh": "473",
+  "druh": "410",
   "kraj": "Žilinský",
   "okres": "511",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromná škola umeleckého priemyslu",
-  "ulica": "Hálkova 2968/22",
+  "nazov": "Súkromná stredná odborná škola",
+  "ulica": "Antona Bernoláka 2129/51",
   "miesto": "Žilina",
   "psc": "01001",
-  "web": "https://skolaumenia.edupage.org/",
-  "ziaci": 241
+  "web": "https://ssosza.edupage.org/",
+  "ziaci": 136
  },
  {
   "eduid": "100009238",
@@ -6732,7 +6672,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://sospas.edupage.org/",
-  "ziaci": 511
+  "ziaci": 522
  },
  {
   "eduid": "100009151",
@@ -6747,7 +6687,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "www.proscholaris.sk",
-  "ziaci": 248
+  "ziaci": 246
  },
  {
   "eduid": "100009126",
@@ -6761,8 +6701,8 @@
   "ulica": "Hlboká cesta 23",
   "miesto": "Žilina",
   "psc": "01001",
-  "web": "https://szszilina.sk/",
-  "ziaci": 627
+  "web": "https://szshlbokaza.edupage.org/",
+  "ziaci": 640
  },
  {
   "eduid": "100009130",
@@ -6777,7 +6717,22 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://sszilina.edupage.org/",
-  "ziaci": 504
+  "ziaci": 506
+ },
+ {
+  "eduid": "100009125",
+  "kodsko": "042065739",
+  "typ": "odborná",
+  "druh": "473",
+  "kraj": "Žilinský",
+  "okres": "511",
+  "zriadovatel": "súkromná",
+  "nazov": "Súkromná škola umeleckého priemyslu",
+  "ulica": "Hálkova 2968/22",
+  "miesto": "Žilina",
+  "psc": "01001",
+  "web": "https://www.skolaumenia.sk/zilina/",
+  "ziaci": 237
  },
  {
   "eduid": "100009163",
@@ -6792,7 +6747,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://soseza.edupage.org/",
-  "ziaci": 411
+  "ziaci": 428
  },
  {
   "eduid": "100009214",
@@ -6807,7 +6762,7 @@
   "miesto": "Žilina",
   "psc": "01062",
   "web": "https://sosp.edupage.org/",
-  "ziaci": 457
+  "ziaci": 448
  },
  {
   "eduid": "100009222",
@@ -6821,8 +6776,8 @@
   "ulica": "Rosinská 3126/2",
   "miesto": "Žilina",
   "psc": "01008",
-  "web": "https://www.sosdza.sk/",
-  "ziaci": 459
+  "web": "https://sosdza.edupage.org/",
+  "ziaci": 467
  },
  {
   "eduid": "100009235",
@@ -6837,22 +6792,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://robotnik.edupage.org/",
-  "ziaci": 351
- },
- {
-  "eduid": "100009236",
-  "kodsko": "037982354",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Žilinský",
-  "okres": "511",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola",
-  "ulica": "Saleziánska 18",
-  "miesto": "Žilina",
-  "psc": "01001",
-  "web": "https://ssosza.edupage.org/",
-  "ziaci": 131
+  "ziaci": 356
  },
  {
   "eduid": "100009260",
@@ -6866,8 +6806,8 @@
   "ulica": "Tulipánová 2",
   "miesto": "Žilina",
   "psc": "01162",
-  "web": "https://sosstavebna.edupage.org/",
-  "ziaci": 518
+  "web": "https://sosstavebna.sk",
+  "ziaci": 539
  },
  {
   "eduid": "100009279",
@@ -6882,7 +6822,7 @@
   "miesto": "Žilina",
   "psc": "01001",
   "web": "https://spssza.edupage.org/",
-  "ziaci": 610
+  "ziaci": 621
  },
  {
   "eduid": "100009280",
@@ -6897,7 +6837,7 @@
   "miesto": "Žilina",
   "psc": "01157",
   "web": "https://oavoza.edupage.org/",
-  "ziaci": 406
+  "ziaci": 425
  },
  {
   "eduid": "100009283",
@@ -6911,8 +6851,8 @@
   "ulica": "Vysokoškolákov 13",
   "miesto": "Žilina",
   "psc": "01008",
-  "web": "www.oata.sk",
-  "ziaci": 184
+  "web": "https://oata.sk",
+  "ziaci": 190
  },
  {
   "eduid": "100009338",
@@ -6927,7 +6867,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97518",
   "web": "www.spsjm.sk",
-  "ziaci": 704
+  "ziaci": 727
  },
  {
   "eduid": "100009346",
@@ -6942,7 +6882,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97429",
   "web": "https://szsbb.eu",
-  "ziaci": 591
+  "ziaci": 590
  },
  {
   "eduid": "100017472",
@@ -6957,7 +6897,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97405",
   "web": "https://stavebnabb.edupage.org/",
-  "ziaci": 347
+  "ziaci": 352
  },
  {
   "eduid": "100009419",
@@ -6967,27 +6907,12 @@
   "kraj": "Banskobystrický",
   "okres": "601",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola",
+  "nazov": "Stredná odborná škola Milana Hodžu",
   "ulica": "Pod Banošom 80",
   "miesto": "Banská Bystrica",
   "psc": "97411",
-  "web": "https://sosbanbb.edupage.org/",
-  "ziaci": 783
- },
- {
-  "eduid": "100017471",
-  "kodsko": "037956108",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Banskobystrický",
-  "okres": "601",
-  "zriadovatel": "krajská",
-  "nazov": "Spojená škola",
-  "ulica": "Školská 7",
-  "miesto": "Banská Bystrica",
-  "psc": "97401",
-  "web": "https://spojenaskolabb.edupage.org/",
-  "ziaci": 688
+  "web": "https://sosbanbb.sk/",
+  "ziaci": 813
  },
  {
   "eduid": "100009348",
@@ -7002,7 +6927,7 @@
   "miesto": "Banská Bystrica",
   "psc": "97573",
   "web": "https://oatabb.edupage.org/",
-  "ziaci": 355
+  "ziaci": 380
  },
  {
   "eduid": "100009350",
@@ -7017,7 +6942,22 @@
   "miesto": "Banská Bystrica",
   "psc": "97590",
   "web": "https://sos-it.edupage.org/",
-  "ziaci": 575
+  "ziaci": 588
+ },
+ {
+  "eduid": "100017471",
+  "kodsko": "037956108",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Banskobystrický",
+  "okres": "601",
+  "zriadovatel": "krajská",
+  "nazov": "Spojená škola",
+  "ulica": "Školská 7",
+  "miesto": "Banská Bystrica",
+  "psc": "97401",
+  "web": "https://spojenaskolabb.sk/",
+  "ziaci": 692
  },
  {
   "eduid": "100019972",
@@ -7032,7 +6972,7 @@
   "miesto": "Banská Štiavnica",
   "psc": "96915",
   "web": "https://mikovini.edupage.org/",
-  "ziaci": 343
+  "ziaci": 341
  },
  {
   "eduid": "100009601",
@@ -7047,7 +6987,7 @@
   "miesto": "Banská Štiavnica",
   "psc": "96901",
   "web": "https://soslbs.edupage.org/",
-  "ziaci": 301
+  "ziaci": 305
  },
  {
   "eduid": "100009609",
@@ -7062,7 +7002,7 @@
   "miesto": "Banská Štiavnica",
   "psc": "96916",
   "web": "https://sha12.edupage.org/",
-  "ziaci": 78
+  "ziaci": 85
  },
  {
   "eduid": "100017473",
@@ -7077,7 +7017,7 @@
   "miesto": "Banská Štiavnica",
   "psc": "96901",
   "web": "https://katgymbs.edupage.org/",
-  "ziaci": 93
+  "ziaci": 95
  },
  {
   "eduid": "100011403",
@@ -7092,7 +7032,7 @@
   "miesto": "Brezno",
   "psc": "97746",
   "web": "https://ssbrezno.edupage.org/",
-  "ziaci": 304
+  "ziaci": 302
  },
  {
   "eduid": "100020702",
@@ -7107,7 +7047,7 @@
   "miesto": "Brezno",
   "psc": "97701",
   "web": "https://habrezno.edupage.org/",
-  "ziaci": 280
+  "ziaci": 281
  },
  {
   "eduid": "100009698",
@@ -7122,7 +7062,7 @@
   "miesto": "Brezno",
   "psc": "97701",
   "web": "https://ssospebgbrezno.edupage.org/",
-  "ziaci": 442
+  "ziaci": 414
  },
  {
   "eduid": "100020773",
@@ -7137,7 +7077,7 @@
   "miesto": "Detva",
   "psc": "96212",
   "web": "https://sssdetva.edupage.org/",
-  "ziaci": 538
+  "ziaci": 542
  },
  {
   "eduid": "100020703",
@@ -7152,7 +7092,7 @@
   "miesto": "Krupina",
   "psc": "96301",
   "web": "https://gasasoskrupina.edupage.org/",
-  "ziaci": 300
+  "ziaci": 293
  },
  {
   "eduid": "100020704",
@@ -7167,7 +7107,7 @@
   "miesto": "Fiľakovo",
   "psc": "98615",
   "web": "https://gymfilakovo.edupage.org/",
-  "ziaci": 349
+  "ziaci": 344
  },
  {
   "eduid": "100010065",
@@ -7182,7 +7122,7 @@
   "miesto": "Lučenec",
   "psc": "98418",
   "web": "https://pasaluc.edupage.org/",
-  "ziaci": 386
+  "ziaci": 420
  },
  {
   "eduid": "100010078",
@@ -7197,7 +7137,7 @@
   "miesto": "Lučenec",
   "psc": "98417",
   "web": "https://szslc.edupage.org/",
-  "ziaci": 248
+  "ziaci": 282
  },
  {
   "eduid": "100020705",
@@ -7212,7 +7152,7 @@
   "miesto": "Lučenec",
   "psc": "98401",
   "web": "https://sostlc.edupage.org/",
-  "ziaci": 483
+  "ziaci": 504
  },
  {
   "eduid": "100010121",
@@ -7227,7 +7167,7 @@
   "miesto": "Lučenec",
   "psc": "98401",
   "web": "https://soshsadlc.edupage.org/",
-  "ziaci": 585
+  "ziaci": 623
  },
  {
   "eduid": "100017477",
@@ -7242,7 +7182,7 @@
   "miesto": "Poltár",
   "psc": "98701",
   "web": "https://sspolt.edupage.org/",
-  "ziaci": 152
+  "ziaci": 159
  },
  {
   "eduid": "100020701",
@@ -7257,7 +7197,7 @@
   "miesto": "Revúca",
   "psc": "05001",
   "web": "https://gmk.edupage.org/",
-  "ziaci": 273
+  "ziaci": 257
  },
  {
   "eduid": "100010332",
@@ -7272,7 +7212,7 @@
   "miesto": "Revúca",
   "psc": "05001",
   "web": "https://ssosra.edupage.org/",
-  "ziaci": 208
+  "ziaci": 192
  },
  {
   "eduid": "100010354",
@@ -7287,7 +7227,7 @@
   "miesto": "Tornaľa",
   "psc": "98201",
   "web": "https://sostornala.edupage.org/",
-  "ziaci": 254
+  "ziaci": 262
  },
  {
   "eduid": "100010417",
@@ -7302,7 +7242,7 @@
   "miesto": "Hnúšťa",
   "psc": "98111",
   "web": "https://soshnusta.edupage.org/",
-  "ziaci": 272
+  "ziaci": 298
  },
  {
   "eduid": "100003191",
@@ -7316,8 +7256,8 @@
   "ulica": "L. Novomeského 2070",
   "miesto": "Rimavská Sobota",
   "psc": "97901",
-  "web": "https://ssosrs.edupage.org/",
-  "ziaci": 257
+  "web": "ssosrs.sk",
+  "ziaci": 271
  },
  {
   "eduid": "100011407",
@@ -7331,8 +7271,8 @@
   "ulica": "Okružná 61",
   "miesto": "Rimavská Sobota",
   "psc": "97901",
-  "web": "https://spojskolrs.edupage.org/",
-  "ziaci": 449
+  "web": "www.sostap.sk",
+  "ziaci": 461
  },
  {
   "eduid": "100010576",
@@ -7347,7 +7287,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97901",
   "web": "https://sososrs.edupage.org/",
-  "ziaci": 543
+  "ziaci": 513
  },
  {
   "eduid": "100020774",
@@ -7361,8 +7301,8 @@
   "ulica": "Školská 21",
   "miesto": "Veľký Krtíš",
   "psc": "99001",
-  "web": "https://ssmk.edupage.org/",
-  "ziaci": 885
+  "web": "https://www.ssvk.sk/",
+  "ziaci": 688
  },
  {
   "eduid": "100010843",
@@ -7377,7 +7317,7 @@
   "miesto": "Očová",
   "psc": "96223",
   "web": "https://skolaistoty.edupage.org/",
-  "ziaci": 126
+  "ziaci": 112
  },
  {
   "eduid": "100010920",
@@ -7392,7 +7332,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://phsu.edupage.org/",
-  "ziaci": 35
+  "ziaci": 51
  },
  {
   "eduid": "100010905",
@@ -7406,8 +7346,8 @@
   "ulica": "J. Kozáčeka 4",
   "miesto": "Zvolen",
   "psc": "96001",
-  "web": "https://szszvolen.edupage.org/",
-  "ziaci": 416
+  "web": "https://www.szszv.eu/sk",
+  "ziaci": 460
  },
  {
   "eduid": "100010913",
@@ -7421,8 +7361,8 @@
   "ulica": "Jabloňová 1351",
   "miesto": "Zvolen",
   "psc": "96001",
-  "web": "https://soshotel.edupage.org/",
-  "ziaci": 524
+  "web": "https://soshotel.sk/",
+  "ziaci": 542
  },
  {
   "eduid": "100010928",
@@ -7437,7 +7377,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://sosdrev.edupage.org/",
-  "ziaci": 418
+  "ziaci": 398
  },
  {
   "eduid": "100010940",
@@ -7452,7 +7392,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://ssuszv.edupage.org/",
-  "ziaci": 177
+  "ziaci": 162
  },
  {
   "eduid": "100010942",
@@ -7466,8 +7406,8 @@
   "ulica": "Nám. Mládeže 587/17",
   "miesto": "Zvolen",
   "psc": "96001",
-  "web": "https://skolapodnikania.edupage.org/",
-  "ziaci": 113
+  "web": "https://skolapodnikania.edupage.org/ https://skolapodnikania.sk/",
+  "ziaci": 106
  },
  {
   "eduid": "100010965",
@@ -7482,7 +7422,7 @@
   "miesto": "Zvolen",
   "psc": "96001",
   "web": "https://dopravnazv.edupage.org/",
-  "ziaci": 353
+  "ziaci": 343
  },
  {
   "eduid": "100010987",
@@ -7496,8 +7436,8 @@
   "ulica": "Kyslá 214",
   "miesto": "Hodruša-Hámre",
   "psc": "96661",
-  "web": "https://ssushh.sk",
-  "ziaci": 98
+  "web": "www.ssushh.sk",
+  "ziaci": 85
  },
  {
   "eduid": "100011051",
@@ -7512,7 +7452,7 @@
   "miesto": "Žarnovica",
   "psc": "96681",
   "web": "https://soszc.edupage.org/",
-  "ziaci": 225
+  "ziaci": 180
  },
  {
   "eduid": "100011076",
@@ -7527,7 +7467,7 @@
   "miesto": "Hliník nad Hronom",
   "psc": "96601",
   "web": "https://ssoshlinik.edupage.org/",
-  "ziaci": 74
+  "ziaci": 76
  },
  {
   "eduid": "100011199",
@@ -7542,7 +7482,7 @@
   "miesto": "Žiar nad Hronom",
   "psc": "96501",
   "web": "https://ssost.edupage.org/",
-  "ziaci": 213
+  "ziaci": 203
  },
  {
   "eduid": "100011209",
@@ -7556,8 +7496,8 @@
   "ulica": "Jilemnického 1282",
   "miesto": "Žiar nad Hronom",
   "psc": "96501",
-  "web": "https://hotelovkazh.edupage.org/",
-  "ziaci": 376
+  "web": "https://hotelovkaziar.sk",
+  "ziaci": 418
  },
  {
   "eduid": "100011226",
@@ -7572,7 +7512,7 @@
   "miesto": "Žiar nad Hronom",
   "psc": "96501",
   "web": "https://soazh.edupage.org/",
-  "ziaci": 88
+  "ziaci": 90
  },
  {
   "eduid": "100011434",
@@ -7587,7 +7527,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://ssosbj.edupage.org/",
-  "ziaci": 318
+  "ziaci": 311
  },
  {
   "eduid": "100011452",
@@ -7602,7 +7542,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://spsbj.edupage.org/",
-  "ziaci": 399
+  "ziaci": 397
  },
  {
   "eduid": "100011488",
@@ -7617,7 +7557,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://sosehs.edupage.org/",
-  "ziaci": 350
+  "ziaci": 311
  },
  {
   "eduid": "100017483",
@@ -7632,7 +7572,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://spojenaskola.edupage.org/",
-  "ziaci": 264
+  "ziaci": 254
  },
  {
   "eduid": "100011768",
@@ -7647,7 +7587,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://zsshumenne.edupage.org/",
-  "ziaci": 259
+  "ziaci": 272
  },
  {
   "eduid": "100011781",
@@ -7662,7 +7602,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://oahe.edupage.org/",
-  "ziaci": 230
+  "ziaci": 238
  },
  {
   "eduid": "100011364",
@@ -7677,7 +7617,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://spsaebghe.edupage.org/",
-  "ziaci": 260
+  "ziaci": 241
  },
  {
   "eduid": "100011811",
@@ -7692,7 +7632,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://szshe.edupage.org/",
-  "ziaci": 279
+  "ziaci": 284
  },
  {
   "eduid": "100011814",
@@ -7707,7 +7647,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://sluzhe.edupage.org/",
-  "ziaci": 313
+  "ziaci": 314
  },
  {
   "eduid": "100011838",
@@ -7722,7 +7662,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://soshe.edupage.org/",
-  "ziaci": 169
+  "ziaci": 195
  },
  {
   "eduid": "100011842",
@@ -7737,37 +7677,22 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://hahe.edupage.org/",
-  "ziaci": 124
+  "ziaci": 106
  },
  {
-  "eduid": "100012031",
-  "kodsko": "000162175",
-  "typ": "odborná",
-  "druh": "452",
-  "kraj": "Prešovský",
-  "okres": "703",
-  "zriadovatel": "krajská",
-  "nazov": "Hotelová akadémia Otta Brucknera",
-  "ulica": "Dr. Alexandra 29A",
-  "miesto": "Kežmarok",
-  "psc": "06015",
-  "web": "https://haobkk.edupage.org/",
-  "ziaci": 191
- },
- {
-  "eduid": "100012009",
-  "kodsko": "037880012",
+  "eduid": "100020795",
+  "kodsko": "057285519",
   "typ": "odborná",
   "druh": "410",
   "kraj": "Prešovský",
   "okres": "703",
   "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola",
+  "nazov": "Stredná odborná škola a Hotelová akadémia Otta Brucknera",
   "ulica": "Garbiarska 1",
   "miesto": "Kežmarok",
   "psc": "06001",
-  "web": "https://sos-garbiarska1-kk.edupage.org/",
-  "ziaci": 360
+  "web": "https://garbina.edupage.org/",
+  "ziaci": 541
  },
  {
   "eduid": "100012027",
@@ -7782,7 +7707,7 @@
   "miesto": "Kežmarok",
   "psc": "06001",
   "web": "https://soskusnierskakk.edupage.org/",
-  "ziaci": 645
+  "ziaci": 646
  },
  {
   "eduid": "100017988",
@@ -7797,22 +7722,7 @@
   "miesto": "Kežmarok",
   "psc": "06001",
   "web": "https://sukromnaspojenaskola-ssos.edupage.org/",
-  "ziaci": 446
- },
- {
-  "eduid": "100012044",
-  "kodsko": "036155667",
-  "typ": "odborná",
-  "druh": "473",
-  "kraj": "Prešovský",
-  "okres": "703",
-  "zriadovatel": "krajská",
-  "nazov": "Škola umeleckého priemyslu",
-  "ulica": "Slavkovská 19",
-  "miesto": "Kežmarok",
-  "psc": "06001",
-  "web": "https://suskk.edupage.org/",
-  "ziaci": 172
+  "ziaci": 333
  },
  {
   "eduid": "100012208",
@@ -7827,7 +7737,7 @@
   "miesto": "Levoča",
   "psc": "05411",
   "web": "https://spgslevoca.edupage.org/",
-  "ziaci": 461
+  "ziaci": 386
  },
  {
   "eduid": "100012237",
@@ -7842,7 +7752,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://szslevoca.edupage.org/",
-  "ziaci": 476
+  "ziaci": 500
  },
  {
   "eduid": "100012241",
@@ -7857,7 +7767,7 @@
   "miesto": "Levoča",
   "psc": "05427",
   "web": "https://sosmplevoca.edupage.org/",
-  "ziaci": 263
+  "ziaci": 311
  },
  {
   "eduid": "100012488",
@@ -7871,8 +7781,8 @@
   "ulica": "Hlavná 1400/1",
   "miesto": "Poprad",
   "psc": "05951",
-  "web": "https://sosematej.edupage.org/",
-  "ziaci": 322
+  "web": "https://sosematej.sk",
+  "ziaci": 338
  },
  {
   "eduid": "100012436",
@@ -7887,7 +7797,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://sospoprad.edupage.org/",
-  "ziaci": 307
+  "ziaci": 328
  },
  {
   "eduid": "100012442",
@@ -7902,7 +7812,7 @@
   "miesto": "Poprad",
   "psc": "05850",
   "web": "https://szspp.edupage.org/",
-  "ziaci": 303
+  "ziaci": 308
  },
  {
   "eduid": "100012443",
@@ -7917,7 +7827,7 @@
   "miesto": "Poprad",
   "psc": "05846",
   "web": "https://spspp.edupage.org/",
-  "ziaci": 501
+  "ziaci": 529
  },
  {
   "eduid": "100012445",
@@ -7932,7 +7842,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://oapoprad.edupage.org/",
-  "ziaci": 341
+  "ziaci": 353
  },
  {
   "eduid": "100012447",
@@ -7947,7 +7857,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://sospp.edupage.org/",
-  "ziaci": 432
+  "ziaci": 415
  },
  {
   "eduid": "100012473",
@@ -7962,7 +7872,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://ssosta.edupage.org/",
-  "ziaci": 453
+  "ziaci": 455
  },
  {
   "eduid": "100012483",
@@ -7977,7 +7887,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://ssossnp.edupage.org/",
-  "ziaci": 466
+  "ziaci": 472
  },
  {
   "eduid": "100012536",
@@ -7992,7 +7902,7 @@
   "miesto": "Svit",
   "psc": "05921",
   "web": "https://sossvit.edupage.org/",
-  "ziaci": 429
+  "ziaci": 432
  },
  {
   "eduid": "100012583",
@@ -8006,8 +7916,8 @@
   "ulica": "Horný Smokovec 17026",
   "miesto": "Vysoké Tatry",
   "psc": "06201",
-  "web": "https://sos-smokovec.edupage.org/",
-  "ziaci": 321
+  "web": "sos-hotelova.sk",
+  "ziaci": 338
  },
  {
   "eduid": "100012787",
@@ -8022,7 +7932,7 @@
   "miesto": "Prešov",
   "psc": "08085",
   "web": "https://hapo.edupage.org/",
-  "ziaci": 331
+  "ziaci": 339
  },
  {
   "eduid": "100012813",
@@ -8037,7 +7947,7 @@
   "miesto": "Prešov",
   "psc": "08004",
   "web": "https://spspo.edupage.org/",
-  "ziaci": 443
+  "ziaci": 449
  },
  {
   "eduid": "100012842",
@@ -8052,7 +7962,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://szssvbazpo.edupage.org/",
-  "ziaci": 369
+  "ziaci": 370
  },
  {
   "eduid": "100012846",
@@ -8067,7 +7977,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://sospg.edupage.org/",
-  "ziaci": 494
+  "ziaci": 511
  },
  {
   "eduid": "100018405",
@@ -8081,8 +7991,8 @@
   "ulica": "Kollárova 10",
   "miesto": "Prešov",
   "psc": "08001",
-  "web": "https://slspo.edupage.org/",
-  "ziaci": 365
+  "web": "https://slspo.sk/",
+  "ziaci": 363
  },
  {
   "eduid": "100012855",
@@ -8097,7 +8007,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://zsssluz.edupage.org/",
-  "ziaci": 327
+  "ziaci": 343
  },
  {
   "eduid": "100019431",
@@ -8112,7 +8022,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://sospodnikaniapresov.edupage.org/",
-  "ziaci": 419
+  "ziaci": 439
  },
  {
   "eduid": "100012925",
@@ -8127,7 +8037,7 @@
   "miesto": "Prešov",
   "psc": "08047",
   "web": "https://spse-po.edupage.org/",
-  "ziaci": 682
+  "ziaci": 704
  },
  {
   "eduid": "100012926",
@@ -8142,7 +8052,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://spsstavpo.edupage.org/",
-  "ziaci": 377
+  "ziaci": 419
  },
  {
   "eduid": "100012929",
@@ -8157,7 +8067,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://skolamladost.edupage.org/",
-  "ziaci": 342
+  "ziaci": 352
  },
  {
   "eduid": "100012924",
@@ -8172,22 +8082,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://soapo.edupage.org/",
-  "ziaci": 80
- },
- {
-  "eduid": "100012945",
-  "kodsko": "017078482",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Prešovský",
-  "okres": "707",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola gastronómie a služieb",
-  "ulica": "Sídlisko duklianskych hrd",
-  "miesto": "Prešov",
-  "psc": "08134",
-  "web": "https://gastrosos.edupage.org/",
-  "ziaci": 399
+  "ziaci": 87
  },
  {
   "eduid": "100012949",
@@ -8202,22 +8097,37 @@
   "miesto": "Prešov",
   "psc": "08024",
   "web": "https://szspo.edupage.org/",
-  "ziaci": 768
+  "ziaci": 771
  },
  {
-  "eduid": "100012960",
-  "kodsko": "037784722",
+  "eduid": "100020989",
+  "kodsko": "057504300",
   "typ": "odborná",
   "druh": "410",
   "kraj": "Prešovský",
   "okres": "707",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola ELBA",
+  "nazov": "Súkromná spojená škola ELBA",
   "ulica": "Smetanova 2",
   "miesto": "Prešov",
-  "psc": "08001",
+  "psc": "08005",
   "web": "https://ssoselba.edupage.org/",
-  "ziaci": 304
+  "ziaci": 366
+ },
+ {
+  "eduid": "100012945",
+  "kodsko": "017078482",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Prešovský",
+  "okres": "707",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola gastronómie a služieb",
+  "ulica": "Sídlisko duklianskych hrd",
+  "miesto": "Prešov",
+  "psc": "08134",
+  "web": "https://gastrosos.edupage.org/",
+  "ziaci": 407
  },
  {
   "eduid": "100012995",
@@ -8232,7 +8142,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://sup-po.edupage.org/",
-  "ziaci": 257
+  "ziaci": 254
  },
  {
   "eduid": "100013001",
@@ -8247,7 +8157,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://sost-po.edupage.org/",
-  "ziaci": 548
+  "ziaci": 479
  },
  {
   "eduid": "100012853",
@@ -8262,7 +8172,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://sosdpo.edupage.org/",
-  "ziaci": 323
+  "ziaci": 327
  },
  {
   "eduid": "100013188",
@@ -8277,7 +8187,7 @@
   "miesto": "Lipany",
   "psc": "08271",
   "web": "https://soslipany.edupage.org/",
-  "ziaci": 364
+  "ziaci": 354
  },
  {
   "eduid": "100017509",
@@ -8292,7 +8202,7 @@
   "miesto": "Sabinov",
   "psc": "08301",
   "web": "https://sossb.edupage.org/",
-  "ziaci": 460
+  "ziaci": 464
  },
  {
   "eduid": "100013363",
@@ -8307,7 +8217,7 @@
   "miesto": "Snina",
   "psc": "06901",
   "web": "https://sps-snina.edupage.org/",
-  "ziaci": 232
+  "ziaci": 229
  },
  {
   "eduid": "100013366",
@@ -8322,7 +8232,7 @@
   "miesto": "Snina",
   "psc": "06927",
   "web": "https://zsssnina.edupage.org/",
-  "ziaci": 240
+  "ziaci": 252
  },
  {
   "eduid": "100018424",
@@ -8337,7 +8247,7 @@
   "miesto": "Podolínec",
   "psc": "06503",
   "web": "https://sskhi.edupage.org/",
-  "ziaci": 181
+  "ziaci": 185
  },
  {
   "eduid": "100019024",
@@ -8351,8 +8261,8 @@
   "ulica": "Jarmočná 108",
   "miesto": "Stará Ľubovňa",
   "psc": "06401",
-  "web": "http://www.ssjsl.sk/",
-  "ziaci": 753
+  "web": "https://kampussl.edupage.org/",
+  "ziaci": 741
  },
  {
   "eduid": "100013636",
@@ -8367,7 +8277,7 @@
   "miesto": "Stropkov",
   "psc": "09112",
   "web": "https://sosesp.edupage.org/",
-  "ziaci": 450
+  "ziaci": 455
  },
  {
   "eduid": "100013679",
@@ -8382,7 +8292,7 @@
   "miesto": "Giraltovce",
   "psc": "08701",
   "web": "https://ssosgiraltovce.edupage.org/",
-  "ziaci": 302
+  "ziaci": 281
  },
  {
   "eduid": "100013759",
@@ -8397,7 +8307,7 @@
   "miesto": "Svidník",
   "psc": "08901",
   "web": "https://sossvidnik.edupage.org/",
-  "ziaci": 314
+  "ziaci": 331
  },
  {
   "eduid": "100013763",
@@ -8407,11 +8317,11 @@
   "kraj": "Prešovský",
   "okres": "712",
   "zriadovatel": "krajská",
-  "nazov": "Obchodná akadémia ako organizačná zložka Spojenej školy",
+  "nazov": "Obchodná akadémia - organizačná zložka",
   "ulica": "Centrálna 464",
   "miesto": "Svidník",
   "psc": "08901",
-  "web": "https://spojskola.edupage.org/",
+  "web": null,
   "ziaci": 102
  },
  {
@@ -8427,7 +8337,7 @@
   "miesto": "Svidník",
   "psc": "08901",
   "web": "https://supsvidnik.edupage.org/",
-  "ziaci": 121
+  "ziaci": 127
  },
  {
   "eduid": "100013803",
@@ -8442,22 +8352,7 @@
   "miesto": "Svidník",
   "psc": "08901",
   "web": "https://szssk.edupage.org/",
-  "ziaci": 169
- },
- {
-  "eduid": "100017518",
-  "kodsko": "042076439",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Prešovský",
-  "okres": "713",
-  "zriadovatel": "krajská",
-  "nazov": "Spojená škola",
-  "ulica": "Čaklov 249",
-  "miesto": "Čaklov",
-  "psc": "09435",
-  "web": "https://ss-caklov.edupage.org/",
-  "ziaci": 212
+  "ziaci": 189
  },
  {
   "eduid": "100014020",
@@ -8472,7 +8367,7 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09301",
   "web": "https://sosvt.edupage.org/",
-  "ziaci": 380
+  "ziaci": 368
  },
  {
   "eduid": "100014043",
@@ -8487,7 +8382,7 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09335",
   "web": "https://oavranov.edupage.org/",
-  "ziaci": 225
+  "ziaci": 226
  },
  {
   "eduid": "100014054",
@@ -8502,7 +8397,22 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09301",
   "web": "https://sosdvv.edupage.org/",
-  "ziaci": 268
+  "ziaci": 272
+ },
+ {
+  "eduid": "100017518",
+  "kodsko": "042076439",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Prešovský",
+  "okres": "713",
+  "zriadovatel": "krajská",
+  "nazov": "Spojená škola",
+  "ulica": "Čaklov 249",
+  "miesto": "Čaklov",
+  "psc": "09435",
+  "web": "https://www.sscaklov.sk/",
+  "ziaci": 239
  },
  {
   "eduid": "100020734",
@@ -8517,7 +8427,7 @@
   "miesto": "Gelnica",
   "psc": "05601",
   "web": null,
-  "ziaci": 490
+  "ziaci": 475
  },
  {
   "eduid": "100014610",
@@ -8531,8 +8441,8 @@
   "ulica": "Komenského 44",
   "miesto": "Košice-Sever",
   "psc": "04001",
-  "web": "https://www.spseke.sk",
-  "ziaci": 851
+  "web": "https://spseke.sk/",
+  "ziaci": 841
  },
  {
   "eduid": "100014641",
@@ -8547,7 +8457,7 @@
   "miesto": "Košice-Sever",
   "psc": "04001",
   "web": "https://oake.edupage.org/",
-  "ziaci": 578
+  "ziaci": 573
  },
  {
   "eduid": "100014668",
@@ -8562,7 +8472,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://sosbocatiuske.edupage.org/",
-  "ziaci": 401
+  "ziaci": 396
  },
  {
   "eduid": "100014672",
@@ -8577,7 +8487,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://ipari.edupage.org/",
-  "ziaci": 141
+  "ziaci": 131
  },
  {
   "eduid": "100014673",
@@ -8592,7 +8502,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://spsdke.edupage.org/",
-  "ziaci": 354
+  "ziaci": 341
  },
  {
   "eduid": "100014680",
@@ -8607,7 +8517,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://supke.edupage.org/",
-  "ziaci": 338
+  "ziaci": 336
  },
  {
   "eduid": "100014686",
@@ -8622,7 +8532,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://priemyslovka.edupage.org/",
-  "ziaci": 343
+  "ziaci": 357
  },
  {
   "eduid": "100014692",
@@ -8636,8 +8546,23 @@
   "ulica": "Lermontovova 1",
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
-  "web": "www.stavke.sk",
-  "ziaci": 375
+  "web": "https://stavke.sk",
+  "ziaci": 413
+ },
+ {
+  "eduid": "100014703",
+  "kodsko": "000606766",
+  "typ": "odborná",
+  "druh": "487",
+  "kraj": "Košický",
+  "okres": "802",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná zdravotnícka škola",
+  "ulica": "Moyzesova 17",
+  "miesto": "Košice-Staré Mesto",
+  "psc": "04176",
+  "web": "www.moyzeska.sk",
+  "ziaci": 487
  },
  {
   "eduid": "100014702",
@@ -8652,22 +8577,7 @@
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://szssvalzbetyke.edupage.org/",
-  "ziaci": 393
- },
- {
-  "eduid": "100014703",
-  "kodsko": "000606766",
-  "typ": "odborná",
-  "druh": "487",
-  "kraj": "Košický",
-  "okres": "802",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná zdravotnícka škola",
-  "ulica": "Moyzesova 17",
-  "miesto": "Košice-Staré Mesto",
-  "psc": "04176",
-  "web": "https://www.moyzeska.sk",
-  "ziaci": 445
+  "ziaci": 402
  },
  {
   "eduid": "100014714",
@@ -8681,8 +8591,8 @@
   "ulica": "Palackého 14",
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
-  "web": "https://soszke.edupage.org",
-  "ziaci": 354
+  "web": "https://soszke.edupage.org/",
+  "ziaci": 346
  },
  {
   "eduid": "100014693",
@@ -8692,27 +8602,12 @@
   "kraj": "Košický",
   "okres": "802",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromná stredná odborná škola ekonomická KOŠICKÁ AKADÉMIA",
+  "nazov": "Súkromná stredná odborná škola KOŠICKÁ AKADÉMIA",
   "ulica": "Tajovského 15",
   "miesto": "Košice-Staré Mesto",
   "psc": "04001",
   "web": "https://kadavinci.edupage.org/",
-  "ziaci": 118
- },
- {
-  "eduid": "100014817",
-  "kodsko": "017050367",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Košický",
-  "okres": "803",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola priemyselných technológii",
-  "ulica": "Učňovská 5",
-  "miesto": "Košice-Šaca",
-  "psc": "04015",
-  "web": "www.sossaca.sk",
-  "ziaci": 473
+  "ziaci": 123
  },
  {
   "eduid": "100014863",
@@ -8730,6 +8625,21 @@
   "ziaci": 209
  },
  {
+  "eduid": "100014817",
+  "kodsko": "017050367",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Košický",
+  "okres": "803",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola priemyselných technológii",
+  "ulica": "Učňovská 5",
+  "miesto": "Košice-Šaca",
+  "psc": "04015",
+  "web": "https://sossaca.edupage.org/",
+  "ziaci": 448
+ },
+ {
   "eduid": "100014940",
   "kodsko": "031313833",
   "typ": "odborná",
@@ -8742,7 +8652,7 @@
   "miesto": "Košice-Dargovských hrdino",
   "psc": "04022",
   "web": "https://ssoset.edupage.org/",
-  "ziaci": 262
+  "ziaci": 243
  },
  {
   "eduid": "100014960",
@@ -8757,7 +8667,7 @@
   "miesto": "Košice-Barca",
   "psc": "04017",
   "web": "https://sosvet.edupage.org/",
-  "ziaci": 313
+  "ziaci": 321
  },
  {
   "eduid": "100014969",
@@ -8772,7 +8682,7 @@
   "miesto": "Košice-Juh",
   "psc": "04011",
   "web": "https://gemke.edupage.org/",
-  "ziaci": 279
+  "ziaci": 303
  },
  {
   "eduid": "100014975",
@@ -8787,7 +8697,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://hotelovake.edupage.org/",
-  "ziaci": 398
+  "ziaci": 424
  },
  {
   "eduid": "100014976",
@@ -8802,22 +8712,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://kspgs.edupage.org/",
-  "ziaci": 236
- },
- {
-  "eduid": "100014978",
-  "kodsko": "000159433",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Košický",
-  "okres": "805",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola poľnohospodárstva a služieb na vidieku",
-  "ulica": "Kukučínova 23",
-  "miesto": "Košice-Juh",
-  "psc": "04012",
-  "web": "https://sospasnavkosice.edupage.org/",
-  "ziaci": 369
+  "ziaci": 225
  },
  {
   "eduid": "100014979",
@@ -8832,7 +8727,22 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://soskuke.edupage.org/",
-  "ziaci": 748
+  "ziaci": 723
+ },
+ {
+  "eduid": "100014978",
+  "kodsko": "000159433",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Košický",
+  "okres": "805",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola poľnohospodárstva a služieb na vidieku",
+  "ulica": "Kukučínova 23",
+  "miesto": "Košice-Juh",
+  "psc": "04012",
+  "web": "https://sospasnavkosice.edupage.org/",
+  "ziaci": 365
  },
  {
   "eduid": "100014977",
@@ -8847,7 +8757,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://sukromnasospamiko.edupage.org/",
-  "ziaci": 100
+  "ziaci": 95
  },
  {
   "eduid": "100014982",
@@ -8862,7 +8772,7 @@
   "miesto": "Košice-Juh",
   "psc": "04137",
   "web": "https://kukucinka.edupage.org/",
-  "ziaci": 549
+  "ziaci": 506
  },
  {
   "eduid": "100014986",
@@ -8877,7 +8787,7 @@
   "miesto": "Košice-Juh",
   "psc": "04199",
   "web": "https://sosake.edupage.org/",
-  "ziaci": 420
+  "ziaci": 402
  },
  {
   "eduid": "100014987",
@@ -8892,7 +8802,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://ostrov.edupage.org/",
-  "ziaci": 763
+  "ziaci": 697
  },
  {
   "eduid": "100014917",
@@ -8907,7 +8817,7 @@
   "miesto": "Košice-Juh",
   "psc": "04001",
   "web": "https://spark.edupage.org/",
-  "ziaci": 359
+  "ziaci": 391
  },
  {
   "eduid": "100015035",
@@ -8922,7 +8832,7 @@
   "miesto": "Košice-Nad jazerom",
   "psc": "04012",
   "web": "https://ssosbuke.edupage.org/",
-  "ziaci": 444
+  "ziaci": 427
  },
  {
   "eduid": "100015040",
@@ -8937,7 +8847,7 @@
   "miesto": "Košice-Nad jazerom",
   "psc": "04012",
   "web": "https://ssoske.edupage.org/",
-  "ziaci": 72
+  "ziaci": 51
  },
  {
   "eduid": "100015064",
@@ -8952,7 +8862,7 @@
   "miesto": "Košice-Nad jazerom",
   "psc": "04012",
   "web": "https://polarka.edupage.org/",
-  "ziaci": 201
+  "ziaci": 206
  },
  {
   "eduid": "100020735",
@@ -8967,7 +8877,7 @@
   "miesto": "Moldava nad Bodvou",
   "psc": "04501",
   "web": "https://gymmoldava.edupage.org/",
-  "ziaci": 446
+  "ziaci": 438
  },
  {
   "eduid": "100016626",
@@ -8982,7 +8892,7 @@
   "miesto": "Malčice",
   "psc": "07206",
   "web": "https://ssosnovacesta.edupage.org/",
-  "ziaci": 138
+  "ziaci": 140
  },
  {
   "eduid": "100015526",
@@ -8997,7 +8907,7 @@
   "miesto": "Michalovce",
   "psc": "07101",
   "web": "https://oami.edupage.org/",
-  "ziaci": 242
+  "ziaci": 253
  },
  {
   "eduid": "100015531",
@@ -9012,7 +8922,7 @@
   "miesto": "Michalovce",
   "psc": "07101",
   "web": "https://sha-dufincova.edupage.org/",
-  "ziaci": 88
+  "ziaci": 47
  },
  {
   "eduid": "100015545",
@@ -9027,7 +8937,7 @@
   "miesto": "Michalovce",
   "psc": "07101",
   "web": "https://szsmi.edupage.org/",
-  "ziaci": 654
+  "ziaci": 642
  },
  {
   "eduid": "100015563",
@@ -9042,22 +8952,7 @@
   "miesto": "Michalovce",
   "psc": "07192",
   "web": "https://sostmi.edupage.org/",
-  "ziaci": 536
- },
- {
-  "eduid": "100015580",
-  "kodsko": "017078385",
-  "typ": "odborná",
-  "druh": "410",
-  "kraj": "Košický",
-  "okres": "807",
-  "zriadovatel": "krajská",
-  "nazov": "Stredná odborná škola obchodu a služieb",
-  "ulica": "Školská 4",
-  "miesto": "Michalovce",
-  "psc": "07101",
-  "web": "https://sosmi.edupage.org/",
-  "ziaci": 397
+  "ziaci": 537
  },
  {
   "eduid": "100015592",
@@ -9072,7 +8967,22 @@
   "miesto": "Michalovce",
   "psc": "07101",
   "web": "https://soscmmi.edupage.org/",
-  "ziaci": 141
+  "ziaci": 151
+ },
+ {
+  "eduid": "100015580",
+  "kodsko": "017078385",
+  "typ": "odborná",
+  "druh": "410",
+  "kraj": "Košický",
+  "okres": "807",
+  "zriadovatel": "krajská",
+  "nazov": "Stredná odborná škola obchodu a služieb",
+  "ulica": "Školská 4",
+  "miesto": "Michalovce",
+  "psc": "07101",
+  "web": "https://sosmi.edupage.org/",
+  "ziaci": 379
  },
  {
   "eduid": "100015655",
@@ -9087,7 +8997,7 @@
   "miesto": "Strážske",
   "psc": "07222",
   "web": "https://sosstrazske.edupage.org/",
-  "ziaci": 342
+  "ziaci": 347
  },
  {
   "eduid": "100020733",
@@ -9102,7 +9012,7 @@
   "miesto": "Veľké Kapušany",
   "psc": "07901",
   "web": "https://gymkap.edupage.org/",
-  "ziaci": 339
+  "ziaci": 356
  },
  {
   "eduid": "100020731",
@@ -9117,7 +9027,7 @@
   "miesto": "Rožňava",
   "psc": "04801",
   "web": "https://oarv.edupage.org/",
-  "ziaci": 615
+  "ziaci": 605
  },
  {
   "eduid": "100015875",
@@ -9132,7 +9042,7 @@
   "miesto": "Rožňava",
   "psc": "04801",
   "web": "https://sostrv.edupage.org/",
-  "ziaci": 347
+  "ziaci": 340
  },
  {
   "eduid": "100015876",
@@ -9147,7 +9057,7 @@
   "miesto": "Rožňava",
   "psc": "04801",
   "web": "https://spojenaskolarv.edupage.org/",
-  "ziaci": 65
+  "ziaci": 61
  },
  {
   "eduid": "100015893",
@@ -9162,7 +9072,7 @@
   "miesto": "Rožňava",
   "psc": "04801",
   "web": "https://szsrv.edupage.org/",
-  "ziaci": 320
+  "ziaci": 329
  },
  {
   "eduid": "100017540",
@@ -9177,7 +9087,7 @@
   "miesto": "Krompachy",
   "psc": "05342",
   "web": "https://ssos.edupage.org/",
-  "ziaci": 380
+  "ziaci": 411
  },
  {
   "eduid": "100016186",
@@ -9192,7 +9102,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://sosdsnv.edupage.org/",
-  "ziaci": 261
+  "ziaci": 277
  },
  {
   "eduid": "100016200",
@@ -9206,8 +9116,8 @@
   "ulica": "Hviezdoslavova 6",
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
-  "web": "https://strojsnv.edupage.org/",
-  "ziaci": 459
+  "web": "www.spst.sk",
+  "ziaci": 484
  },
  {
   "eduid": "100020732",
@@ -9222,7 +9132,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://soussnv.edupage.org/",
-  "ziaci": 957
+  "ziaci": 949
  },
  {
   "eduid": "100016248",
@@ -9237,7 +9147,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://hotelovkasnv.edupage.org/",
-  "ziaci": 361
+  "ziaci": 360
  },
  {
   "eduid": "100016258",
@@ -9252,7 +9162,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://sosesnv.edupage.org/",
-  "ziaci": 284
+  "ziaci": 278
  },
  {
   "eduid": "100016409",
@@ -9267,7 +9177,7 @@
   "miesto": "Kráľovský Chlmec",
   "psc": "07701",
   "web": "https://sskchlmec.edupage.org/",
-  "ziaci": 401
+  "ziaci": 411
  },
  {
   "eduid": "100014288",
@@ -9282,7 +9192,7 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://ssostv.edupage.org/",
-  "ziaci": 440
+  "ziaci": 445
  },
  {
   "eduid": "100016539",
@@ -9297,7 +9207,7 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://zsskomtv.edupage.org/",
-  "ziaci": 443
+  "ziaci": 468
  },
  {
   "eduid": "100016545",
@@ -9312,7 +9222,7 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://czsstv.edupage.org/",
-  "ziaci": 617
+  "ziaci": 668
  },
  {
   "eduid": "100017377",
@@ -9326,8 +9236,8 @@
   "ulica": "Hrdličkova 17",
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83320",
-  "web": "https://ssihrdlickova.edupage.org/",
-  "ziaci": 82
+  "web": "https://zsihrdlickova.edupage.org/",
+  "ziaci": 79
  },
  {
   "eduid": "100000505",
@@ -9342,7 +9252,7 @@
   "miesto": "Bratislava-Nové Mesto",
   "psc": "83102",
   "web": "https://smnd.edupage.org/",
-  "ziaci": 448
+  "ziaci": 460
  },
  {
   "eduid": "100000661",
@@ -9356,8 +9266,8 @@
   "ulica": "J. Valašťana Dolinského 1",
   "miesto": "Bratislava-Dúbravka",
   "psc": "84101",
-  "web": "www.szsdolba.szm.sk",
-  "ziaci": 8
+  "web": "https://ssdolinskeho.edupage.org/",
+  "ziaci": 6
  },
  {
   "eduid": "100019640",
@@ -9372,7 +9282,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84524",
   "web": "https://oudubba.edupage.org/",
-  "ziaci": 291
+  "ziaci": 302
  },
  {
   "eduid": "100000705",
@@ -9391,17 +9301,17 @@
  },
  {
   "eduid": "100000742",
-  "kodsko": "042363501",
+  "kodsko": "710299796",
   "typ": "špeciálna",
   "druh": "57N",
   "kraj": "Bratislavský",
   "okres": "104",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromné gymnázium pre žiakov so všeobecným intelektovým nadaním CENADA",
+  "nazov": "Súkromné gymnázium pre žiakov so všeobecným intelektovým nadaním CENADA ako organizačná zložka  Súkromnej spojenej školy",
   "ulica": "Majerníkova 60",
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84105",
-  "web": "https://sgcenada.edupage.org/",
+  "web": "https://cenada.edupage.org/",
   "ziaci": 183
  },
  {
@@ -9411,13 +9321,13 @@
   "druh": "585",
   "kraj": "Bratislavský",
   "okres": "104",
-  "zriadovatel": "iná",
+  "zriadovatel": "8",
   "nazov": "Stredná odborná škola pre žiakov s telesným postihnutím",
   "ulica": "Mokrohájska cesta 1",
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84240",
   "web": "https://iprskola.edupage.org/",
-  "ziaci": 167
+  "ziaci": 172
  },
  {
   "eduid": "100017381",
@@ -9432,7 +9342,7 @@
   "miesto": "Bratislava-Karlova Ves",
   "psc": "84413",
   "web": "https://mokrohajska3.edupage.org/",
-  "ziaci": 104
+  "ziaci": 96
  },
  {
   "eduid": "100001061",
@@ -9462,7 +9372,7 @@
   "miesto": "Sološnica",
   "psc": "90637",
   "web": "https://rcsolosnica.edupage.org/",
-  "ziaci": 18
+  "ziaci": 11
  },
  {
   "eduid": "100001144",
@@ -9477,7 +9387,7 @@
   "miesto": "Veľké Leváre",
   "psc": "90873",
   "web": "https://42290049.edupage.org/",
-  "ziaci": 38
+  "ziaci": 37
  },
  {
   "eduid": "100001238",
@@ -9492,7 +9402,7 @@
   "miesto": "Pezinok",
   "psc": "90201",
   "web": "https://szspk.edupage.org/",
-  "ziaci": 12
+  "ziaci": 13
  },
  {
   "eduid": "100001500",
@@ -9507,7 +9417,7 @@
   "miesto": "Senec",
   "psc": "90301",
   "web": "https://sstrnavska.edupage.org/",
-  "ziaci": 9
+  "ziaci": 10
  },
  {
   "eduid": "100001605",
@@ -9522,7 +9432,7 @@
   "miesto": "Dunajská Streda",
   "psc": "92901",
   "web": "https://spojskolads.edupage.org/",
-  "ziaci": 26
+  "ziaci": 27
  },
  {
   "eduid": "100001777",
@@ -9536,8 +9446,8 @@
   "ulica": "Gorkého ulica 90/4",
   "miesto": "Okoč",
   "psc": "93028",
-  "web": "https://spojenaokoc.edupage.org/",
-  "ziaci": 50
+  "web": "https://ouiokoc.edupage.org/",
+  "ziaci": 46
  },
  {
   "eduid": "100002108",
@@ -9552,7 +9462,7 @@
   "miesto": "Sládkovičovo",
   "psc": "92521",
   "web": "https://www.spojenaskolasladkovicovo.sk/",
-  "ziaci": 8
+  "ziaci": 6
  },
  {
   "eduid": "100017398",
@@ -9567,7 +9477,7 @@
   "miesto": "Hlohovec",
   "psc": "92001",
   "web": "https://spojenaskolahlohovec.edupage.org/",
-  "ziaci": 94
+  "ziaci": 93
  },
  {
   "eduid": "100002262",
@@ -9582,7 +9492,7 @@
   "miesto": "Hlohovec",
   "psc": "92029",
   "web": "https://rchlohovec.edupage.org/",
-  "ziaci": 28
+  "ziaci": 23
  },
  {
   "eduid": "100002416",
@@ -9597,7 +9507,7 @@
   "miesto": "Piešťany",
   "psc": "92101",
   "web": "https://spojenaskolapn.edupage.org/",
-  "ziaci": 9
+  "ziaci": 10
  },
  {
   "eduid": "100003268",
@@ -9612,7 +9522,7 @@
   "miesto": "Vrbové",
   "psc": "92203",
   "web": "https://spojenaskolavrbove.edupage.org/",
-  "ziaci": 10
+  "ziaci": 11
  },
  {
   "eduid": "100002567",
@@ -9627,7 +9537,37 @@
   "miesto": "Senica",
   "psc": "90501",
   "web": "spojenaskolase.edupage.org",
-  "ziaci": 8
+  "ziaci": 7
+ },
+ {
+  "eduid": "100002917",
+  "kodsko": "710216661",
+  "typ": "špeciálna",
+  "druh": "501",
+  "kraj": "Trnavský",
+  "okres": "207",
+  "zriadovatel": "štátna",
+  "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
+  "ulica": "Haulíkova 1",
+  "miesto": "Trnava",
+  "psc": "91708",
+  "web": "https://szsapstrnava.edupage.org/",
+  "ziaci": 12
+ },
+ {
+  "eduid": "100018207",
+  "kodsko": "051279177",
+  "typ": "špeciálna",
+  "druh": "661",
+  "kraj": "Trnavský",
+  "okres": "207",
+  "zriadovatel": "štátna",
+  "nazov": "Spojená škola",
+  "ulica": "Lomonosovova 8",
+  "miesto": "Trnava",
+  "psc": "91700",
+  "web": "https://ouitt.edupage.org/",
+  "ziaci": 79
  },
  {
   "eduid": "100002928",
@@ -9645,36 +9585,6 @@
   "ziaci": 8
  },
  {
-  "eduid": "100002917",
-  "kodsko": "710216661",
-  "typ": "špeciálna",
-  "druh": "501",
-  "kraj": "Trnavský",
-  "okres": "207",
-  "zriadovatel": "štátna",
-  "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
-  "ulica": "Haulíkova 1",
-  "miesto": "Trnava",
-  "psc": "91708",
-  "web": "https://szsapstrnava.edupage.org/",
-  "ziaci": 11
- },
- {
-  "eduid": "100018207",
-  "kodsko": "051279177",
-  "typ": "špeciálna",
-  "druh": "661",
-  "kraj": "Trnavský",
-  "okres": "207",
-  "zriadovatel": "štátna",
-  "nazov": "Spojená škola",
-  "ulica": "Lomonosovova 8",
-  "miesto": "Trnava",
-  "psc": "91700",
-  "web": "https://ouitt.edupage.org/",
-  "ziaci": 85
- },
- {
   "eduid": "100017774",
   "kodsko": "710265018",
   "typ": "špeciálna",
@@ -9687,7 +9597,7 @@
   "miesto": "Dubnica nad Váhom",
   "psc": "01841",
   "web": "https://szsdca.edupage.org/",
-  "ziaci": 9
+  "ziaci": 14
  },
  {
   "eduid": "100003472",
@@ -9698,10 +9608,10 @@
   "okres": "302",
   "zriadovatel": "štátna",
   "nazov": "Odborné učilište internátne",
-  "ulica": "Hviezdoslavova 114/668",
+  "ulica": "Hviezdoslavova 668/114",
   "miesto": "Ladce",
   "psc": "01863",
-  "web": "https://42066249.edupage.org/",
+  "web": "https://ouiladce.edupage.org/",
   "ziaci": 84
  },
  {
@@ -9717,7 +9627,7 @@
   "miesto": "Myjava",
   "psc": "90701",
   "web": "https://szsmyjava.edupage.org/",
-  "ziaci": 9
+  "ziaci": 19
  },
  {
   "eduid": "100017759",
@@ -9747,7 +9657,7 @@
   "miesto": "Považská Bystrica",
   "psc": "01701",
   "web": "https://spojenaskolainternatnapb.edupage.org/",
-  "ziaci": 8
+  "ziaci": 11
  },
  {
   "eduid": "100017414",
@@ -9762,7 +9672,7 @@
   "miesto": "Prievidza",
   "psc": "97101",
   "web": "www.oupd.edu.sk",
-  "ziaci": 60
+  "ziaci": 73
  },
  {
   "eduid": "100004286",
@@ -9777,7 +9687,7 @@
   "miesto": "Prievidza",
   "psc": "97101",
   "web": "https://skolaspecialpd.edupage.org/",
-  "ziaci": 14
+  "ziaci": 21
  },
  {
   "eduid": "100004899",
@@ -9792,7 +9702,7 @@
   "miesto": "Púchov",
   "psc": "02001",
   "web": "https://spojenaskolapuchov.edupage.org/",
-  "ziaci": 9
+  "ziaci": 12
  },
  {
   "eduid": "100004564",
@@ -9807,7 +9717,7 @@
   "miesto": "Trenčianska Teplá",
   "psc": "91401",
   "web": "https://szsitrtepla.edupage.org/",
-  "ziaci": 8
+  "ziaci": 6
  },
  {
   "eduid": "100017418",
@@ -9817,12 +9727,12 @@
   "kraj": "Trenčiansky",
   "okres": "309",
   "zriadovatel": "štátna",
-  "nazov": "Spojená škola internátna",
+  "nazov": "Spojená škola internátna Vladimíra Predmerského",
   "ulica": "Ľudovíta Stárka 12",
   "miesto": "Trenčín",
   "psc": "91105",
   "web": "www.szsitrencin.edupage.orh",
-  "ziaci": 27
+  "ziaci": 25
  },
  {
   "eduid": "100020119",
@@ -9836,8 +9746,8 @@
   "ulica": "Hradná 7",
   "miesto": "Komárno",
   "psc": "94501",
-  "web": "https://spojenaskolakn.edupage.org/",
-  "ziaci": 7
+  "web": "spojenaskolakn.edupage.org",
+  "ziaci": 6
  },
  {
   "eduid": "100005554",
@@ -9867,7 +9777,7 @@
   "miesto": "Šahy",
   "psc": "93601",
   "web": "ssisahy.edupage.org",
-  "ziaci": 74
+  "ziaci": 87
  },
  {
   "eduid": "100005650",
@@ -9882,7 +9792,7 @@
   "miesto": "Mojmírovce",
   "psc": "95115",
   "web": "https://ouimojmirovce.edupage.org/",
-  "ziaci": 78
+  "ziaci": 84
  },
  {
   "eduid": "100005858",
@@ -9897,7 +9807,7 @@
   "miesto": "Nitra",
   "psc": "94901",
   "web": "https://ssicervenovanr.edupage.org/",
-  "ziaci": 35
+  "ziaci": 36
  },
  {
   "eduid": "100005972",
@@ -9912,7 +9822,7 @@
   "miesto": "Nová Ves nad Žitavou",
   "psc": "95151",
   "web": "https://ouinvnz.edupage.org/",
-  "ziaci": 159
+  "ziaci": 164
  },
  {
   "eduid": "100006307",
@@ -9927,7 +9837,7 @@
   "miesto": "Topoľčany",
   "psc": "95501",
   "web": "https://szsiapstopolcany.edupage.org/",
-  "ziaci": 18
+  "ziaci": 23
  },
  {
   "eduid": "100006546",
@@ -9942,7 +9852,7 @@
   "miesto": "Zlaté Moravce",
   "psc": "95301",
   "web": "https://rczm.edupage.org/",
-  "ziaci": 19
+  "ziaci": 12
  },
  {
   "eduid": "100017849",
@@ -9957,22 +9867,7 @@
   "miesto": "Bytča",
   "psc": "01401",
   "web": "https://spojenaskolabytca.edupage.org/",
-  "ziaci": 7
- },
- {
-  "eduid": "100007134",
-  "kodsko": "710255870",
-  "typ": "špeciálna",
-  "druh": "501",
-  "kraj": "Žilinský",
-  "okres": "502",
-  "zriadovatel": "štátna",
-  "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
-  "ulica": "Palárikova 2758",
-  "miesto": "Čadca",
-  "psc": "02201",
-  "web": "https://spscadca.edupage.org/",
-  "ziaci": 16
+  "ziaci": 8
  },
  {
   "eduid": "100007321",
@@ -9987,7 +9882,22 @@
   "miesto": "Turzovka",
   "psc": "02354",
   "web": "https://specialnazsturzovka.edupage.org/",
-  "ziaci": 6
+  "ziaci": 9
+ },
+ {
+  "eduid": "100007134",
+  "kodsko": "710255870",
+  "typ": "špeciálna",
+  "druh": "501",
+  "kraj": "Žilinský",
+  "okres": "502",
+  "zriadovatel": "štátna",
+  "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
+  "ulica": "Palárikova 2758",
+  "miesto": "Čadca",
+  "psc": "02201",
+  "web": "https://spscadca.edupage.org/",
+  "ziaci": 18
  },
  {
   "eduid": "100017449",
@@ -10002,7 +9912,7 @@
   "miesto": "Kysucké Nové Mesto",
   "psc": "02401",
   "web": "https://ouknm.edupage.org/",
-  "ziaci": 78
+  "ziaci": 72
  },
  {
   "eduid": "100020406",
@@ -10017,7 +9927,7 @@
   "miesto": "Liptovský Mikuláš",
   "psc": "03101",
   "web": "https://oulm.edupage.org/",
-  "ziaci": 58
+  "ziaci": 80
  },
  {
   "eduid": "100008026",
@@ -10032,7 +9942,7 @@
   "miesto": "Martin",
   "psc": "03601",
   "web": "www.spzmt.sk",
-  "ziaci": 13
+  "ziaci": 10
  },
  {
   "eduid": "100008039",
@@ -10047,7 +9957,7 @@
   "miesto": "Martin",
   "psc": "03680",
   "web": "https://oumt.edupage.org/",
-  "ziaci": 37
+  "ziaci": 41
  },
  {
   "eduid": "100017456",
@@ -10077,7 +9987,7 @@
   "miesto": "Žilina",
   "psc": "01004",
   "web": null,
-  "ziaci": 9
+  "ziaci": 10
  },
  {
   "eduid": "100017464",
@@ -10091,23 +10001,8 @@
   "ulica": "Fatranská 3321/22",
   "miesto": "Žilina",
   "psc": "01008",
-  "web": "www.ssiza.sk",
-  "ziaci": 119
- },
- {
-  "eduid": "100009315",
-  "kodsko": "710162286",
-  "typ": "špeciálna",
-  "druh": "501",
-  "kraj": "Banskobystrický",
-  "okres": "601",
-  "zriadovatel": "štátna",
-  "nazov": "Praktická škola ako súčasť Špeciálnej základnej školy",
-  "ulica": "Ďumbierska 15",
-  "miesto": "Banská Bystrica",
-  "psc": "97411",
-  "web": "https://specialnaskolabb.edupage.org/",
-  "ziaci": 19
+  "web": "https://ssi.edupage.org/",
+  "ziaci": 112
  },
  {
   "eduid": "100009494",
@@ -10122,7 +10017,22 @@
   "miesto": "Banská Bystrica",
   "psc": "97404",
   "web": "https://ouivg.edupage.org/",
-  "ziaci": 95
+  "ziaci": 91
+ },
+ {
+  "eduid": "100009315",
+  "kodsko": "710162286",
+  "typ": "špeciálna",
+  "druh": "501",
+  "kraj": "Banskobystrický",
+  "okres": "601",
+  "zriadovatel": "štátna",
+  "nazov": "Praktická škola",
+  "ulica": "Ďumbierska 15",
+  "miesto": "Banská Bystrica",
+  "psc": "97411",
+  "web": "https://specialnaskolabb.edupage.org/",
+  "ziaci": 20
  },
  {
   "eduid": "100020679",
@@ -10137,7 +10047,7 @@
   "miesto": "Valaská",
   "psc": "97646",
   "web": null,
-  "ziaci": 61
+  "ziaci": 64
  },
  {
   "eduid": "100018303",
@@ -10196,7 +10106,7 @@
   "ulica": "Nám.republiky 62",
   "miesto": "Jelšava",
   "psc": "04916",
-  "web": "https://szsjelsava.edupage.org/",
+  "web": "https://psje.edupage.org/",
   "ziaci": 19
  },
  {
@@ -10212,7 +10122,7 @@
   "miesto": "Tornaľa",
   "psc": "98201",
   "web": "https://rc-tornala.edupage.org/",
-  "ziaci": 35
+  "ziaci": 33
  },
  {
   "eduid": "100010347",
@@ -10227,7 +10137,7 @@
   "miesto": "Tornaľa",
   "psc": "98201",
   "web": "https://ssitornala.edupage.org/",
-  "ziaci": 46
+  "ziaci": 56
  },
  {
   "eduid": "100010524",
@@ -10242,7 +10152,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97901",
   "web": "https://szsrs.edupage.org/",
-  "ziaci": 26
+  "ziaci": 21
  },
  {
   "eduid": "100010547",
@@ -10257,7 +10167,7 @@
   "miesto": "Rimavská Sobota",
   "psc": "97901",
   "web": "https://szsmrs.edupage.org/",
-  "ziaci": 15
+  "ziaci": 17
  },
  {
   "eduid": "100010800",
@@ -10272,7 +10182,7 @@
   "miesto": "Želovce",
   "psc": "99106",
   "web": "https://oui-zelovce.edupage.org/",
-  "ziaci": 74
+  "ziaci": 71
  },
  {
   "eduid": "100017480",
@@ -10287,7 +10197,7 @@
   "miesto": "Nová Baňa",
   "psc": "96801",
   "web": "https://ssnovabana.edupage.org/",
-  "ziaci": 26
+  "ziaci": 27
  },
  {
   "eduid": "100018586",
@@ -10302,7 +10212,7 @@
   "miesto": "Kremnica",
   "psc": "96701",
   "web": "https://zsispkremnica.edupage.org/",
-  "ziaci": 52
+  "ziaci": 30
  },
  {
   "eduid": "100017485",
@@ -10317,7 +10227,7 @@
   "miesto": "Bardejov",
   "psc": "08501",
   "web": "https://ssbj.edupage.org/",
-  "ziaci": 49
+  "ziaci": 40
  },
  {
   "eduid": "100017487",
@@ -10332,7 +10242,7 @@
   "miesto": "Humenné",
   "psc": "06601",
   "web": "https://spojskolahe.edupage.org/",
-  "ziaci": 53
+  "ziaci": 51
  },
  {
   "eduid": "100018827",
@@ -10347,7 +10257,7 @@
   "miesto": "Kežmarok",
   "psc": "06001",
   "web": "https://szskezmarok.edupage.org/",
-  "ziaci": 25
+  "ziaci": 18
  },
  {
   "eduid": "100017493",
@@ -10362,7 +10272,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://ssjvile.edupage.org/",
-  "ziaci": 11
+  "ziaci": 7
  },
  {
   "eduid": "100017492",
@@ -10377,7 +10287,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://ssilevoca.edupage.org/",
-  "ziaci": 82
+  "ziaci": 79
  },
  {
   "eduid": "100012259",
@@ -10392,7 +10302,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "www.skola.nevidiaci.sk",
-  "ziaci": 14
+  "ziaci": 9
  },
  {
   "eduid": "100012301",
@@ -10407,7 +10317,7 @@
   "miesto": "Levoča",
   "psc": "05401",
   "web": "https://rcshrhov.edupage.org/",
-  "ziaci": 26
+  "ziaci": 31
  },
  {
   "eduid": "100017804",
@@ -10422,7 +10332,7 @@
   "miesto": "Medzilaborce",
   "psc": "06801",
   "web": "https://ssimlaborce.edupage.org/",
-  "ziaci": 43
+  "ziaci": 34
  },
  {
   "eduid": "100012452",
@@ -10437,7 +10347,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://spojenaskolapp.edupage.org/",
-  "ziaci": 17
+  "ziaci": 15
  },
  {
   "eduid": "100012463",
@@ -10452,7 +10362,7 @@
   "miesto": "Poprad",
   "psc": "05801",
   "web": "https://ouipoprad.edupage.org/",
-  "ziaci": 138
+  "ziaci": 139
  },
  {
   "eduid": "100018816",
@@ -10467,22 +10377,7 @@
   "miesto": "Spišský Štiavnik",
   "psc": "05914",
   "web": "https://szsspstiavnik.edupage.org/",
-  "ziaci": 45
- },
- {
-  "eduid": "100012628",
-  "kodsko": "710227248",
-  "typ": "špeciálna",
-  "druh": "601",
-  "kraj": "Prešovský",
-  "okres": "707",
-  "zriadovatel": "cirkevná",
-  "nazov": "Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej",
-  "ulica": "Červenica 114",
-  "miesto": "Červenica",
-  "psc": "08207",
-  "web": "https://53609841.edupage.org/",
-  "ziaci": 7
+  "ziaci": 57
  },
  {
   "eduid": "100017503",
@@ -10497,7 +10392,7 @@
   "miesto": "Chminianske Jakubovany",
   "psc": "08233",
   "web": "https://sschminjak.edupage.org/",
-  "ziaci": 65
+  "ziaci": 55
  },
  {
   "eduid": "100017506",
@@ -10512,7 +10407,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://spojenaskolaps.edupage.org/",
-  "ziaci": 37
+  "ziaci": 31
  },
  {
   "eduid": "100012873",
@@ -10526,8 +10421,8 @@
   "ulica": "Masarykova 11174/20D",
   "miesto": "Prešov",
   "psc": "08001",
-  "web": "https://ouipo.edupage.org/",
-  "ziaci": 121
+  "web": "https://ouipo.sk/",
+  "ziaci": 120
  },
  {
   "eduid": "100012875",
@@ -10542,7 +10437,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://szsimasarykova.edupage.org/",
-  "ziaci": 17
+  "ziaci": 23
  },
  {
   "eduid": "100012889",
@@ -10557,7 +10452,7 @@
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://szspomatica11.edupage.org/",
-  "ziaci": 13
+  "ziaci": 16
  },
  {
   "eduid": "100017827",
@@ -10567,27 +10462,27 @@
   "kraj": "Prešovský",
   "okres": "707",
   "zriadovatel": "súkromná",
-  "nazov": "Súkromná praktická škola ako organizačná zložka Súkromnej spojenej školy",
-  "ulica": "Vodárenská 3",
+  "nazov": "Súkromná praktická škola - org. zl.",
+  "ulica": "Vodárenská 12590/3",
   "miesto": "Prešov",
   "psc": "08001",
   "web": "https://autistipresov.edupage.org/",
-  "ziaci": 12
+  "ziaci": 11
  },
  {
-  "eduid": "100017290",
-  "kodsko": "050328026",
+  "eduid": "100012628",
+  "kodsko": "710227248",
   "typ": "špeciálna",
-  "druh": "561",
+  "druh": "601",
   "kraj": "Prešovský",
   "okres": "707",
-  "zriadovatel": "súkromná",
-  "nazov": "Súkromné odborné učilište ELBA",
-  "ulica": "Záhradnícka 83/19",
-  "miesto": "Svinia",
-  "psc": "08232",
-  "web": "https://souelba.edupage.org/",
-  "ziaci": 83
+  "zriadovatel": "cirkevná",
+  "nazov": "Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej",
+  "ulica": "Červenica 114",
+  "miesto": "Červenica",
+  "psc": "08207",
+  "web": "https://essicervenica.edupage.org/",
+  "ziaci": 6
  },
  {
   "eduid": "100017511",
@@ -10602,7 +10497,7 @@
   "miesto": "Lipany",
   "psc": "08271",
   "web": "https://szslipany.edupage.org/",
-  "ziaci": 78
+  "ziaci": 82
  },
  {
   "eduid": "100017510",
@@ -10617,7 +10512,7 @@
   "miesto": "Sabinov",
   "psc": "08301",
   "web": "https://spojenasb.edupage.org/",
-  "ziaci": 40
+  "ziaci": 43
  },
  {
   "eduid": "100017512",
@@ -10632,7 +10527,7 @@
   "miesto": "Snina",
   "psc": "06901",
   "web": "https://ssisnina.edupage.org/",
-  "ziaci": 76
+  "ziaci": 67
  },
  {
   "eduid": "100017514",
@@ -10647,7 +10542,7 @@
   "miesto": "Stará Ľubovňa",
   "psc": "06401",
   "web": "https://ssisl.edupage.org/",
-  "ziaci": 115
+  "ziaci": 117
  },
  {
   "eduid": "100013626",
@@ -10677,7 +10572,7 @@
   "miesto": "Svidník",
   "psc": "08901",
   "web": "https://ssisvidnik.edupage.org/",
-  "ziaci": 40
+  "ziaci": 32
  },
  {
   "eduid": "100017521",
@@ -10692,7 +10587,7 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09341",
   "web": "https://szsivt.edupage.org/",
-  "ziaci": 57
+  "ziaci": 51
  },
  {
   "eduid": "100014030",
@@ -10707,7 +10602,7 @@
   "miesto": "Vranov nad Topľou",
   "psc": "09301",
   "web": "https://zspretpadic.edupage.org/",
-  "ziaci": 14
+  "ziaci": 16
  },
  {
   "eduid": "100017523",
@@ -10722,7 +10617,7 @@
   "miesto": "Prakovce",
   "psc": "05562",
   "web": "https://ssiprakovce.edupage.org/",
-  "ziaci": 86
+  "ziaci": 83
  },
  {
   "eduid": "100014763",
@@ -10737,7 +10632,7 @@
   "miesto": "Košice-Myslava",
   "psc": "04016",
   "web": "https://rubikonps.edupage.org/",
-  "ziaci": 11
+  "ziaci": 12
  },
  {
   "eduid": "100017950",
@@ -10752,7 +10647,7 @@
   "miesto": "Košice-Západ",
   "psc": "04011",
   "web": "https://spojvoj.edupage.org/",
-  "ziaci": 19
+  "ziaci": 16
  },
  {
   "eduid": "100017528",
@@ -10767,7 +10662,7 @@
   "miesto": "Košice-Juh",
   "psc": "04011",
   "web": "https://soualejke.edupage.org/",
-  "ziaci": 89
+  "ziaci": 102
  },
  {
   "eduid": "100017527",
@@ -10782,7 +10677,7 @@
   "miesto": "Košice-Vyšné Opátske",
   "psc": "04057",
   "web": "www.stpke.sk",
-  "ziaci": 48
+  "ziaci": 38
  },
  {
   "eduid": "100017530",
@@ -10797,7 +10692,7 @@
   "miesto": "Moldava nad Bodvou",
   "psc": "04501",
   "web": "https://spojenaskolamoldava.edupage.org/",
-  "ziaci": 8
+  "ziaci": 9
  },
  {
   "eduid": "100015417",
@@ -10812,7 +10707,7 @@
   "miesto": "Ždaňa",
   "psc": "04411",
   "web": "https://szsizdana.edupage.org/",
-  "ziaci": 14
+  "ziaci": 11
  },
  {
   "eduid": "100019489",
@@ -10827,7 +10722,7 @@
   "miesto": "Klokočov",
   "psc": "07236",
   "web": "https://szsklokocov.edupage.org/",
-  "ziaci": 4
+  "ziaci": 8
  },
  {
   "eduid": "100017531",
@@ -10842,7 +10737,7 @@
   "miesto": "Michalovce",
   "psc": "07101",
   "web": "https://ssi12michalovce.edupage.org/",
-  "ziaci": 172
+  "ziaci": 184
  },
  {
   "eduid": "100016628",
@@ -10857,7 +10752,7 @@
   "miesto": "Pavlovce nad Uhom",
   "psc": "07214",
   "web": "https://szspavlovce.edupage.org/",
-  "ziaci": 35
+  "ziaci": 25
  },
  {
   "eduid": "100017533",
@@ -10872,7 +10767,7 @@
   "miesto": "Veľké Kapušany",
   "psc": "07901",
   "web": "https://szsvelkekapusany.edupage.org/",
-  "ziaci": 56
+  "ziaci": 65
  },
  {
   "eduid": "100017538",
@@ -10887,7 +10782,7 @@
   "miesto": "Dobšiná",
   "psc": "04925",
   "web": "https://szsdobsina.edupage.org/",
-  "ziaci": 82
+  "ziaci": 78
  },
  {
   "eduid": "100017536",
@@ -10916,8 +10811,8 @@
   "ulica": "Zimné 465",
   "miesto": "Rudňany",
   "psc": "05323",
-  "web": "www.ssrudnany.sk",
-  "ziaci": 30
+  "web": "https://ssrudnany.edupage.org/",
+  "ziaci": 40
  },
  {
   "eduid": "100016188",
@@ -10932,7 +10827,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://szstolsnv.edupage.org/",
-  "ziaci": 16
+  "ziaci": 17
  },
  {
   "eduid": "100017539",
@@ -10947,7 +10842,7 @@
   "miesto": "Spišská Nová Ves",
   "psc": "05201",
   "web": "https://spojskolasnv.edupage.org/",
-  "ziaci": 57
+  "ziaci": 55
  },
  {
   "eduid": "100016290",
@@ -10962,7 +10857,7 @@
   "miesto": "Spišské Vlachy",
   "psc": "05361",
   "web": "https://spisskevlachy.edupage.org/",
-  "ziaci": 10
+  "ziaci": 17
  },
  {
   "eduid": "100018833",
@@ -10977,22 +10872,22 @@
   "miesto": "Kráľovský Chlmec",
   "psc": "07701",
   "web": "https://szs-kralovskychlmec.edupage.org/",
-  "ziaci": 32
+  "ziaci": 29
  },
  {
-  "eduid": "100020362",
-  "kodsko": "056391404",
+  "eduid": "100020995",
+  "kodsko": "710296533",
   "typ": "špeciálna",
   "druh": "501",
   "kraj": "Košický",
   "okres": "811",
   "zriadovatel": "štátna",
-  "nazov": "Praktická škola",
+  "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
   "ulica": "SNP 827/53",
   "miesto": "Sečovce",
   "psc": "07801",
-  "web": "https://pssecovce.edupage.org/",
-  "ziaci": 13
+  "web": "https://szssecovce.edupage.org/",
+  "ziaci": 14
  },
  {
   "eduid": "100017545",
@@ -11007,6 +10902,6 @@
   "miesto": "Trebišov",
   "psc": "07501",
   "web": "https://ssitv.edupage.org/",
-  "ziaci": 157
+  "ziaci": 125
  }
 ]
