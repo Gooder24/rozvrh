@@ -1,0 +1,951 @@
+{
+ "id": "uk-fmfi-fyzika-tuhych-latok-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Fyzika tuhých látok",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-FTL-107/22",
+   "nazov": "Štruktúra a mechanické vlastnosti tuhých látok",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-19",
+   "podmienky": "Priebežné hodnotenie: domáce zadania a testy\nSkúška: písomná skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-118/22",
+   "nazov": "Kvantová mechanika - atómy, molekuly a symetrie",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-21",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy.\nSkúška: ústna alebo písomná.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 55
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 45
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-108/22",
+   "nazov": "Elektrické a optické vlastnosti tuhých látok",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-31",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 55
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 45
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-122/22",
+   "nazov": "Individuálna práca na diplomovej práci (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-02",
+   "podmienky": "Priebežné hodnotenie: kontrola realizácie stanovených etáp",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-203/22",
+   "nazov": "Magnetické vlastnosti tuhých látok a supravodivosť",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-09",
+   "podmienky": "Priebežné hodnotenie: Domáce úlohy, 20%\nSkúška: P 80%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-221/22",
+   "nazov": "Individuálna práca na diplomovej práci (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-02",
+   "podmienky": "Priebežné hodnotenie: kontrola realizácie stanovených etáp",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-920/22",
+   "nazov": "Diplomový seminár",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-02",
+   "podmienky": "Priebežné hodnotenie: domáce zadania a seminárne vystúpenia",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-114/22",
+   "nazov": "Meracie metódy vo fyzike tuhých látok",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EOM.pdf",
+   "zmenene": "2021-12-03",
+   "podmienky": "Hodnotenie predmetu prebieha formou ústnej skúšky, ktorej hodnotenie odráža celkovú orientáciu študenta v uvedenej problematike. Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FFP-109/15",
+   "nazov": "Vákuová fyzika a technika",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FFP.pdf",
+   "zmenene": "2022-01-31",
+   "podmienky": "Priebežné hodnotenie: samostatná práca\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-109/22",
+   "nazov": "Fyzikálne metódy prípravy tenkých vrstiev",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-20",
+   "podmienky": "Priebežné hodnotenie: Domáce úlohy, prezentácia\nSkúška: Ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-110/22",
+   "nazov": "Počítačové simulácie kondenzovaných látok",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-19",
+   "podmienky": "Na konci semestra bude zadaná simulačná úloha, ktorej riešenie študent odovzdá vo forme písomného referátu. Tento referát bude základom pre hodnotenie predmetu.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-124/24",
+   "nazov": "Fyzika polovodičov a polovodičových súčiastok",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2024-08-26",
+   "podmienky": "Priebežné hodnotenie: písomné testy: váha 30 %\nSkúška: písomná, ústna Váha skúšky v hodnotení: 70% Hodnotenie A - najmenej 90% bodov, B - najmenej 80% bodov, C – najmenej 70% bodov, D - najmenej 60% bodov, E - najmenej 50% bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-115/22",
+   "nazov": "Elektronické obvody",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FFP.pdf",
+   "zmenene": "2022-01-20",
+   "podmienky": "Priebežné hodnotenie: Domáce úlohy, 20%\nSkúška: P 80%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-117/22",
+   "nazov": "Praktikum z fyziky tuhých látok",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FFP.pdf",
+   "zmenene": "2022-06-27",
+   "podmienky": "Priebežné hodnotenie: Odovzdávanie spracovaných výsledkov meraní. Váha priebežného / záverečného hodnotenia: Orientačná stupnica hodnotenia: A 90%, B 80%, C 74%, D 70%, E 64%Váha priebežného / záverečného hodnotenia: 60/40",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 74 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 64 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTF-114/00",
+   "nazov": "Vybrané kapitoly zo štatistickej fyziky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-06-15",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: ústna skúška A: 100-90, B: 89-80, C: 79-70, D: 69-60, E: 59-50, Fx: 49-0.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-119/22",
+   "nazov": "Fyzikálna metalurgia",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-20",
+   "podmienky": "Skúška: písomná Váha skúšky v hodnotení: 0% Na získanie hodnotenia A je potrebné získať najmenej 90% bodov, na hodnotenie B najmenej 80% bodov, na hodnotenie C najmenej 70% bodov, na hodnotenie D najmenej 60% bodov a na hodnotenie E najmenej 50% bodov."
+  },
+  {
+   "kod": "2-FTL-204/22",
+   "nazov": "Diagnostické metódy vo fyzike tuhých látok",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EOM.pdf",
+   "zmenene": "2021-12-03",
+   "podmienky": "Hodnotenie predmetu prebieha formou ústnej skúšky, ktorej hodnotenie odráža celkovú orientáciu študenta v uvedenej problematike. Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-205/22",
+   "nazov": "Fyzika mnohých častíc",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-01-31",
+   "podmienky": "priebežné hodnotenie: domáce úlohy skúška: ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 55
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 45
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-224/22",
+   "nazov": "Mezoskopická fyzika a kvantová elektronika",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-01",
+   "podmienky": "Priebežné hodnotenie: písomné testy\nSkúška: písomná, ústna Váha skúšky v hodnotení: 70% Hodnotenie A - najmenej 90% bodov, B - najmenej 80% bodov, C – najmenej 70% bodov, D - najmenej 60% bodov, E - najmenej 50% bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-206/22",
+   "nazov": "Fyzika nízkych teplôt",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2022-02-01",
+   "podmienky": "Hodnotenie predmetu prebieha formou ústnej skúšky (v rozsahu 1/2-1 h), kde študent musí preukázať, že ovláda metódy a technológiu získavania nízkych teplôt, a je schopný tieto vedomosti využiť na realizáciu veľmi citlivých fyzikálnych meraní. Študent tiež bude musieť vedieť bezpečne pracovať s mikrovlnnou a vákuovou technikou, kryogénnymi kvapalinami a materiálmi pri nízkych teplotách.\nVáha priebežného / záverečného hodnotenia: 45/55.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MXX-134/26",
+   "nazov": "Inovácie a podnikanie v prírodných a technických vedách",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2026-03-13",
+   "podmienky": "Podmienkou pripustenia ku skúške je aktívna účasť na výučbe v rozsahu minimálne 80%. Záverečné hodnotenie pozostáva z prezentácie semestrálneho projektu. Na úspešné absolvovanie predmetu je potrebné dosiahnuť minimálne 50% z celkového hodnotenia.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FTL-123/24",
+   "nazov": "Ab initio modelovanie materiálov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FTL.pdf",
+   "zmenene": "2024-08-26",
+   "podmienky": "Na konci semestra bude zadaná simulačná úloha, ktorej riešenie študent odovzdá vo forme písomného referátu. Tento referát bude základom pre hodnotenie predmetu. Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  }
+ ]
+}

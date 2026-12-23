@@ -1,0 +1,2337 @@
+{
+ "id": "uk-fmfi-fyzika-bc",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Fyzika",
+ "stupen": "Bc. (1. stupeň)",
+ "roky": 3,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Bc_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "1-FYZ-111/15",
+   "nazov": "Mechanika (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2017-04-11",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomka\nSkúška: písomná a ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-116/22",
+   "nazov": "Matematické metódy fyziky (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Za semester môže študent získať 30% (za písomky) a záverečná písomná skúška má váhu 70%. Študent musí získať aspoň polovicu bodov za semester, aby mohol absolvovať záverečnú písomnú skúšku. Známkovanie: A (100 % - 91 % ), B (90% -81% ), C (80% -71% ), D (70% -61% ), E (60% -51% ), Fx (50% -0 %)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-212/15",
+   "nazov": "Základy programovania",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Skúška: praktická (programovanie)",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-112/15",
+   "nazov": "Mechanika (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomka\nSkúška: písomná a ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-117/22",
+   "nazov": "Matematické metódy fyziky (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Za semester môže študent získať 30% (za písomky) a záverečná písomná skúška má váhu 70%. Študent musí získať aspoň polovicu bodov za semester, aby mohol absolvovať záverečnú písomnú skúšku. Známkovanie: A (100 % - 91 % ), B (90% -81% ), C (80% -71% ), D (70% -61% ), E (60% -51% ), Fx (50% -0 %).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-122/25",
+   "nazov": "Analýza chýb meraní - štatistika pre fyzikov",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2025-01-24",
+   "podmienky": "Priebežné hodnotenie: testy",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-217/22",
+   "nazov": "Elektromagnetizmus",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: písomné práce\nSkúška: ústna + písomná",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-218/22",
+   "nazov": "Optika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna, písomná\nKredity budú udelené ak študent získa aspoň 50% bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-231/22",
+   "nazov": "Úvod do modernej fyziky",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-08",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomky",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-232/22",
+   "nazov": "Počítačová fyzika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 1,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-17",
+   "podmienky": "Priebežné hodnotenie: vypracovanie domácich úloh k jednotlivým prednáškam.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-323/22",
+   "nazov": "Seminár k bakalárskej práci",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: prezentácia\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-115/13",
+   "nazov": "Algebra a geometria (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: písomná a ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-120/17",
+   "nazov": "Matematika (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 9,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 5,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: V priebehu semestra bude päť písomných previerok spolu za 65 bodov. Ďalších 35 bodov ma možnosť študent získať za prácu na cvičeniach podľa inštrukcii odborných asistentov, ktorí ich vedú. Poslucháč potrebuje získať aspoň 60 bodov za prácu počas semestra.\nSkúška: Skúška pozostáva z písomnej a ústnej časti.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-135/17",
+   "nazov": "Matematika (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 9,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 5,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: V priebehu semestra bude päť písomných previerok spolu za 65 bodov. Ďalších 35 bodov ma možnosť študent získať za prácu na cvičeniach podľa inštrukcii odborných asistentov, ktorí ich vedú. Poslucháč potrebuje získať aspoň 60 bodov za prácu počas semestra.\nSkúška: Skúška pozostáva z písomnej a ústnej časti.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-215/17",
+   "nazov": "Matematika (3)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 8,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 5,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2026-09-15",
+   "podmienky": "Priebežné hodnotenie, záverečná skúška . Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: 80/20: detailne 40 za cvicenia, 20 za midterm a 40 za skusku, bonus: 10 za priebezne pisomky na prednaske"
+  },
+  {
+   "kod": "1-FYZ-225/15",
+   "nazov": "Matematika (4)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-17",
+   "podmienky": "Priebežné hodnotenie: 3 priebežné písomky po 20 bodov.\nSkúška: písomná skúška (40 bodov). Minimálny počet bodov z hodnotenia za semester pre postup na skúšku: 30 bodov. Konečné hodnotenie:\n100 - 90 A, 89 - 80 B, 79 - 70 C, 69 - 60 D, 59 - 50 E, menej než 50 FX.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-251/15",
+   "nazov": "Teoretická mechanika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-08",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy a písomky\nSkúška: písomná aj ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-310/15",
+   "nazov": "Kvantová teória (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-10",
+   "podmienky": "Priebežné hodnotenie: 10 alebo 11 sád domácich úloh, písomka v polovici semestra\nSkúška: písomná",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 50 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 40 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 33 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-315/15",
+   "nazov": "Štatistická fyzika a termodynamika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-401/22",
+   "nazov": "Smery fyzikálneho výskumu",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-24",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-121/22",
+   "nazov": "Seminár z fyziky (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-24",
+   "podmienky": "Priebežné hodnotenie: prezentácia\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-220/22",
+   "nazov": "Seminár z fyziky (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: prezentácia\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-226/22",
+   "nazov": "Numerická matematika pre fyzikov",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-10-17",
+   "podmienky": "Priebežné hodnotenie: numerické riešenie zadaných domácich úloh\nSkúška: písomná\nKredity budú udelené ak študent získa aspoň 50% bodov. Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-265/22",
+   "nazov": "Teória elektromagnetického poľa",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomka\nSkúška: písomná, s prípadnou ústnou časťou",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FOL-116/15",
+   "nazov": "Základy elektroniky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-27",
+   "podmienky": "Priebežné hodnotenie: práca na praktických cvičeniach (100%). Podmienkou pre udelenie kreditov je predvedenie semestrálneho projektu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-221/22",
+   "nazov": "Praktikum z mechaniky a molekulovej fyziky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: kontrola prípravy na praktikum, vypracovanie referátov z praktík\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-222/22",
+   "nazov": "Praktikum z elektriny a magnetizmu",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: vypracovanie referátov z praktík,",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-321/22",
+   "nazov": "Praktikum z optiky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: vypracovanie referátov z praktík",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-322/22",
+   "nazov": "Praktikum z atómovej a jadrovej fyziky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-24",
+   "podmienky": "Priebežné hodnotenie: vypracovanie protokolov z cvičení",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-160/22",
+   "nazov": "Algebra a geometria (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-216/22",
+   "nazov": "Algebra a geometria (3)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: test 50%\nSkúška: skúška 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-350/22",
+   "nazov": "Matematika (5)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "priebežné hodnotenie: písomky (45%), záverečná skúška: písomná časť(35%), ústna časť skúšky(20%) Hodnotenie:\n100-91% (A); 90-81% (B); 80-71% (C); 70-61% (D); 60-51% (E), 50-0% (Fx)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 45
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 55
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-370/22",
+   "nazov": "Matematika (6)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-10",
+   "podmienky": "Priebežné hodnotenie: V priebehu semestra budú dve písomné previerky spolu za 32 bodov. Ďalších 18 bodov ma možnosť študent získať za prácu na cvičeniach podľa inštrukcii odbornej asistentky, ktorá ich vedie.\nSkúška: Skúška pozostáva z písomnej a ústnej časti.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-405/22",
+   "nazov": "Cvičenia z matematiky (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-17",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-411/22",
+   "nazov": "Cvičenie z algebry (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": null
+  },
+  {
+   "kod": "1-FYZ-406/22",
+   "nazov": "Cvičenia z matematiky (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-17",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-412/22",
+   "nazov": "Cvičenie z algebry (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": null
+  },
+  {
+   "kod": "1-FYZ-407/22",
+   "nazov": "Cvičenia z matematiky (3)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-08-13",
+   "podmienky": "Aktivna ucast na predmete. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-408/22",
+   "nazov": "Cvičenia z matematiky (4)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-17",
+   "podmienky": "Hodnotenie na základe semestrálneho hodnotenia povinného predmetu Matematika 4 a dochádzky. 100 - 90 % A 89 - 80 % B 79 - 70 % C 69 - 55 % D 54 - 40 % E menej než 40 % FX",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-421/15",
+   "nazov": "Astronómia a astrofyzika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-20",
+   "podmienky": "Priebežné hodnotenie (100%): domáce zadania 40b, test 60b Stupnica hodnotenia: A 91%, B 81%, C 71%, D 61%, E 51%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-477/19",
+   "nazov": "Fyzika planéty Zem",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-08",
+   "podmienky": "Priebežné hodnotenie na základe diskusií.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-677/15",
+   "nazov": "Matematická fyzika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-08-11",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: dve písomné skúšky počas semestra",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-324/22",
+   "nazov": "Základy meteorológie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-23",
+   "podmienky": "Priebežné hodnotenie:\nSkúška: ústna / písomná\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 0/100",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-BMF-311/15",
+   "nazov": "Úvod do biofyziky",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: Riešenie príkladov\nSkúška: Písomná",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-806/22",
+   "nazov": "Úvod do optiky, laserov, spektroskopických, interferenčných a rozptylových metód",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Záverečné hodnotenie:\nSkúška: ústna / písomná",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-453/22",
+   "nazov": "Vysokovýkonné počítanie pre fyzikov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-06",
+   "podmienky": "Priebežné hodnotenie: vypracovanie úloh",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-601/15",
+   "nazov": "Jadrová fyzika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: test\nZáverečné hodnotenie: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-807/22",
+   "nazov": "Úvod do optickej a laserovej spektroskopie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie:\nSkúška: ústna / písomná",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-871/20",
+   "nazov": "Chemická fyzika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-06-20",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: ústna Hodnotenie predmetu prebieha formou priebežného (samostatná práca) a záverečného hodnotenia (ústna skúška). Úspešné absolvovanie predmetu odráža dostatočnú orientáciu študenta v uvedenej problematike. Predmet bude klasifikovaný známkou absolvoval za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni 51 %. Podmienky pre úspešné absolvovanie predmetu sú v súlade so Študijným poriadkom FMFI UK\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 30/70",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-365/15",
+   "nazov": "Kvantová teória (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-10",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomka",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-451/15",
+   "nazov": "Úvod do fyziky plazmy a elektrických výbojov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-03-09",
+   "podmienky": "Priebežné hodnotenie: žiadne\nSkúška: test, ústna",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-452/22",
+   "nazov": "Úvod do fyziky tuhých látok",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-02-24",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, 2 písomky\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-118/16",
+   "nazov": "Cvičenie z mechaniky (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2026-05-18",
+   "podmienky": "Priebežné hodnotenie: písomky\nVáha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-119/16",
+   "nazov": "Cvičenie z mechaniky (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2026-05-18",
+   "podmienky": "Priebežné hodnotenie: písomky\nVáha priebežného / záverečného hodnotenia: Priebežné hodnotenie: písomkyOrientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%Váha priebežného / záverečného hodnotenia:\n100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-413/15",
+   "nazov": "Metódy riešenia fyzikálnych úloh (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy a úlohy riešené počas cvičenia. Váha skúšky v hodnotení: 0%.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-FYZ-414/15",
+   "nazov": "Metódy riešenia fyzikálnych úloh (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy a úlohy riešené počas cvičenia Váha skúšky v hodnotení: 0%.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FTF-136/17",
+   "nazov": "Vybrané kapitoly z teórie relativity",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1FYZ.pdf",
+   "zmenene": "2022-05-18",
+   "podmienky": "Počas semestra študenti dostávajú domáce úlohy, ktoré nie sú hodnotené, avšak na začiatku každej prednášky bude krátka písomka s podobným zadaním. Na absolvovanie predmetu je nevyhnutné získať najmenej 50% bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  }
+ ]
+}

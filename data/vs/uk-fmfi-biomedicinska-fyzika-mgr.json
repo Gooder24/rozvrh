@@ -1,0 +1,1782 @@
+{
+ "id": "uk-fmfi-biomedicinska-fyzika-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Biomedicínska fyzika",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-FBM-103/22",
+   "nazov": "Experimentálne metódy lekárskej fyziky (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2025-05-25",
+   "podmienky": "Hodnotenie predmetu prebieha formou záverečného hodnotenia (ústna skúška). Predmet bude absolvovaný a klasifikovaný známkou za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni podľa stupnice: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-135/00",
+   "nazov": "Metódy spracovania biosignálov a počítačová grafika (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: praktická úloha zo spracovania biosignálov\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-105/00",
+   "nazov": "Špeciálne praktikum z biomedicínskej fyziky (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "Záverečné hodnotenie: Vypracovanie samostatných protokolov V priebehu semestra študent absolvuje 5 laboratórnych cvičení, z ktorých vypracuje 5 samostatných laboratórnych protokolov. Za každú úlohu môže získať maximálne 10 bodov. Na získanie hodnotenia A je potrebné získať najmenej 46 bodov, na získanie hodnotenia B najmenej 41 bodov, na hodnotenie C najmenej 36 bodov, na hodnotenie D najmenej 31 bodov a na hodnotenie E najmenej 26 bodov. Kredity sa udelia len študentovi, ktorý absolvoval všetky laboratórne cvičenia a odovzdal všetky protokoly.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-111/15",
+   "nazov": "Zdravotnícka a medicínska informatika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť, semestrálny projekt\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-124/00",
+   "nazov": "Základy a aplikácie optickej spektroskopie",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: laboratórna práca, test\nSkúška: skúška Absolvovanie predmetu sa hodnotí klasifikačnými stupňami A, B, C, D, E alebo FX.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-104/00",
+   "nazov": "Experimentálne metódy lekárskej fyziky (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Hodnotenie predmetu prebieha formou záverečného hodnotenia (ústna skúška). Predmet bude absolvovaný a klasifikovaný známkou za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni podľa stupnice: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-108/00",
+   "nazov": "Patologická anatómia",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: ústne počas cvičení\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-110/00",
+   "nazov": "Patologická fyziológia",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: tri priebežné testy počas semestra\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-106/00",
+   "nazov": "Špeciálne praktikum z biomedicínskej fyziky (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "V priebehu semestra študent absolvuje 5 laboratórnych cvičení, z ktorých vypracuje 5 samostatných laboratórnych protokolov. Za každú úlohu môže získať maximálne 10 bodov. Na získanie hodnotenia A je potrebné získať najmenej 46 bodov, na získanie hodnotenia B najmenej 41 bodov, na hodnotenie C najmenej 36 bodov, na hodnotenie D najmenej 31 bodov a na hodnotenie E najmenej 26 bodov. Kredity sa udelia len študentovi, ktorý absolvoval všetky laboratórne cvičenia a odovzdal všetky protokoly.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-120/22",
+   "nazov": "Molekulárna biofyzika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-02-22",
+   "podmienky": "Priebežné hodnotenie: samostatná práca\nSkúška: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 10
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 90
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-240/15",
+   "nazov": "Seminár k ročníkovému projektu",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: prezentácia projektu na seminári",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-910/00",
+   "nazov": "Diplomová práca (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: individuálna práca hodnotená vedúcim práce a následne garantom\nSkúška: na základe stavu spracovania diplomovej práce",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-912/15",
+   "nazov": "Diplomová práca (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: individuálna práca\nSkúška: odovzdanie diplomovej práce",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-920/22",
+   "nazov": "Diplomový seminár (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: seminárne vystúpenie, diskusia",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-921/22",
+   "nazov": "Diplomový seminár (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: seminárne vystúpenia, diskusia",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBF-102/00",
+   "nazov": "Fyzikálna chémia a elektrochémia",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1TEF.pdf",
+   "zmenene": "2022-06-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy (20% hodnotenia)\nSkúška: ústna Hodnotenie predmetu prebieha formou priebežného (samostatná práca -predstavuje 20% hodnotenia) a záverečného hodnotenia (ústna skúška). Úspešné absolvovanie predmetu odráža dostatočnú orientáciu študenta v uvedenej problematike. Predmet bude klasifikovaný známkou absolvoval za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni 51 %. Podmienky pre úspešné absolvovanie predmetu sú v súlade so Študijným poriadkom FMFI UK",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-121/00",
+   "nazov": "Základy magneticko-rezonančnej spektrometrie a tomografie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-02-18",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBF-108/22",
+   "nazov": "Kvantová teória molekúl",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-114/22",
+   "nazov": "Biomedicínske aplikácie ultrazvuku",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-02-04",
+   "podmienky": "Priebežné hodnotenie: samostatná práca\nZáverečné hodnotenie: ústna skúška",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-117/22",
+   "nazov": "Účinky ionizujúceho žiarenia na živý organizmus a ochrana pred žiarením",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-01-10",
+   "podmienky": "Priebežné hodnotenie: projekt\nZáverečné hodnotenie: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-140/22",
+   "nazov": "Základy biomechaniky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-01-11",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-113/22",
+   "nazov": "Medicínska biofyzika",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-01-11",
+   "podmienky": "Priebežné hodnotenie: samostatná práca\nSkúška: ústna skúška Absolvovanie predmetu sa hodnotí klasifikačnými stupňami A, B, C, D, E, FX.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-136/00",
+   "nazov": "Metódy spracovania biosignálov a počítačová grafika (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: praktická úloha\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-141/00",
+   "nazov": "Radiačná biofyzika",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Hodnotenie predmetu prebieha formou vypracovania projektu, ktorý študent obhajuje. Predmet bude klasifikovaný známkou absolvoval za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni 51 %. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-116/22",
+   "nazov": "Nanoštruktúry v biofyzike a medicíne",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-01-11",
+   "podmienky": "Priebežné hodnotenie: test\nZáverečné hodnotenie: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-215/15",
+   "nazov": "Aplikácie ionizujúceho žiarenia a rádionuklidov v medicíne",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-11",
+   "podmienky": "Skúška: písomná",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-213/00",
+   "nazov": "Fotobiofyzika a fototerapia",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: projekt\nSkúška: skúška Absolvovanie predmetu sa hodnotí klasifikačnými stupňami A, B, C, D, E alebo FX.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-206/22",
+   "nazov": "Návrhy experimentov a štúdií v biomedicínskom výskume",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-09",
+   "podmienky": "Priebežné hodnotenie: prezentovanie úloh\nSkúška: písomná a ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-214/15",
+   "nazov": "Základy dozimetrie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-11",
+   "podmienky": "Skúška: skúška (ústna/písomná)",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-112/15",
+   "nazov": "Matematicko-fyzikálne rozbory meraní v medicíne",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBF-223/00",
+   "nazov": "Aplikačné programy v biofyzike",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-11",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna skúška\nVáha priebežného / záverečného hodnotenia: Continuous assessment: testExamination: oral examinationIndicative assessment scale: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-125/15",
+   "nazov": "Metódy detekcie žiarenia",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-17",
+   "podmienky": "Skúška: písomná a ústna skúška Úspešná písomná časť skúšky je podmienkou účasti na ústnej Podiel: (písomnej/ústnej) 70/30",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-501/00",
+   "nazov": "Metódy v bioinformatike",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2024-09-25",
+   "podmienky": "Domáce úlohy (30%), skupinový projekt (10%), týždenné kvízy (10%), aktívna účasť na cvičeniach (10%), individuálny projekt (40%). Stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%. Bližšie informácie na stránke predmetu. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-127/19",
+   "nazov": "Experimentálne metódy v praxi",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "Priebežné hodnotenie: semestrálne práce a aktívna účasť Predmet bude absolvovaný a klasifikovaný známkou za predpokladu, že študent preukáže plnenie povinností minimálne na úrovni podľa stupnice: A 90%, B 80%, C 70%, D 60%, E 50%.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "1-MAT-733/19",
+   "nazov": "Software MATLAB",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1MMN.pdf",
+   "zmenene": "2026-06-01",
+   "podmienky": "Priebežné hodnotenie: aktivita na hodinách, praktická skúška pri počítači\nSkúška: skupinový projekt s prezentáciou",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 90
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 10
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-150/22",
+   "nazov": "Základy všeobecnej biológie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: Test\nSkúška: Skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-OZE-311/15",
+   "nazov": "Praktikum III",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-02-01",
+   "podmienky": "Priebežné hodnotenie: protokoly z absolvovaných cvičení",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBF-143/15",
+   "nazov": "Biosenzory a nanotechnológie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "P - Priebežné hodnotenie: semestrálna práca a jej prezentácia Z - Záverečné hodnotenie: písomná a ústna skúška (80/20) Stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-126/15",
+   "nazov": "Špeciálne praktikum z rádiologickej fyziky",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: hodnotenie protokolov.\nSkúška: prezentácia výsledkov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-EFM-236/15",
+   "nazov": "Modelovanie biologických procesov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2016-10-19",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, písomka počas semestra\nSkúška: písomná a ústna časť",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-236/15",
+   "nazov": "Špecifiká práce interdisciplinárnych tímov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-12",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy / testy / tímová práca – prezentácie\nSkúška: záverečná prezentácia na zvolenú tému",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 70
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBF-226/15",
+   "nazov": "Molekulárno dynamické simulácie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna Absolvovanie predmetu sa hodnotí klasifikačnými stupňami A, B, C, D, E, FX."
+  },
+  {
+   "kod": "2-FBM-231/00",
+   "nazov": "Elektromagnetické diagnostické a terapeutické metódy",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-01-28",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-216/22",
+   "nazov": "Odborná prax",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-12",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-151/22",
+   "nazov": "Využitie plazmy a elektrických polí v biomedicíne",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EOM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: spracovanie odbornej literatúry na vybranú tému a jej prezentácia\nSkúška: ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  }
+ ]
+}

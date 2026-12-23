@@ -1,0 +1,1370 @@
+{
+ "id": "uk-fmfi-pocitacova-grafika-a-geometria-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Počítačová grafika a geometria",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-MPG-106/22",
+   "nazov": "Algoritmy a dátové štruktúry",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-23",
+   "podmienky": "Za semester môže študent získať 40% za samostanú prácu, váha záverečnej skúšky je 60%. Skúška má písomnú a ústnu časť. Hodnotenie: A (100-91), B (90-81), C (80-71), D (70-65), E (65-61), Fx (60-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-108/22",
+   "nazov": "Diferenciálna geometria",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MAT.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie (písomné vyhotovenie a konzultácia úloh 20%), záverečné hodnotenie (ústna odpoveď s písomnou prípravou 80%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-115/10",
+   "nazov": "Modelovanie kriviek a plôch (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie (písomné vyhotovenie a konzultácia úloh 40%), záverečné hodnotenie (ústna odpoveď s písomnou prípravou 60%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-101/26",
+   "nazov": "Počítačová grafika (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2026-05-29",
+   "podmienky": "Za semester môže študent získať 50% za cvičenia a 50% za záverečnú skúšku. Študent musí získať aspoň polovicu bodov za cvičenia, aby mohol absolvovať záverečnú skúšku. Záverečná skúška je písomná (50% hodnotenia) a ústna (50% hodnotenia), priebežné hodnotenie je vo forme projektov a domácich úloh. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-116/22",
+   "nazov": "Všeobecná topológia",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-18",
+   "podmienky": "Skúška: písomná a ústna. Stupnica: A 90%; B 80%; C 70%; D 60%; E 50% Váha priebežného / záverečného hodnotenia: Záverečná skúška 100% (A 90%; B 80%; C 70%; D 60%; E 50%)"
+  },
+  {
+   "kod": "2-MPG-125/22",
+   "nazov": "Počítačové videnie",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: Programovacie domáce úlohy - 40% výsledného hodnotenia,\nSkúška: písomná a ústna - 60% výsledného hodnotenia Aby študent mohol absolvovať záverečnú skúšku, potrebuje z domácich úloh získať aspoň polovicu z celkového možného počtu bodov.\nVáha priebežného / záverečného hodnotenia: 40% úlohy/60 záverečná skúška",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-104/20",
+   "nazov": "Algebraická geometria (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MAT.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nZáverečné hodnotenie: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-920/00",
+   "nazov": "Diplomový seminár (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: referáty a diskusia. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 100%."
+  },
+  {
+   "kod": "2-MPG-215/10",
+   "nazov": "Modelovanie kriviek a plôch (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie (písomné vyhotovenie a konzultácia úloh 40%), záverečné hodnotenie (ústna odpoveď s písomnou prípravou 60%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-117/22",
+   "nazov": "Diferenciálna geometria a jej aplikácie",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie (písomné vyhotovenie a konzultácia úloh 60%), záverečné hodnotenie (ústna odpoveď s písomnou prípravou 40%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-102/26",
+   "nazov": "Počítačová grafika (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2026-05-29",
+   "podmienky": "Za semester môže študent získať 40% za cvičenia a 60% za záverečnú skúšku. Študent musí získať aspoň polovicu bodov za cvičenia, aby mohol absolvovať záverečnú skúšku. Záverečná skúška je iba ústna, priebežné hodnotenie je vo forme projektov a domácich úloh. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-910/00",
+   "nazov": "Diplomová práca (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2015-09-02",
+   "podmienky": "Priebežné hodnotenie: samostatná práca",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-921/00",
+   "nazov": "Diplomový seminár (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2015-09-03",
+   "podmienky": "Priebežné hodnotenie: referáty",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-203/00",
+   "nazov": "Výpočtová geometria",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie (písomné vyhotovenie a konzultácia úloh 40%), záverečné hodnotenie (ústna odpoveď s písomnou prípravou 60%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-201/26",
+   "nazov": "Počítačová grafika (3)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2026-05-29",
+   "podmienky": "Za semester môže študent získať50% za cvičenia, 20% za midterm a záverečná písomná skúška má váhu 30%. Študent musí získať aspoň polovicu bodov za cvičenia ako aj za projekt, aby mohol absolvovať záverečnú písomnú skúšku. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 20% (midterm)/ + 50% projekt 30% záverečna skúška."
+  },
+  {
+   "kod": "2-MPG-911/00",
+   "nazov": "Diplomová práca (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2015-09-02",
+   "podmienky": "Priebežné hodnotenie: samostatná práca",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-223/24",
+   "nazov": "Virtuálna a rozšírená realita",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2024-06-18",
+   "podmienky": "Priebežné hodnotenie: projekt (30%) a úlohy na cvičeniach (10%).\nSkúška: písomná skúška (60%). Na úspešné absolvovanie predmetu musí študent získať aspoň 50% bodov z projektu a úloh na cvičeniach a aspoň 50% bodov zo skúšky. Stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%. Váha priebežného / záverečného hodnotenia: Priebežné hodnotenie/Skúška: 40/60."
+  },
+  {
+   "kod": "1-MAT-530/15",
+   "nazov": "Numerické metódy lineárnej algebry",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1MAT.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: Programovacie úlohy - 30% výsledného hodnotenia.\nSkúška: Ústna skúška - 70% výsledného hodnotenia. Aby mohol študent absolvovať skúšku, potrebuje z priebežného hodnotenia získať aspoň polovicu z možného počtu bodov.\nVáha priebežného / záverečného hodnotenia: 30% úlohy / 70% záverečná skúška",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-243/22",
+   "nazov": "Numerická matematika pre grafikov",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: 2 priebežné písomky po 10 bodov, projekt 20 bodov\nSkúška: písomná skúška 50 bodov, ústna skúška 10 bodov",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-216/10",
+   "nazov": "Modelovanie kriviek a plôch (3)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Záverečné hodnotenie (ústna odpoveď s písomnou prípravou 100%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-211/26",
+   "nazov": "Procedurálne modelovanie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2026-05-29",
+   "podmienky": "Za semester môže študent získať 100% za záverečnú skúšku. Záverečná skúška je iba ústna. Hodnotenie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-217/10",
+   "nazov": "Modelovanie kriviek a plôch (4)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Záverečné hodnotenie (ústna odpoveď s písomnou prípravou 100%). Orientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-218/22",
+   "nazov": "Výpočtová zložitosť",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-23",
+   "podmienky": "Za semester môže študent získať 40% za samostanú prácu, váha záverečnej skúšky je 60%. Skúška má písomnú a ústnu časť. Hodnotenie: A (100-91), B (90-81), C (80-71), D (70-65), E (65-61), Fx (60-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-222/00",
+   "nazov": "Aplikácie počítačovej grafiky",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2021-11-18",
+   "podmienky": "Priebežné hodnotenie: referáty",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-145/15",
+   "nazov": "Architektúra grafických zariadení pre PC",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Za semester môže študent získať 100% za záverečnú skúšku. Záverečná skúška je len ústna. Hodnotenie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-141/00",
+   "nazov": "Projektívna geometria",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2015-09-02",
+   "podmienky": "Priebežné hodnotenie: testy",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-165/12",
+   "nazov": "Seminár z algebraickej geometrie (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: referát.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-161/12",
+   "nazov": "Seminár z numerickej geometrie (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť na seminári, referáty a diskusia. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 100%."
+  },
+  {
+   "kod": "2-AIN-112/15",
+   "nazov": "Pokročilé spracovanie obrazu",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2022-06-23",
+   "podmienky": "Na získanie hodnotenia A je potrebné získať najmenej 90% bodov, na hodnotenie B najmenej 80% bodov, na hodnotenie C najmenej 70% bodov, na hodnotenie D najmenej 60% bodov a na hodnotenie E najmenej 50% bodov. Za semester môže študent získať 30% za cvičenia, 20% za projekt. Záverečná písomná skúška má váhu 50%. Študent musí získať aspoň 30 bodov (z 50) za cvičenia a projekt, aby mohol absolvovať záverečnú písomnú skúšku.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-163/19",
+   "nazov": "Seminár z pseudo-euklidovskej geometrie (1)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-03-19",
+   "podmienky": "Na tomto vedeckom seminári pracoviska sa predpokladá aktívna účasť aj v diskusiách a 1-2 referáty za semester pre doktorandov. Odporúčané zaradenie v magisterskom študijnom pláne mMPGa/k počítačová grafika a geometria (konverzný program) 2/Z mMPG počítačová grafika a geometria 1/Z mMPGa počítačová grafika a geometria 1/Z mMPGa/k počítačová grafika a geometria (konverzný program) 2/Z Váha priebežného / záverečného hodnotenia: Priebežné hodnotenie: prednesenie referátu na semináriOrientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%Váha priebežného / záverečného hodnotenia: 100/0",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-226/22",
+   "nazov": "Hlboké učenie pre počítačové videnie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2021-11-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, projekt\nSkúška: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-164/19",
+   "nazov": "Seminár z pseudo-euklidovskej geometrie (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-03-19",
+   "podmienky": "Na tomto vedeckom seminári pracoviska sa predpokladá aktívna účasť aj v diskusiách a 1-2 referáty za semester pre doktorandov. Odporúčané zaradenie v magisterskom študijnom pláne mMPGa/k počítačová grafika a geometria (konverzný program) 4/L mMPG počítačová grafika a geometria 3/L mMPGa počítačová grafika a geometria 3/L mMPGa/k počítačová grafika a geometria (konverzný program) 4/L Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie: prednesenie referátuna semináriOrientačná stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%Váha priebežného / záverečného hodnotenia: 100/0",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-150/15",
+   "nazov": "CAD systémy",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Za semester môže študent získať 100% za priebežné hodnotenie formou samostatnej práce na individuálnych projektoch. Hodnotenie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-166/12",
+   "nazov": "Seminár z algebraickej geometrie (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: referát",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-162/12",
+   "nazov": "Seminár z numerickej geometrie (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: referát, aktívna účasť na seminári. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 100%."
+  },
+  {
+   "kod": "2-MPG-247/22",
+   "nazov": "Efektívne písanie odborných prác",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-20",
+   "podmienky": "Študent získava 100% hodnotenia za priebežnú prácu počas semestra. Študent vypracováva zadania rôzneho typu v rôznych digitálnych nástrojoch, na úspešné získanie hodnotenia potrebuje aspoň polovicu dostupných bodov. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Priebežné hodnotenie 100% (domáce úlohy) / 0% záverečná skúška"
+  },
+  {
+   "kod": "2-MAT-313/19",
+   "nazov": "Vybrané kapitoly z numerickej algebry",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MAT.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MPG-241/15",
+   "nazov": "Algebraická geometria (2)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MPG.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  }
+ ]
+}

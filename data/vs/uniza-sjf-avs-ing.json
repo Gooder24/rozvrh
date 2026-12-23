@@ -3,12 +3,12 @@
  "skola": "Žilinská univerzita v Žiline",
  "skratkaSkoly": "UNIZA",
  "fakulta": "Strojnícka fakulta",
- "program": "Automatizované výrobné systémy",
- "stupen": "Ing. (2. stupeň)",
  "forma": "denná",
+ "stupen": "Ing. (2. stupeň)",
  "roky": 2,
+ "program": "Automatizované výrobné systémy",
  "zdroj": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/AVS-II__D_Informacne-listy-predmetov.pdf",
- "stiahnute": "2026-11-25",
+ "stiahnute": "2026-12-23",
  "predmety": [
   {
    "kod": "2I02011",

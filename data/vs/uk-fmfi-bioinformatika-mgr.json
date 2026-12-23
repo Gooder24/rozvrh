@@ -1,0 +1,1458 @@
+{
+ "id": "uk-fmfi-bioinformatika-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Bioinformatika",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-INF-150/15",
+   "nazov": "Strojové učenie",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy (30%), projekt (30%)\nSkúška: skúška (40%) Na úspešné absolvovanie skúšky musí študent získať na skúške aspoň polovicu bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-DAV-921/26",
+   "nazov": "Diplomový seminár (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-AIN-205/15",
+   "nazov": "Algoritmické riešenie ťažkých problémov",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy (28% celkového hodnotenia), písomka (22% celkového hodnotenia)\nSkúška: písomná skúška a ústna konzultácia (50% celkového hodnotenia) Na skúške musí študent dosiahnuť aspoň polovicu bodov.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-BMF-331/18",
+   "nazov": "Úvod do bioštatistiky",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1DAV.pdf",
+   "zmenene": "2025-05-25",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: písomná a ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-INF-269/15",
+   "nazov": "Genomika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2022-09-13",
+   "podmienky": "Priebežná práca na skupinovom projekte 50%, záverečný písomný test 50%. Stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-DAV-922/26",
+   "nazov": "Diplomový seminár (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "N-mBGE-113/22",
+   "nazov": "Špeciálna genetika (3) – Kvantitatívna, populačná a behaviorálna genetika",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-09-22",
+   "podmienky": "Získanie najmenej 60 % bodov z hodnotenia kurzu. Hodnotenie pozostáva z dvoch zložiek:\nskupinový projekt a individuálna písomná skúška. Za vypracovanie skupinového projektu a jeho prezentáciu je možné získať maximálne 20 % bodov. Individuálny písomný test pozostáva z teoretických otázok a výpočtu príkladov. Na získanie hodnotenia A je potrebné získať najmenej 92 % bodov, na získanie hodnotenia B najmenej 85 % bodov, na hodnotenie C najmenej 77 % bodov, na hodnotenie D najmenej 69 % bodov a na hodnotenie E najmenej 60 % bodov z celkového hodnotenia predmetu. Kredity nebudú udelené študentovi, ktorý získa menej ako 60 % bodov. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "2-DAV-923/26",
+   "nazov": "Diplomový seminár (3)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-DAV-924/26",
+   "nazov": "Diplomový seminár (4)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-AIN-505/10",
+   "nazov": "Seminár z bioinformatiky (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2023-10-27",
+   "podmienky": "Aktívna účasť (20%), príprava prezentácie (20%), prezentácia (60%). Známky A: 90+, B: 80+, C:\n70+, D: 60+, E: 50+. Bližšie informácie na stránke predmetu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "N-mBGE-101/22",
+   "nazov": "Molekulárna biológia bunky 1",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-09-22",
+   "podmienky": "Na absolvovanie predmetu bude potrebné získať minimálne 60 % bodov z písomného testu. Zvyšných 40 % bude rozdelených do piatich intervalov zodpovedajúcich hodnoteniu A-E: 60-69 % = E; 69-77 % = D; 77-85 % = C; 85-92 % = B; 92-100 % = A. Test bude zostavený z problémových úloh, ktoré overia schopnosť študentov interpretovať experimentálne výsledky z oblastí molekulárnej biológie bunky, ktoré budú predmetom kurzu. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "N-mBGE-100/22",
+   "nazov": "Seminár z molekulárnej biológie bunky (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-01-26",
+   "podmienky": "V priebehu semestra budú týždenné krátke písomné testy. Celkové hodnotenie semináru tvoria výsledky z písomných testov a aktivita pri riešení úloh počas seminárov. Hodnotenie bude udeľované nasledovne: A - vynikajúce výsledky, B –nadpriemerná práca, C - bežná spoľahlivá práca, D - prijateľné výsledky, E - výsledky spĺňajúce minimálne kritériá. Kredity nebudú udelené študentovi, ktorý z priemeru hodnotenia všetkých absolvovaných písomných previerok získa menej ako 50 %. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "2-INF-237/00",
+   "nazov": "Vybrané partie z dátových štruktúr",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2026-09-09",
+   "podmienky": "15 bodov je možné získať za domáce úlohy počas semestra a 15 bodov za skúšku. Stupnica aspoň 26 bodov A, aspoň 22 bodov B, aspoň 17 bodov C, aspoň 13 bodov D, aspoň 9 bodov E.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-INF-176/15",
+   "nazov": "UNIX pre administrátorov",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1AIN.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: praktické úlohy\nSkúška: praktické úlohy",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-INF-174/15",
+   "nazov": "Teória grafov",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1AIN.pdf",
+   "zmenene": "2022-06-28",
+   "podmienky": "Váha priebežného / záverečného hodnotenia: 20/80maximum 20% hodnotenia je možné získať riešením domácich úloh",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-DAV-303/20",
+   "nazov": "Štatistické metódy",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1DAV.pdf",
+   "zmenene": "2022-06-25",
+   "podmienky": "Priebežné hodnotenie: projekt (20%)\nSkúška: písomná skúška (80%)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 20
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-BMF-521/15",
+   "nazov": "Počítačové modelovanie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "Priebežné hodnotenie: naprogramovanie vybraných modelov popisujúcich skutočné deje\nSkúška: ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-BIN-101/26",
+   "nazov": "Generický predmet z bioinformatiky (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-08-13",
+   "podmienky": "Podmienky splnenia sú dané pravidlami zahraničnej univerzity a ďalšími pokynmi garanta."
+  },
+  {
+   "kod": "2-AIN-506/10",
+   "nazov": "Seminár z bioinformatiky (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2023-10-27",
+   "podmienky": "Aktívna účasť (20%), príprava prezentácie (20%), prezentácia (60%). Známky A: 90+, B: 80+, C:\n70+, D: 60+, E: 50+. Bližšie informácie na stránke predmetu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "N-mCBI-107/22",
+   "nazov": "Molekulárna biológia bunky 2",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-09-12",
+   "podmienky": "Podmienky na absolvovanie predmetu: V skúškovom období študenti absolvujú písomný test, ktorý bude podľa úspešnosti ohodnotený nasledovne: ≥92% A, ≥84% B, ≥76% C, ≥68% D, ≥60% E, <60% Fx."
+  },
+  {
+   "kod": "N-mCBI-118/22",
+   "nazov": "Seminár z molekulárnej biológie bunky (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-09-12",
+   "podmienky": "V priebehu semestra budú týždenné písomné previerky. Celkové hodnotenie semináru tvoria výsledky z písomných previerok a aktivita pri riešení úloh počas seminárov. Hodnotiaca stupnica je nasledovná: A – 92 %, B – 84 %, C – 76 %, D – 68 %, E – 60 %. Kredity nebudú udelené študentovi, ktorý z priemeru hodnotenia všetkých absolvovaných písomých previerok získa menej ako 60%."
+  },
+  {
+   "kod": "2-INF-145/15",
+   "nazov": "Tvorba internetových aplikácií",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1INF.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Priebežné hodnotenie: projekt.\nSkúška: písomná a ústna pri počítači.\nPodrobnejšie informácie sú k dispozícii na webovej stránke.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 94 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 88 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 81 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 75 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 69 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-INF-188/22",
+   "nazov": "Moderné techniky strojového učenia",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2022-06-02",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, projekt",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-BIN-102/26",
+   "nazov": "Generický predmet z bioinformatiky (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-08-13",
+   "podmienky": "Podmienky splnenia sú dané pravidlami zahraničnej univerzity a ďalšími pokynmi garanta."
+  },
+  {
+   "kod": "N-mCBI-114/22",
+   "nazov": "Základy molekulárnej imunológie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-07-27",
+   "podmienky": "V skúšobnom období semestra bude písomný test. Na získanie hodnotenia A je potrebné získať najmenej 90% bodov, na získanie hodnotenia B najmenej 80% bodov, na hodnotenie C najmenej 70% bodov, na hodnotenie D najmenej 60% bodov a na hodnotenie E najmenej 50% bodov. Kredity nebudú udelené študentovi, ktorý získa menej ako 50% bodov."
+  },
+  {
+   "kod": "2-INF-224/15",
+   "nazov": "Teória informácie a teória kódovania (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2015-10-14",
+   "podmienky": "Skúška: písomná a ústna",
+   "vahy": [
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-226/22",
+   "nazov": "Hlboké učenie pre počítačové videnie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2021-11-18",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy, projekt\nSkúška: ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 60
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-286/22",
+   "nazov": "Ontológie a znalostné inžinierstvo",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1AIN.pdf",
+   "zmenene": "2022-06-30",
+   "podmienky": "Semester: projekt (60b), priebežné hodnotenie práce (20b)\nSkúška: písomka (20b) Podmienka absolvovania: 50 % zo semestra a 50% z skúšky",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-111/15",
+   "nazov": "Zdravotnícka a medicínska informatika",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť, semestrálny projekt\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-135/00",
+   "nazov": "Metódy spracovania biosignálov a počítačová grafika (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: praktická úloha zo spracovania biosignálov\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "N-mBGE-115/22",
+   "nazov": "Odborný seminár 1",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-07-18",
+   "podmienky": "Hlavnou úlohou študentov je v dvoch samostatných skupinách spracovať pripravené výsledky do formy publikácie, následne do nej vniesť chyby a identifikovať všetky (vnesené aj náhodne sa vyskytujúce) chyby v manuskripte druhej skupiny. Hodnotená bude aktívna účasť na (i) spracovaní prezentovaných výsledkov do formy vedeckej publikácie v anglickom jazyku, (ii) výber a vnášanie chýb do pripraveného textu, (iii) identifikácia chýb v manuskripte druhej skupiny, (iv) aktívna účasť na záverečnej diskusii. Hodnotenie bude udeľované nasledovne: A - vynikajúce výsledky, B\n- nadpriemerná práca, C - bežná spoľahlivá práca, D - prijateľné výsledky, E - výsledky spĺňajúce minimálne kritériá. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "2-BIN-120/26",
+   "nazov": "Systémová, integratívna a kvantitatívna biológia",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-08-13",
+   "podmienky": "Výuka bude prebiehať formou krátkej prednášky nasledovanej diskusiou nad dôležitým výskumným článkom zo systémovej biológie. Študenti budú povinní individuálne prezentovať vždy jednu učiteľom vybranú súčasť tohto článku, ktorej prezentáciu si budú môcť vopred pripraviť. Za kvalitu prezentácie a aktivitu v diskusii budú priebežne hodnotení stupňami od A po FX. Výsledná známka bude váženým priemerom takto získaných známok."
+  },
+  {
+   "kod": "2-INF-184/15",
+   "nazov": "Programovacie jazyky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1INF.pdf",
+   "zmenene": "2022-06-28",
+   "podmienky": "Priebežné hodnotenie: stredosemestrálna písomka a záverečné zadanie.\nSkúška: písomná a ústna skúška pri počítači.\nPodrobnejšie informácie sú k dispozícii na webovej stránke.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-INF-210/22",
+   "nazov": "Úvod do matematickej logiky",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1INF.pdf",
+   "zmenene": "2022-06-28",
+   "podmienky": "priebežne písomky a domáce úlohy; písomná a ústna skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 92 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 84 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 76 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 68 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 60 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-FBM-136/00",
+   "nazov": "Metódy spracovania biosignálov a počítačová grafika (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-14",
+   "podmienky": "Priebežné hodnotenie: praktická úloha\nSkúška: test",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "N-mBGE-120/22",
+   "nazov": "Odborný seminár 2",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-07-18",
+   "podmienky": "Spracovanie predbežných výsledkov diplomovej práce formou posteru, prezentácia posteru, účasť na simulovanom prijímacom pohovore. Hodnotenie bude udeľované nasledovne: A - vynikajúce výsledky, B – nadpriemerná práca, C - bežná spoľahlivá práca, D - prijateľné výsledky, E - výsledky spĺňajúce minimálne kritériá. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "N-mBGE-104/22",
+   "nazov": "Seminár 1",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-01-26",
+   "podmienky": "Podmienkou absolvovania kurzu je účasť na seminároch, odovzdanie vypracovaného projektu podľa pokynov vyučujúceho v stanovenom termíne, vypracovanie posudku na určený projekt, prezentácia projektu a diskusia k prezentovaným projektov. Hodnotenie bude udeľované nasledovne: A - vynikajúce výsledky, B – nadpriemerná práca, C - bežná spoľahlivá práca, D\n- prijateľné výsledky, E - výsledky spĺňajúce minimálne kritériá. Hodnotenie nebude udelené študentovi, ktorý nesplní minimálne kritériá. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "N-mBGE-105/22",
+   "nazov": "Seminár 2",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-05-22",
+   "podmienky": "1. Aktívna účasť na všetkých seminároch (pre ospravedlnenie zo zdravotných alebo rodinných dôvodov je potrebné potvrdenie lekára, resp. rodinného príslušníka).\n2. Príprava a prezentácia EP, aktívna participácia na príprave reportáže, podcastu, a videoprezentácie.\n3. Každá skupina cez MS Teams/Forms kurzu submituje prehlásenie o aktivitách, ktorými prispeli jednotliví členovia k realizácii zadania. Hodnotenie bude udeľované nasledovne: A - vynikajúce výsledky, B – nadpriemerná práca, C - bežná spoľahlivá práca, D - prijateľné výsledky, E - výsledky spĺňajúce minimálne kritériá. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "2-BIN-121/26",
+   "nazov": "Úvod do dátovej vedy pre genetikov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-08-13",
+   "podmienky": "V priebehu semestra študenti odovzdajú šesť samostatne vypracovaných zadaní, na základe ktorých budú hodnotení. Na získanie hodnotenia A je potrebné získať najmenej 90 % bodov, na získanie hodnotenia B najmenej 80 % bodov, na hodnotenie C najmenej 70 % bodov, na hodnotenie D najmenej 60 % bodov a na hodnotenie E najmenej 50 % bodov. Kredity nebudú udelené študentovi, ktorý získa menej ako 50 % bodov."
+  },
+  {
+   "kod": "N-mBGE-103/22",
+   "nazov": "Špeciálna genetika 1 - Mapovanie génov a ontogenetika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2022-07-18",
+   "podmienky": "1. účasť na prednáškach. 2. skúška bude pozostávať z písomnej časti, na absolvovanie predmetu musí študent napísať test na viac ako 60 % . 3. Hodnotenie bude udeľované nasledovne: A 100-95 %, B 94-87 %, C 86-77 %, D 76-67 % výsledky, E 66-60 %. Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby. Forma písomnej časti bude upravená vzhľadom ku metóde štúdia."
+  },
+  {
+   "kod": "N-mBGE-110/22",
+   "nazov": "Špeciálna genetika 2 - Mutagenéza a genotoxikológia",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-01-26",
+   "podmienky": "Na absolvovanie predmetu je potrebné vyhotoviť a odprezentovať poster na niektorú z vybraných tém a v písomnom teste získať minimálne 60 % bodov. Zvyšok je rozdelený do 5-tich intervalov zodpovedajúcich hodnoteniu A-E (60-68 %=E; 69-76 %=D; 77-84 %=C; 85-92 %=B; 92-100 %=A) Predmet sa uskutočňuje prezenčnou formou. V prípade situácie, ktorá prezenčnú formu neumožní, vyučujúci rozhodne o spôsobe dištančnej formy výučby."
+  },
+  {
+   "kod": "N-mBGE-134/25",
+   "nazov": "Medicínska genomika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2BIN.pdf",
+   "zmenene": "2026-01-26",
+   "podmienky": "Podmienkou absolvovania predmetu bude aktívna účasť na všetkých seminároch (pre ospravedlnenie zo zdravotných alebo rodinných dôvodov je potrebné potvrdenie lekára, resp. rodinného príslušníka) a prezentácia semestrálneho projektu. Na získanie hodnotenia A je potrebné získať najmenej 90 % bodov, na získanie hodnotenia B najmenej 80 % bodov, na hodnotenie C najmenej 70 % bodov, na hodnotenie D najmenej 60 % bodov a na hodnotenie E najmenej 50 % bodov. Kredity nebudú udelené študentovi, ktorý získa menej ako 50 % bodov."
+  },
+  {
+   "kod": "2-FBF-226/15",
+   "nazov": "Molekulárno dynamické simulácie",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-13",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: ústna Absolvovanie predmetu sa hodnotí klasifikačnými stupňami A, B, C, D, E, FX."
+  },
+  {
+   "kod": "2-FBM-236/15",
+   "nazov": "Špecifiká práce interdisciplinárnych tímov",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2FBM.pdf",
+   "zmenene": "2022-03-12",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy / testy / tímová práca – prezentácie\nSkúška: záverečná prezentácia na zvolenú tému",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 70
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-251/10",
+   "nazov": "Seminár z bioinformatiky (3)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2023-10-27",
+   "podmienky": "Aktívna účasť (20%), príprava prezentácie (20%), prezentácia (60%). Známky A: 90+, B: 80+, C:\n70+, D: 60+, E: 50+. Bližšie informácie na stránke predmetu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-252/10",
+   "nazov": "Seminár z bioinformatiky (4)",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2INF.pdf",
+   "zmenene": "2023-10-27",
+   "podmienky": "Aktívna účasť (20%), príprava prezentácie (20%), prezentácia (60%). Známky A: 90+, B: 80+, C:\n70+, D: 60+, E: 50+. Bližšie informácie na stránke predmetu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  }
+ ]
+}

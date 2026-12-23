@@ -579,7 +579,7 @@ if (planovac?.dataset.src) {
   const zdroj = planovac.dataset.src;
   const DNI = ["Pondelok", "Utorok", "Streda", "Štvrtok", "Piatok"];
   const OD = 7, DO = 20; // hodiny v mriežke 7:00–20:00
-  const DRUHY = [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"], ["S", "seminár"]] as const;
+  const DRUHY = [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"], ["S", "seminár"], ["K", "kurz"]] as const;
   type Druh = (typeof DRUHY)[number][0];
   const tyzdenne1 = (x: VsPredmet, k: Druh) => x.hodiny?.[k] ?? 0;
   type BlokVs = { id: string; predmet: VsPredmet; druh: Druh; dlzka: number };

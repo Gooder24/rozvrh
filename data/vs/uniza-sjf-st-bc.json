@@ -1,0 +1,3051 @@
+{
+ "id": "uniza-sjf-st-bc",
+ "skola": "Žilinská univerzita v Žiline",
+ "skratkaSkoly": "UNIZA",
+ "fakulta": "Strojnícka fakulta",
+ "forma": "denná",
+ "stupen": "Bc. (1. stupeň)",
+ "roky": 3,
+ "program": "Strojárske technológie",
+ "zdroj": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2BTV006",
+   "nazov": "telesná výchova 6",
+   "skratka": "TV 6",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia"
+  },
+  {
+   "kod": "2BTS006",
+   "nazov": "telovýchovné sústredenie 6",
+   "skratka": "TVS 6",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJC006",
+   "nazov": "cudzí jazyk 6 - Bc.",
+   "skratka": "Cj 6",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-27",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B09087",
+   "nazov": "technologická príprava výroby pre beztrieskové technológie",
+   "skratka": "TPVBT",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": "Podmienky na absolvovanie predmetu:?\nPredmet Technologické príprava výroby pre beztrieskové technológie je hodnotený bodovým systémom. Výsledný počet bodov je súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a?laboratórnych cvičeniach) a?bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho max. 40 bodov na cvičeniach a?max. 60 bodov na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotí:\nSpracovanie 4 semestrálnych prác prípadových štúdií z?jednotlivých oblastí beztrieskových technológií (zváranie, zlievanie, tvárnenie a?tepelné spracovanie). Za každú semestrálnu prácu je možné získať max. 5 bodov (4 semestrálne práce*5 bodov = 20 bodov). Hodnotí sa tiež prezentácia správnosti riešenia jednotlivých semestrálnych prác aktívnou prezentáciou jednotlivca pred tímom (kombinácia prezentácie a?metódy otázok a?odpovedí), za ktorú študent získa max. 20 bodov.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané 4 semestrálne práce a?absolvovali ich prezentáciu počas cvičení pred kolektívom a získali min. 24 bodov zo 40.\nSkúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nBody získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B07085",
+   "nazov": "inovatívne technológie",
+   "skratka": "IT",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Predmet Inovatívne technológie je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (krátke testy na úvod a laboratórnych cvičení ako vstup pre spracovanie referátu), odovzdané referáty (max. 3b.), t. j. hodnotí sa max. 5 referátov x 5 bodov = 25 bodov; 1 kontrolné písomné práce - 1 x 10\nbodov = 10 bodov, študentské portfólio 1x5bodov.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované laboratórne cvičenia, odovzdané všetky referáty, absolvované 2 kontrolné písomné práce a získali min. 21 bodov zo 40. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06090",
+   "nazov": "prevádzkové hmoty",
+   "skratka": "PH",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Prevádzkové hmoty je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdaný referát (max. 8b), t. j. hodnotí sa 1 referát x 8b = 8 bodov; 1 kontrolná písomná práca (1 x 20 bodov = 20 bodov) a prezentácia seminárnej práce (max. 12 bodov). Maximálny dosiahnutý počet bodov na cvičeniach a laboratórnych cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvované priebežné kontrolné písomné práce a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06089",
+   "nazov": "vlastnosti a skúšanie materiálov",
+   "skratka": "VSM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Predmet Vlastnosti a skúšanie materiálov je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 2,5b), t. j. hodnotí sa 8 referátov x 2,5b = 20 bodov; 2 kontrolné písomné práce (2 x 10 bodov = 20 bodov). Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvované kontrolné písomné práce a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "vahy": [
+    {
+     "co": "2 kontrolné písomné práce",
+     "percent": 15
+    },
+    {
+     "co": "8 referátov",
+     "percent": 20
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0P119",
+   "nazov": "odborná prax",
+   "skratka": "OP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-26",
+   "priebezne": null,
+   "zaverecne": "Absolvovanie odbornej praxe v predpísanom rozsahu, spracovanie záverečnej správy – sumárne hodnotenie 0- 100 bodov",
+   "vahy": [
+    {
+     "co": "Záverečná správa",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0P112",
+   "nazov": "bakalárska práca",
+   "skratka": "BP",
+   "typ": "povinný",
+   "ukoncenie": "Štátna skúška",
+   "kredity": 10,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-26",
+   "priebezne": null,
+   "zaverecne": "Štátna skúška/obhajoba záverečnej (bakalárskej) práce má kolokviálny charakter. Obhajobu záverečnej (bakalárskej) práce tvorí:\n1. prezentácia práce študentom,\n2. odpovede na otázky vedúceho práce a oponenta uvedené v posudkoch diplomovej práce,\n3. kolokviálna rozprava (jej obsahom budú odpovede na ďalšie otázky vedúceho práce, oponenta a členov skúšobnej komisie).\nZáverečnú prácu klasifikujú obidvaja posudzovatelia: vedúci záverečnej práce a oponent záverečnej práce. Výsledná klasifikácia predmetu Bakalárska práca je výsledným rozhodnutím komisie na jej neverejnom zasadnutí, a to na základe hodnotení záverečnej práce a celkového výkonu študenta počas jej obhajoby a kolokviálnej rozpravy.",
+   "vahy": [
+    {
+     "co": "1 záverečná práca",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0P107",
+   "nazov": "záverečný projekt",
+   "skratka": "ZP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 8,
+   "rocnik": 3,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 5
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-26",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na laboratórnych cvičení a prezentovanie čiastkový úloh projektu (max. 7b.), t. j. hodnotí sa študentské portfólio 1x5bodov, max. 5 prezentácií x 7 bodov = 35 bodov, 1 prezentácia projektu - 1 x 60 bodov = 60 bodov.",
+   "zaverecne": "Predmet Záverečný projekt je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (laboratórnych cvičeniach) a bodov, ktoré získa hodnotením výsledného projektu. Za predmet je možné získať max. 100 bodov.\nInterná prezentácia použitých metód a dosiahnutých výsledkov k zadanej téme projektu.",
+   "vahy": [
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou)",
+     "percent": 5
+    },
+    {
+     "co": "prezentácia čiastkových výsledkov projektu",
+     "percent": 35
+    },
+    {
+     "co": "prezentácia projektu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BTV005",
+   "nazov": "telesná výchova 5",
+   "skratka": "TV 5",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia"
+  },
+  {
+   "kod": "2BTS005",
+   "nazov": "telovýchovné sústredenie 5",
+   "skratka": "TVS 5",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJC005",
+   "nazov": "cudzí jazyk 5 - Bc.",
+   "skratka": "Cj 5",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B07079",
+   "nazov": "technologické procesy",
+   "skratka": "TProc",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "V priebehu semestra sa hodnotí na laboratórnych cvičeniach: teoretická príprava na cvičenia, aktivita študentov, vypracovanie referátov (pozostáva z návrhu súčiastky – 5 bodov, návrhu vhodného technologického postupu – 10bodov, a na základe toho vhodného prípravku buď pre obrábanie, zváranie, kontrolu a pod. – 15bodov), t. j. 3 referáty s celkovým súčtom 30bodov. V priebehu semestra je kontrolná práca 1x10b.= 10b.",
+   "zaverecne": "Predmet Technologické procesy je hodnotený bodovo. Výsledný počet bodov je súčtom bodov za aktivitu na laboratórnych prácach počas semestra a za vypracovanie semestrálneho projektu. Celkovo je možné získať za predmet maximálne 100 bodov, z toho 40 bodov na laboratórnych cvičeniach a 60 bodov na skúške.\nPre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 25 bodov. Skúška pozostáva z testu, ktorého súčasťou je preverenie teoretických vedomostí, po ktorom nasleduje pohovor s individuálnymi otázkami. Maximálny počet bodov za skúšku je 60 bodov.",
+   "vahy": [
+    {
+     "co": "1 priebežná kontrolná práca",
+     "percent": 10
+    },
+    {
+     "co": "3 referáty",
+     "percent": 25
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "Skúška (písomná časť + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06088",
+   "nazov": "chemicko-tepelné spracovanie a tenké vrstvy",
+   "skratka": "CHTSTV",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-08-08",
+   "priebezne": "Predmet Chemicko-tepelné spracovanie a tenké vrstvy je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach sa priebežne hodnotia: teoretická príprava (formou úvodnej diskusie) + odovzdané referáty (max. 2b), t. j. hodnotí sa 5 referátov x 2b = 10 bodov; a 1 semestrálna práca (obsahová náplň, formálna úprava, prezentácia), t. j. 1 x 30 b = 30 bodov za semestrálnu prácu. Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, odovzdané všetky referáty a semestrálnu prácu a získali min. 21 bodov zo 40.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B02081",
+   "nazov": "počítačová podpora strojárskej výroby",
+   "skratka": "PPSV",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-26",
+   "priebezne": "V priebehu semestra budú študenti absolvovať dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 10 (celkovo 20). Vypracujú semestrálnu prácu s maximálnym počtom dosiahnutých bodov 10. Celkové študentské portfólio je hodnotené maximálne 10 bodmi za semester. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je teda 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z testu, ktorého súčasťou je preverenie teoretických vedomostí a ústnej časti skúšky. Maximálny možný počet dosiahnutých bodov za skúšku je 60.\nNa získanie hodnotenia A je potrebné získať v sumárnom hodnotení predmetu za prácu počas semestra a za absolvovanie skúšky aspoň 93 bodov, na získanie hodnotenia B najmenej 85 bodov, na hodnotenie C najmenej 77 bodov, na hodnotenie D najmenej 69 bodov a na hodnotenie E najmenej 61 bodov. Kredity sa neudelia študentovi, ktorý získa menej než 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "1 riešená semestrálna práca",
+     "percent": 10
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 10
+    },
+    {
+     "co": "Skúška formou testu + ústna skúška",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2B01086",
+   "nazov": "modelovanie a výpočty MKP",
+   "skratka": "MVMKP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Modelovanie a výpočty MKP je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce, aktívnej účasti na cvičeniach/laboratórnych cvičeniach, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 21 bodov.",
+   "zaverecne": "Skúšku predstavuje záverečná prezentácia a obhajoba semestrálneho projektu - sumárne hodnotenie výsledkov = 0 - 60 bodov. Hodnotenie zahŕňa spôsob a kvalitu prezentácie, ústny prejav, vhodnosť použitých postupov, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia prezentácie a výsledkov semestrálneho projektu (max. 60 bodov = 60 %)."
+  },
+  {
+   "kod": "2B0P075",
+   "nazov": "semestrálny projekt",
+   "skratka": "SP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-26",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na laboratórnych cvičení a prezentovanie čiastkový úloh projektu (max. 7b.), t. j. hodnotí sa študentské portfólio 1x5bodov, max. 5 prezentácií x 7 bodov = 35 bodov, 1 technická správa z projektu - 1 x 60 bodov = 60 bodov.",
+   "zaverecne": "Predmet Semestrálny projekt je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (laboratórnych cvičeniach) a bodov, ktoré získa hodnotením výsledného projektu. Za predmet je možné získať max. 100 bodov.\nVyhodnotenie písomnej technickej správy k zadanej téme projektu.",
+   "vahy": [
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou)",
+     "percent": 5
+    },
+    {
+     "co": "prezentácia čiastkových výsledkov projektu",
+     "percent": 35
+    },
+    {
+     "co": "technická správa projektu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0N004",
+   "nazov": "elektrotechnika",
+   "skratka": "ET",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-08-08",
+   "priebezne": "Max./min. počet získaných bodov za cvičenia - 30/10 V priebehu semestra budú študenti absolvovať jeden písomný test s maximálnym počtom dosiahnutých bodov 10 a odovzdajú 2 prezentácie s maximálnym počtom dosiahnutých bodov 20.",
+   "zaverecne": "Skúška pozostáva z testu a ústnej skúšky. Za skúšku môžu študenti získať maximálne 70 bodov. Body získané na cvičeniach (max. 30) sa pripočítajú k bodom získaným počas skúšky (max. 70) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "1 priebežný test",
+     "percent": 10
+    },
+    {
+     "co": "2 prezentácie",
+     "percent": 20
+    },
+    {
+     "co": "Skúška formou testu a ústna skúška",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B05069",
+   "nazov": "konštruovanie II",
+   "skratka": "KII",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "Cvičenia:\n- študenti vypracúvajú 2 testy zamerané na riešenie príkladov návrhových a kontrolných úloh z oblasti častí a mechanizmov strojov – max. 40 bodov.",
+   "zaverecne": "Skúška:\n- študenti vypracúvajú formou písomného testu príklady návrhových a kontrolných úloh z oblasti častí a mechanizmov strojov a teoretické otázky z predmetu – max.60 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 40
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2B04068",
+   "nazov": "termomechanika",
+   "skratka": "Tmch",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-07",
+   "priebezne": "V priebehu semestra študenti absolvujú dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 10. Hodnotiť sa bude tímová práca na cvičeniach pri riešení zadaných príkladov s max. počtom bodov 10. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra je 30.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, absolvované 2 písomné testy a získali min. 16 bodov z 30. Skúška pozostáva z testu, ktorého súčasťou je preverenie teoretických vedomostí s maximálnym počtom dosiahnutých bodov 10. Ďalšia časť skúšky pozostáva z riešenia príkladov s maximálnym počtom bodov 30 a ústnej časti za 30 bodov.",
+   "vahy": [
+    {
+     "co": "Aktivita na cvičeniach",
+     "percent": 10
+    },
+    {
+     "co": "2 testy počas semestra",
+     "percent": 20
+    },
+    {
+     "co": "Vstupný test na skúške",
+     "percent": 10
+    },
+    {
+     "co": "Príklady na skúške",
+     "percent": 30
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 30
+    }
+   ]
+  },
+  {
+   "kod": "2B02080",
+   "nazov": "roboty a manipulátory",
+   "skratka": "RM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 3,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": "V priebehu semestra budú študenti absolvovať dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 10. Vypracujú semestrálnu prácu s maximálnym počtom dosiahnutých bodov 10 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na seminároch hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z testu, ktorého súčasťou je preverenie teoretických vedomostí a ústnej časti skúšky. Maximálny možný počet dosiahnutých bodov za skúšku je 60.\nNa získanie hodnotenia A je potrebné získať v sumárnom hodnotení predmetu za prácu počas semestra a za absolvovanie skúšky aspoň 93 bodov, na získanie hodnotenia B najmenej 85 bodov, na hodnotenie C najmenej 77 bodov, na hodnotenie D najmenej 69 bodov a na hodnotenie E najmenej 61 bodov. Kredity sa neudelia študentovi, ktorý získa menej než 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "1 riešená semestrálna práca",
+     "percent": 10
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška formou testu + ústna skúška",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2BTV004",
+   "nazov": "telesná výchova 4",
+   "skratka": "TV 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia"
+  },
+  {
+   "kod": "2BTS004",
+   "nazov": "telovýchovné sústredenie 4",
+   "skratka": "TVS 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": null,
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJC004",
+   "nazov": "cudzí jazyk 4 - Bc.",
+   "skratka": "Cj 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B09056",
+   "nazov": "základy tepelného spracovania a povrchových úprav",
+   "skratka": "ZTSPU",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-13",
+   "priebezne": "Podmienky na absolvovanie predmetu:?\nPredmet je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: odovzdaná semestrálna práca (max. 20b.), prezentácia semestrálnej práce (max. 10b), záverečný písomný test ( max. 10b).",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdanú a odprezentovanú semestrálnu prácu, odovzdanú písomnú prácu a získali min. 24 bodov zo 40.\nSkúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nBody získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B08061",
+   "nazov": "kalkulácie a ceny",
+   "skratka": "KC",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Dve zadania na cvičeniach - sumárne hodnotenie = 0 – 20 bodov, Semestrálne zadanie - sumárne hodnotenie – 0 – 50 bodov",
+   "zaverecne": "Záverečný test - sumárne hodnotenie výsledkov = 0 – 30 bodov",
+   "vahy": [
+    {
+     "co": "2 zadania na cvičeniach",
+     "percent": 20
+    },
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 50
+    },
+    {
+     "co": "Test - záverečný",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06050",
+   "nazov": "vnútorná stavba a vlastnosti materiálov",
+   "skratka": "VSVM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-04-07",
+   "priebezne": "Predmet Vnútorná stavba a vlastnosti materiálov je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 4b), t. j. hodnotí sa 5 referátov x 4b = 20 bodov; 1 kontrolná písomná práca (1 x 20 bodov = 20 bodov). Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, odovzdané všetky referáty, absolvovanú kontrolnú písomnú prácu a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "vahy": [
+    {
+     "co": "1 kontrolná písomná práca",
+     "percent": 15
+    },
+    {
+     "co": "5 referátov",
+     "percent": 20
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B02051",
+   "nazov": "automatizácia strojárskej výroby",
+   "skratka": "ASV",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Hodnotenie zahŕňa aktívnu účasť a celkovú prácu študenta na laboratórnych cvičeniach (hodnotenie samostatnej práce na vyučovaní), v priebehu semestra absolvovanie dvoch kontrolných testov. Každá z dvoch oblastí (CNC/Robotika) je hodnotená maximálnym počtom dosiahnutých bodov 20, celkovo 40 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 25 bodov a zároveň minimálne 10 z každej oblasti.",
+   "zaverecne": "Skúška pozostáva z testu, ktorého súčasťou je aj preverenie teoretických vedomostí s maximálnym počtom dosiahnutých bodov 60. Na získanie hodnotenia A je potrebné získať v sumárnom hodnotení predmetu za prácu počas semestra a za vypracovanie testu na skúške aspoň 93 bodov, na získanie hodnotenia B najmenej 85 bodov, na hodnotenie C najmenej 77 bodov, na hodnotenie D najmenej 69 bodov a na hodnotenie E najmenej 61 bodov. Kredity sa neudelia študentovi, ktorý získa menej než 61 bodov. Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 x priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 20
+    },
+    {
+     "co": "Skúška formou testu + ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BJC007",
+   "nazov": "Anglický jazyk pre strojárov",
+   "skratka": "AJS",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra študent absolvuje dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B07047",
+   "nazov": "technológie II",
+   "skratka": "TII",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na laboratórne cvičenie - krátke zopakovanie učiva na úvod laboratórnych cvičení ako vstup pre spracovanie referátov (max.10 b.), odovzdanie 5 referátov (max. 20 b.), 1 kontrolná písomná práca (10 b.)",
+   "zaverecne": "Predmet Technológie II je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra na laboratórnych cvičeniach a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa skúšku sa môžu prihlásiť študenti, ktorí majú absolvované laboratórne cvičenia, odovzdané všetky referáty, absolvovanú písomnú prácu a získali min. 21 bodov zo 40.\nSkúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B04042",
+   "nazov": "mechanika tekutín",
+   "skratka": "MT",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-07",
+   "priebezne": "Predmet Mechanika tekutín je hodnotený bodovo a výsledné body sú súčtom bodov, ktoré študent získa počas semestra na cvičeniach a na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: dva kontrolné písomné testy - 2 x\n20 bodov, ktoré sú úzko zamerané na problematiku riešenú v rámci výučby.",
+   "zaverecne": "Pre prihlásenie sa na skúšku musí študent absolvovať cvičenia a dosiahnuť najmenej 20 bodov. Skúška pozostáva zo vstupného teoretického testu za 10 bodov, písomnej časti, ktorej súčasťou je výpočet príkladov za 20 bodov a z ústnej časti skúšky s maximálnym počtom dosiahnutých bodov 30. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 40
+    },
+    {
+     "co": "vstupný test na skúške",
+     "percent": 10
+    },
+    {
+     "co": "príklady na skúške",
+     "percent": 20
+    },
+    {
+     "co": "ústna časť na skúška",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B01054",
+   "nazov": "pružnosť a pevnosť I",
+   "skratka": "PPI",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra študent získava body na základe hodnotenia z 1-2 priebežných testov, schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce a aktívnej účasti na cvičeniach. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 21 bodov.",
+   "zaverecne": "Predmet Pružnosť a pevnosť I je hodnotený bodovo.\nZáverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí a riešenie príkladov) a ústnej časti (diskusia a obhajoba dosiahnutých výsledkov). Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1-2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "prezentácia a aktívna účasť na cvičeniach",
+     "percent": 10
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 10
+    },
+    {
+     "co": "skúška (test/písomná časť + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2B00059",
+   "nazov": "numerické metódy a štatistika",
+   "skratka": "NMŠ",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-04-07",
+   "priebezne": "Predmet Numerické metódy a štatistika je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nV priebehu semestra študenti vypracujú tri semestrálne práce, každú s maximálnym počtom dosiahnutých bodov 10 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na cvičeniach hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z písomného testu, ktorého súčasťou je výpočet príkladov a preverenie teoretických vedomostí s maximálnym počtom dosiahnutých bodov 60. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "3 riešené semestrálne práce",
+     "percent": 30
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BTV003",
+   "nazov": "telesná výchova 3",
+   "skratka": "TV 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia"
+  },
+  {
+   "kod": "2BTS003",
+   "nazov": "telovýchovné sústredenie 3",
+   "skratka": "TVS 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": null,
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJC003",
+   "nazov": "cudzí jazyk 3 - Bc.",
+   "skratka": "Cj 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B07038",
+   "nazov": "priemyselné technológie",
+   "skratka": "PT",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu), odovzdané referáty (max. 3b.), t. j. hodnotí sa max. 8 referátov x 3 bodov = 24 bodov, 1 priebežná kontrolná práca - 1 x 10 bodov = 10 bodov, študentské portfólio 1x6bodov.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované laboratórne cvičenia, odovzdané všetky referáty, absolvované 2 kontrolné písomné práce a získali min. 21 bodov zo 40. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B07032",
+   "nazov": "strojárska metrológia",
+   "skratka": "STM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotí: teoretická príprava na cvičenie, odovzdané referáty (max. 3b.), t. j. hodnotí sa max. 10 referátov x 3 b. = 30 b a 1 kontrolná písomná práca 1x10b.= 10b",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované laboratórne cvičenia, odovzdané všetky referáty a získali min. 21 bodov zo 40. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí) a praktickej časti (preverenie práce s dielenskými meradlami ). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06044",
+   "nazov": "protikorózna ochrana",
+   "skratka": "PrO",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-08-08",
+   "priebezne": "Predmet Protikorózna ochrana je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 5b), t. j. hodnotí sa 6 referátov x 5b = 30 bodov; 1 kontrolná písomná práca (1 x 10 bodov = 10 bodov). Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, odovzdané všetky referáty, absolvovanú kontrolnú písomnú prácu a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "vahy": [
+    {
+     "co": "1 kontrolná písomná práca",
+     "percent": 10
+    },
+    {
+     "co": "6 referátov",
+     "percent": 25
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "ústna a písomná skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06034",
+   "nazov": "kontrola kvality materiálov",
+   "skratka": "KKM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 4,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Kontrola kvality materiálov je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a laboratórnych cvičeniach a 60 bodov na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 3b), t. j. hodnotí sa max. 10 referátov x 3b. = 30b, vypracovanie a prezentácia výsledkov semestrálnej práce (záznam z kontroly kvality materiálov) x 6 bodov). Záznam z absolvovania 2 odborných exkurzií v praxi, ktoré sú úzko zamerané na problematiku riešenú v rámci výučby (2 x 2 body = 4 body).",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty a semestrálnu prácu (záznam z kontroly kvality materiálu) a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40 bodov) sa pripočítajú k bodom získaným na skúške (max. 60 bodov), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).",
+   "vahy": [
+    {
+     "co": "10 referátov",
+     "percent": 25
+    },
+    {
+     "co": "1 semestrálna práca (záznam z kontroly kvality materiálu)",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "záznam z odbornej exkurzi",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0N002",
+   "nazov": "vybrané kapitoly z fyziky",
+   "skratka": "VSzF",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "V priebehu semestra študenti absolvujú na cvičeniach dve písomky, z ktorých každá bude hodnotená maximálnym počtom 5 bodov, odovzdajú 5 spracovaných laboratórnych úloh, ktoré budú spolu s činnosťami pri práci v laboratóriu hodnotené maximálnym počtom 10 bodov. Na konci semestra študenti získajú z cvičení v sumatívnom prepočítanom hodnotení maximálny počet 10 bodov a z laboratórnych cvičení v sumatívnom prepočítanom hodnotení maximálny počet 10 bodov.",
+   "zaverecne": "Skúška pozostáva z písomnej a ústnej časti (rozprava k písomnej časti skúšky a preverenie teoretických vedomostí formou otázok). Za skúšku môžu študenti získať maximálne 80 bodov. Body získané na cvičeniach (max. 20) sa pripočítajú k bodom získaným počas skúšky (max. 80) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 priebežné písomky",
+     "percent": 10
+    },
+    {
+     "co": "5 vypracovaných laboratórnych úloh",
+     "percent": 10
+    },
+    {
+     "co": "Skúška",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B09029",
+   "nazov": "technológie I",
+   "skratka": "T I",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Bodové hodnotenie za cvičenia a laboratórne cvičenia študent získa na základe výsledku záverečného testu na konci semestra. Za záverečný test zameraný na vedomosti získané počas cvičení a laboratórnych cvičení môže študent získať max. 35 bodov. 5 bodov študent môže získať za aktívnu účasť na cvičeniach a praktické zručnosti preukázané počas laboratórnych cvičení, ktorá bude hodnotená vyučujúcim.",
+   "zaverecne": "Predmet je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, absolvovanú kontrolnú písomnú prácu a získali min. 24 bodov zo 40. Skúška pozostáva z písomnej\n(test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nBody získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06030",
+   "nazov": "materiály II",
+   "skratka": "Mat II",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Materiály II je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 2b), t. j. hodnotí sa 10 referátov x 2b = 20 bodov; 2 priebežné kontrolné písomné práce (2 x 8 bodov = 16 bodov) a test zo znalostí a aplikácie diagramu Fe-Fe3C (4 body). Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvované priebežné kontrolné písomné práce, test z diagramu Fe- Fe3C a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B01045",
+   "nazov": "dynamika",
+   "skratka": "DYN",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra budú zadané 2 testy, hodnotené po 15 bodov, maximálny počet bodov za testy v priebehu semestra je 30. Minimálny počet bodov pre prihlásenie sa na skúšku je 20.",
+   "zaverecne": "Za písomnú časť skúšky môže študent získať 60 bodov, pri preukázaní excelentných znalostí na ústnej časti skúšky môže byť uvedený počet 60 bodov pri skúške zvýšený, avšak celkový počet bodov za semester nesmie presahovať 100.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BTV002",
+   "nazov": "telesná výchova 2",
+   "skratka": "TV 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia"
+  },
+  {
+   "kod": "2BTS002",
+   "nazov": "telovýchovné sústredenie 2",
+   "skratka": "TVS 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": null,
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJS002",
+   "nazov": "slovenský jazyk 2",
+   "skratka": "Sj2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "V priebehu semestra sa študent aktívne zúčastňuje výučby, absolvuje dva písomné testy (priebežný a záverečný) s úspešnosťou min. 61%, vypracuje a odprezentuje portfólio na odbornú tému, priebežne vypracuje jedno písomné zadanie.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu, hodnotenia prezentácie a písomného zadania.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 30
+    },
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "1 portfólio",
+     "percent": 20
+    },
+    {
+     "co": "1 písomné zadanie",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BJC002",
+   "nazov": "cudzí jazyk 2 - Bc.",
+   "skratka": "Cj 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0N001",
+   "nazov": "seminár z fyziky",
+   "skratka": "SemFyz",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Seminár z fyziky je hodnotený bodovo. V priebehu semestra študenti absolvujú dve písomné práce, každú s maximálnym počtom dosiahnutých bodov 10 a záverečný písomný test. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 100.",
+   "zaverecne": "Predmet Seminár z fyziky nie je ukončený skúškou. V tomto prípade 100 % hodnotenia zohľadňuje prácu počas semestra.",
+   "vahy": [
+    {
+     "co": "2 priebežné písomné práce",
+     "percent": 20
+    },
+    {
+     "co": "Záverečný test",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06015",
+   "nazov": "materiály I",
+   "skratka": "Mat I",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Materiály I je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 2b), t. j. hodnotí sa 10 referátov x 2b = 20 bodov; 2 priebežné kontrolné písomné práce (2 x 10 bodov = 20 bodov). Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvované priebežné kontrolné písomné práce a získali počas\nsemestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test) a ústnej časti (odpovede na individuálne otázky).",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B05013",
+   "nazov": "projekt z konštruovania",
+   "skratka": "PK",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "Cvičenia:\n- študenti vypracúvajú 3 zadania semestrálnych prác – max. 60 bodov a práce v zošite – max. 20\nbodov. Úlohy sa vysvetľujú a riešia na cvičeniach, dokončujú sa doma. Kontrolujú, odovzdávajú a hodnotia sa priebežne počas semestra. Hodnotí sa grafická úroveň, komplexnosť a správnosť riešenia.",
+   "zaverecne": "Záverečný test:\n- študenti vypracúvajú záverečný test – max. 20 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Zadania",
+     "percent": 60
+    },
+    {
+     "co": "Práce v zošite",
+     "percent": 20
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 20
+    }
+   ]
+  },
+  {
+   "kod": "2B02022",
+   "nazov": "CAx systémy",
+   "skratka": "CAx",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra študenti vypracujú 2 semestrálne práce zamerané na preverenie ich zručností vo vybraných CAx systémoch s maximálnym počtom dosiahnutých bodov 2x10 (celkovo teda 20 bodov). Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je\n20. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 12 bodov.",
+   "zaverecne": "Skúška pozostáva z testu a ústneho doskúšania zameraných na preverenie teoretických vedomostí a zručností s maximálnym počtom dosiahnutých bodov 80.\nNa získanie hodnotenia A je potrebné získať v sumárnom hodnotení predmetu za prácu počas semestra a za absolvovanie skúšky aspoň 93 bodov, na získanie hodnotenia B najmenej 85 bodov, na hodnotenie C najmenej 77 bodov, na hodnotenie D najmenej 69 bodov a na hodnotenie E najmenej 61 bodov. Kredity sa neudelia študentovi, ktorý získa menej než 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 x semestrálna práca",
+     "percent": 20
+    },
+    {
+     "co": "Skúška formou testu + ústne doskúšanie",
+     "percent": 80
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B01017",
+   "nazov": "statika",
+   "skratka": "STK",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Statika je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia z 1-2 priebežných testov, schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce a aktívnej účasti na cvičeniach. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 21 bodov.",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí a riešenie príkladov) a ústnej časti (diskusia a obhajoba dosiahnutých výsledkov).\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %)."
+  },
+  {
+   "kod": "2B00023",
+   "nazov": "matematika II",
+   "skratka": "M II",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 4,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Matematika II je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nV priebehu semestra budú študenti absolvovať dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 10. Vypracujú semestrálnu prácu s maximálnym počtom dosiahnutých bodov 10 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na cvičeniach hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z písomného testu, ktorého súčasťou je výpočet príkladov a preverenie teoretických vedomostí s maximálnym počtom dosiahnutých bodov 60. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "1 riešená semestrálna práca",
+     "percent": 10
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BTV001",
+   "nazov": "telesná výchova 1",
+   "skratka": "TV 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": null
+  },
+  {
+   "kod": "2BTS001",
+   "nazov": "telovýchovné sústredenie 1",
+   "skratka": "TVS 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2BJS001",
+   "nazov": "slovenský jazyk 1",
+   "skratka": "Sj1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "V priebehu semestra sa študent aktívne zúčastňuje výučby, absolvuje dva písomné testy (priebežný a záverečný) s úspešnosťou min. 61%, vypracuje a odprezentuje prezentáciu na odbornú tému, priebežne vypracuje jedno písomné zadanie.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu, hodnotenia prezentácie a písomného zadania.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 30
+    },
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "1 prezentácia na odbornú tému",
+     "percent": 20
+    },
+    {
+     "co": "1 písomné zadanie",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2BJC001",
+   "nazov": "cudzí jazyk 1 - Bc.",
+   "skratka": "Cj 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "V priebehu semestra bude študent absolvovať dva písomné testy (priebežný a záverečný), každý s maximálnym počtom dosiahnutých bodov 40, vypracuje a odprezentuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom priebežného, záverečného testu a prezentáciou portfólia odborných článkov.",
+   "vahy": [
+    {
+     "co": "priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "záverečný test",
+     "percent": 20
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia portfólia",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B00012",
+   "nazov": "seminár z matematiky",
+   "skratka": "SMAT2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Seminár z matematiky je hodnotený bodovo.\nV priebehu semestra študenti vypracujú tri semestrálne práce, každú s maximálnym počtom dosiahnutých bodov 30 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na cvičeniach hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 100.",
+   "zaverecne": "Predmet Seminár z matematiky nie je ukončený skúškou. V tomto prípade 100 % hodnotenia zohľadňuje prácu počas semestra.",
+   "vahy": [
+    {
+     "co": "3 riešené semestrálne práce",
+     "percent": 90
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "Študentské portfólio",
+     "percent": 5
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B0P006",
+   "nazov": "základné technológie pre automobilovú výrobu",
+   "skratka": "ZTAV",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Na laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu), odovzdané referáty (max. 3b.), t. j. hodnotí sa max. 8 referátov x 3 b. = 24 b.; 1 kontrolná písomná práca - 1 x 10 bodov = 10 bodov, študentské portfólio 1x6bodov.",
+   "zaverecne": "Predmet Základné technológie pre automobilovú výrobu je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa skúšku sa môžu prihlásiť študenti, ktorí majú absolvované laboratórne cvičenia, odovzdané všetky referáty, absolvované 2 kontrolné písomné práce a získali min. 21 bodov zo 40. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z\nnich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B08003",
+   "nazov": "podniková ekonomika",
+   "skratka": "PE",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "2 priebežné testy počas semestra - sumárne hodnotenie výsledkov = 0 – 20 bodov. Záverečný test - sumárne hodnotenie výsledkov = 0 – 20 bodov.\nÚčasť (ospravedlnená neúčasť) na cvičeniach – nutná podmienka k absolvovaniu predmetu. Pre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "2 priebežné testy počas semestra",
+     "percent": 20
+    },
+    {
+     "co": "Záverečný test zo semestra",
+     "percent": 20
+    },
+    {
+     "co": "Záverečná skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B06004",
+   "nazov": "technická chémia",
+   "skratka": "TCH",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Technická chémia je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava (krátke testy na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátu) + odovzdané referáty (max. 4b), t. j. hodnotí sa 5 referátov x 4b = 20 bodov; 2 priebežné kontrolné písomné práce (2 x 10 bodov = 20 bodov). Maximálny dosiahnutý počet bodov na cvičeniach a laboratórnych cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvované priebežné kontrolné písomné práce a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach a laboratórnych cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2B05002",
+   "nazov": "konštruovanie I",
+   "skratka": "KI",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-08",
+   "priebezne": "Cvičenia:\n- študenti vypracúvajú zadania zamerané na riešenie konkrétnych úloh tvorby technickej dokumentácie s využitím skutočných súčiastok a modelov. Hodnotí sa grafická úroveň, komplexnosť, správnosť a samostatnosť riešenia prác – max. 32 bodov;\n- študenti vypracúvajú 2 testy zamerané na riešenie konkrétnych úloh tvorby technickej dokumentácie – max. 8 bodov.",
+   "zaverecne": "Skúška:\n- študenti vypracúvajú otázky z teoretickej časti predmetu a riešia praktickú úlohu – max.60 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Zadania",
+     "percent": 32
+    },
+    {
+     "co": "2 priebežné testy",
+     "percent": 8
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2B00001",
+   "nazov": "matematika I",
+   "skratka": "M I",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 4,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/ST_Bc_informacne-listy.pdf",
+   "zmenene": "2022-07-06",
+   "priebezne": "Predmet Matematika I je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nV priebehu semestra budú študenti absolvovať dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 10. Vypracujú semestrálnu prácu s maximálnym počtom dosiahnutých bodov 10 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na cvičeniach hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24\nbodov.",
+   "zaverecne": "Skúška pozostáva z písomného testu, ktorého súčasťou je výpočet príkladov a preverenie teoretických vedomostí s maximálnym počtom dosiahnutých bodov 60. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "1 riešená semestrálna práca",
+     "percent": 10
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  }
+ ]
+}

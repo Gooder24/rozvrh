@@ -1,0 +1,813 @@
+{
+ "id": "uk-fmfi-kognitivna-veda-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Kognitívna veda",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-IKVa-121/18",
+   "nazov": "Introduction to Cognitive Science",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2018-09-21",
+   "podmienky": "Readings 25% Short oral presentations 15% Paper 30% Paper peer review 10% Group work & colloquium 10% Integration reflection 10%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-IKVa-115/18",
+   "nazov": "Introduction to Computational Intelligence",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2018-09-01",
+   "podmienky": "Grading: 91-100% = A, 81-90% = B, 71-80% = C, 61-70% = D, 51-60% = E, else Fx. Váha priebežného / záverečného hodnotenia: Active participation during the semester (max. 14 points).Written mid-term test (max. 12 points).Final written-oral exam (max. 24 points)."
+  },
+  {
+   "kod": "2-IKVa-123/18",
+   "nazov": "Introduction to Neuroscience",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2018-09-19",
+   "podmienky": null
+  },
+  {
+   "kod": "2-IKVa-187/18",
+   "nazov": "Cognitive Science Seminar",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2021-12-27",
+   "podmienky": "Active participation in lectures (50%), writing two reflections (50%) Váha priebežného / záverečného hodnotenia: Grading: 91-100% = A, 81-90% = B, 71-80% = C, 61-70% = D, 51-60% = E, else Fx."
+  },
+  {
+   "kod": "2-IKVa-113/18",
+   "nazov": "Cognitive Psychology",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2020-12-06",
+   "podmienky": "Seminárny projekt 30% (obsahuje demonštráciu a/alebo praktické cvičenie) Seminárne čítanie 10% (empirická štúdia z oblasti kognitívnej psychológie) Priebežný test 20% Záverečný test 40% Aktívna participácia +/-10% Váha priebežného / záverečného hodnotenia: Počas semestra: zápočet a dva seminárne projekty (30+10+20) = 60%Počas skúškového obdobia: skúška (40%)"
+  },
+  {
+   "kod": "2-IKVa-114/18",
+   "nazov": "Introduction to Philosophy of Mind",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2024-02-19",
+   "podmienky": "Final paper- analytic-critical study (100%) Grade A: 90% , B: 80% , C 70%, D 60%, and grade E at minimum 50%."
+  },
+  {
+   "kod": "2-IKVa-122/18",
+   "nazov": "Semester Project",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2021-08-28",
+   "podmienky": "Váha priebežného / záverečného hodnotenia: Project specification: 20%Presentations of research outcomes: 40%Poster: 20%Overall research outcome: 20%"
+  },
+  {
+   "kod": "2-IKVa-921/22",
+   "nazov": "Master's Thesis Seminar",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2022-05-31",
+   "podmienky": "Sumbitting the master's thesis concept, oral presentations in the seminar (shorter and longer), peer activity during the semester, participation in peer reviews of extended abstracts (for the conference), active participation at MEi:CogSci conference (talk). Váha priebežného / záverečného hodnotenia: 40% - quality of the master thesis concept30%\n- oral presentations about the thesis in the seminar (shorter and longer)20% - activity during the semester, peer feedback, participation in peer reviews of extended abstracts (for the conference)10% - active participation at MEi:CogSci conference (talk)"
+  },
+  {
+   "kod": "2-IKVa-105/20",
+   "nazov": "Fundamentals of Programming",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2026-09-21",
+   "podmienky": "Weekly homework (max. 60 points). Midterm (max 20 points). Final project or Exam (max. 20 points). Bonus assignments. Overall grading: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ]
+  },
+  {
+   "kod": "2-IKVa-102/20",
+   "nazov": "Mathematics for Cognitive Science",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2021-09-16",
+   "podmienky": "To be classified, the student has to achieve at least 50% of each activity: project (15%), weekly exams (40%), middle term exam (15%), final exam (30%). Váha priebežného / záverečného hodnotenia: Grading: A > 90%, B > 80%, C> 70%, D > 60%, E > 52% points."
+  },
+  {
+   "kod": "2-IKVa-111/18",
+   "nazov": "Introduction to Psychology",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2020-12-05",
+   "podmienky": "Seminárny projekt 30% (teoretická práca, orálna prezentácia) Seminárne čítanie 10% (prezentácia štúdie z psychologickej oblasti) Priebežný test 20% Záverečný test 40% Aktívna participácia +/-10% Váha priebežného / záverečného hodnotenia: Počas semestra: seminárny projekt 30%, Seminárne čítanie 10%, priebežný test 20%.Skúškové obdobie: záverečný test 40% A: 91–100; B: 81–90; C:\n73–80; D: 66–72; E: 60–65; Fx: 0–59."
+  },
+  {
+   "kod": "2-IKVa-116/18",
+   "nazov": "Empirical Research Methodology",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 4,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2018-09-21",
+   "podmienky": null
+  },
+  {
+   "kod": "2-AINa-111/20",
+   "nazov": "Web Technologies and Methodology",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2022-06-23",
+   "podmienky": "Priebežné hodnotenie: projekt 60b, záverečný test 15b (minimum 50%)\nSkúška: ústna skúška 25b (podmienka pripustenia na skúšku 60b zo semestra) Podmienka absolvovania: 50b z celkového počtu bodov z zároveň 50% zo záverečného testu",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 75
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 25
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AINa-137/20",
+   "nazov": "Artificial Intelligence",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2021-11-16",
+   "podmienky": "projects, written exam Scale: A 95%, B 88%, C 79%, D 68%, E 55%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-IKVa-267/18",
+   "nazov": "Mathematical Logic for Cognitive Science",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-IKVa-136/18",
+   "nazov": "Computational Cognitive Neuroscience",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2019-01-23",
+   "podmienky": "Each student gives 2 presentations - one during one of the lectures and one during one of the labs. The lecture presentation is based on a scientific paper related to the lecture topic. The lab presentation is related to the particular lab exercise. Students choose topics and dates of their presentations at the beginning of the course. There is also a computational project, usually due by the end of a semester. The final written exam is compulsory. Váha priebežného / záverečného hodnotenia: Each of the 2 presentation is worth max. 20%, a project is worth 20% max, total 60%. Final written exam 40% max. Evaluation scale: A 91 – 100 %, B 81 – 90 %, C 73 – 80 %, D 66 – 72 %, E 60 – 65 %, Fx < 60%"
+  },
+  {
+   "kod": "2-IKVa-138/18",
+   "nazov": "Introduction to Robotics",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 1,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2022-06-16",
+   "podmienky": "activity during the semester (project), final written test Váha priebežného / záverečného hodnotenia: 50:50"
+  },
+  {
+   "kod": "2-IKVa-139/25",
+   "nazov": "Human and Machine Vision",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-IKVa-137/18",
+   "nazov": "Modern Methods in Brain Research",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2022-07-04",
+   "podmienky": "Na získanie hodnotenia A je potrebné získať najmenej 90% bodov, na hodnotenie B najmenej 80% bodov, na hodnotenie C najmenej 70% bodov, na hodnotenie D najmenej 60% bodov a na hodnotenie E najmenej 50% bodov. Aktívna účasť na prednáškach/seminároch: prezentácie (30%), krátke kvízy (10%), praktická časť s EEG (10%)\nSkúška: písomná (50%) Váha priebežného / záverečného hodnotenia: Weight of the course work / exam: 50/50"
+  },
+  {
+   "kod": "2-IKVa-192/19",
+   "nazov": "Science, Technology and Humanity: Opportunities and Risks",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1AIN.pdf",
+   "zmenene": "2020-02-28",
+   "podmienky": "Semester: aktívna účasť (40%) Skúškové obdobie: esej (60%) Váha priebežného / záverečného hodnotenia: 40% / 60%"
+  },
+  {
+   "kod": "2-IKVa-184/19",
+   "nazov": "Social Cognition",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2020-01-13",
+   "podmienky": "Activity during the seminars Presentation Final essay Váha priebežného / záverečného hodnotenia: Activity during the seminarsPresentationFinal essayGrading: 91-100% = A, 81-90% = B, 71-80% = C, 61-70% = D, 51-60% = E, else Fx"
+  },
+  {
+   "kod": "2-ERAa-001/19",
+   "nazov": "Mobility Project I",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-002/19",
+   "nazov": "Mobility Project II",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 15,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-003/19",
+   "nazov": "Mobility Project III",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 20,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-004/19",
+   "nazov": "New Trends in Cognitive Science",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-005/19",
+   "nazov": "Special Topic of Interest Module I",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-006/19",
+   "nazov": "Special Topic of Interest Module II",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-ERAa-010/19",
+   "nazov": "Elective Mobility Course",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": null,
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-IKV-167/00",
+   "nazov": "Praktický seminár robotiky",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2022-06-23",
+   "podmienky": "Priebežné hodnotenie: referáty alebo projekty (60%), aktívna účasť (40%)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-AIN-286/22",
+   "nazov": "Ontológie a znalostné inžinierstvo",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1AIN.pdf",
+   "zmenene": "2022-06-30",
+   "podmienky": "Semester: projekt (60b), priebežné hodnotenie práce (20b)\nSkúška: písomka (20b) Podmienka absolvovania: 50 % zo semestra a 50% z skúšky",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-IKV-188/16",
+   "nazov": "Výpočtová neuroveda",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2019-01-24",
+   "podmienky": "Vypracovanie domácich zadaní a absolvovanie záverečnej písomnej skúšky. Na pripustenie ku skúške je potrebných aspoň polovica bodov z priebežného hodnotenia domácich zadaní počas semestra. Záverečná skúška je povinná. Váha priebežného / záverečného hodnotenia: Domáce zadania 50%, záverečná písomná skúška 50%.Hodnotenie: A 91-100%, B 81-90%, C 71-80%, D 61-70%, E 51-60%, Fx < 51%"
+  },
+  {
+   "kod": "2-IKV-189/16",
+   "nazov": "Spracovanie prirodzeného jazyka",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2026-11-14",
+   "podmienky": "Zadania: 50 %. Projekt: 50 %.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-IKVa-191/19",
+   "nazov": "Cognitive Biology",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2021-01-25",
+   "podmienky": "Three assignments, each for max. 25 points (minimum 10 required), active involvement during course / discussion, max. 25 points (min. 20 required). Course total = 100 points (min. 51 required) Váha priebežného / záverečného hodnotenia: 75:25"
+  },
+  {
+   "kod": "2-IKVa-194/21",
+   "nazov": "Učenie posilňovaním",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2AIN.pdf",
+   "zmenene": "2021-11-12",
+   "podmienky": "Práca na cvičeniach, (50%), skúška: test (50%) Hodnotenie A > 90%, B > 80%, C > 70%, D > 60%, E > 50% bodov."
+  },
+  {
+   "kod": "2-IKVa-195/23",
+   "nazov": "Cognitive Anthropology",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 3
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2023-09-06",
+   "podmienky": "Priebežné hodnotenie aktivít ku ku každej seminárnej téme Záverečné hodnotenie - Esej alebo projekt Váha priebežného / záverečného hodnotenia: 30 % / 70 %"
+  },
+  {
+   "kod": "2-IKVa-232/19",
+   "nazov": "Cognitive Semantics and Cognitive Theory of Representation",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2020-12-07",
+   "podmienky": "Váha priebežného / záverečného hodnotenia: 80%/20%"
+  },
+  {
+   "kod": "2-IKVa-239/22",
+   "nazov": "Deep Learning and Cognition",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2IKVa.pdf",
+   "zmenene": "2023-09-08",
+   "podmienky": "weekly activity during the semester, paper presentation and discussion moderation, final group presentation",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 80
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 20
+    }
+   ]
+  }
+ ]
+}

@@ -11,7 +11,8 @@ Zvonenie a rozvrhy hodín základných a stredných škôl na Slovensku: https:/
 Známkovanie (`prieskum/znamkovanie.ts`) je z klasifikačných poriadkov, ktoré školy zverejnili. Stupnica sa ukáže, len keď sa
 dá prečítať celá; dokument, z ktorého nevyplýva, že platí tento školský rok, je označený ako neoverený.
 
-Vysoké školy (`prieskum/vs.ts`, beta) sú z verejných informačných listov predmetov. Mená vyučujúcich sú mimo gitu
+Vysoké školy (`bun prieskum/vs.ts`, beta) sú z verejných študijných plánov a informačných listov predmetov: Strojnícka fakulta
+UNIZA a Fakulta matematiky, fyziky a informatiky UK. Rok plánov UK sa berie podľa dátumu, spustiť raz ročne na jeseň. Mená vyučujúcich sú mimo gitu
 v `data/vs/ucia/`, aby sa dali naozaj odstrániť. Vyradenie osoby: `bun web/vs.ts "Meno Priezvisko"` vypíše odtlačok, ten patrí
 do `data/vs/vyradeni.json` ako `{"<odtlačok>": "<dátum žiadosti>"}`; po nasadení meno zmizne z webu aj z API.
 

@@ -55,8 +55,8 @@ export type VsKratko = { id: string; skola: string; skratkaSkoly: string; fakult
 export type VsOsoba = { meno: string; uloha: string };
 /** Vysoká škola (beta): študijný program z informačných listov predmetov, data/vs/<id>.json (prieskum/vs.ts). */
 export type VsPredmet = { kod: string; nazov: string; skratka: string | null; typ: "povinný" | "povinne voliteľný" | "výberový";
-  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; /** Týždenne: prednáška, cvičenie, laboratórne cvičenie, seminár; null = list ich neuvádza. */
-  hodiny: { P: number; C: number; L: number; S?: number } | null;
+  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; /** Týždenne: prednáška, cvičenie, laboratórne cvičenie, seminár, kurz (prednáška s cvičením); null = list ich neuvádza. */
+  hodiny: { P: number; C: number; L: number; S?: number; K?: number } | null;
   /** Informačný list predmetu a deň jeho poslednej zmeny (RRRR-MM-DD). */
   url?: string; zmenene?: string | null;
   /** Doslovný text podmienok z informačného listu; null = list ho nemá. */
@@ -67,4 +67,6 @@ export type VsPredmet = { kod: string; nazov: string; skratka: string | null; ty
   stupnica?: { znamka: string; rozsah: string }[];
   ucia?: VsOsoba[] };
 export type VsProgram = { id: string; skola: string; skratkaSkoly: string; fakulta: string; program: string; stupen: string;
-  forma: string; roky: number; zdroj: string; stiahnute: string; /** Akademický rok študijného plánu, keď ho zdroj uvádza. */ akademickyRok?: string; predmety: VsPredmet[] };
+  forma: string; roky: number; zdroj: string; stiahnute: string; /** Akademický rok študijného plánu, keď ho zdroj uvádza. */ akademickyRok?: string;
+  /** Študijný plán, keď je v inom dokumente ako informačné listy (zdroj). */
+  plan?: string; poznamka?: string; predmety: VsPredmet[] };

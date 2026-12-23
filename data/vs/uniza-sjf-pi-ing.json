@@ -1,0 +1,2079 @@
+{
+ "id": "uniza-sjf-pi-ing",
+ "skola": "Žilinská univerzita v Žiline",
+ "skratkaSkoly": "UNIZA",
+ "fakulta": "Strojnícka fakulta",
+ "forma": "denná",
+ "stupen": "Ing. (2. stupeň)",
+ "roky": 2,
+ "program": "Priemyselné inžinierstvo",
+ "zdroj": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2I02012",
+   "nazov": "automatizácia vo výrobných a montážnych systémoch",
+   "skratka": "AVMS",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-11",
+   "priebezne": "Hodnotenie zahŕňa aktívnu účasť a celkovú prácu študenta na laboratórnych cvičeniach (hodnotenie samostatnej práce na vyučovaní), v priebehu semestra absolvovanie dvoch kontrolných testov. Každá z dvoch oblastí (CNC/Robotika) je hodnotená maximálnym počtom dosiahnutých bodov 20, celkovo 40 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 25 bodov a zároveň minimálne 10 z každej oblasti.",
+   "zaverecne": "Skúška pozostáva z testu, ktorého súčasťou je aj preverenie teoretických vedomostí, s maximálnym počtom dosiahnutých bodov 60. Pre prihlásenie sa na skúšku musí študent dosiahnuť 25.0 bodov\nNa získanie hodnotenia A je potrebné získať v sumárnom hodnotení predmetu za prácu počas semestra a za vypracovanie testu na skúške aspoň 93 bodov, na získanie hodnotenia B najmenej 85 bodov, na hodnotenie C najmenej 77 bodov, na hodnotenie D najmenej 69 bodov a na hodnotenie E najmenej 61 bodov. Kredity sa neudelia študentovi, ktorý získa menej než 61 bodov. Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra\nvyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 x priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 20
+    },
+    {
+     "co": "skúška formou testu + ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08002",
+   "nazov": "strategický manažment a marketing",
+   "skratka": "SM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "1 test počas semestra - sumárne hodnotenie výsledkov = 0 - 10 bodov, Prípadová štúdia - sumárne hodnotenie – 0 – 30 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "Test",
+     "percent": 10
+    },
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 30
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08003",
+   "nazov": "projektovanie výrobných procesov",
+   "skratka": "PVP",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Dve semestrálne zadanie na cvičeniach - sumárne hodnotenie = 0 - 20 bodov Semestrálneho projektu na cvičeniach – sumárne hodnotenie = 0 - 20 bodov\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 25 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov, z toho:\nDidaktický test = 0 - 40 bodov Dve ústne otázky = 0 - 20 bodov",
+   "vahy": [
+    {
+     "co": "2 semestrálne zadania",
+     "percent": 20
+    },
+    {
+     "co": "1 semestrálny projekt",
+     "percent": 20
+    },
+    {
+     "co": "Didaktický test",
+     "percent": 40
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08004",
+   "nazov": "operačný manažment",
+   "skratka": "OM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálne zadanie na cvičeniach - sumárne hodnotenie = 0 - 30 bodov, Dva priebežné testy počas semestra - sumárne hodnotenie = 0 - 10 bodov,\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 24 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "1 semestrálne zadanie na cvičeniach",
+     "percent": 30
+    },
+    {
+     "co": "2 testy",
+     "percent": 10
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC005",
+   "nazov": "anglický jazyk pre strojárov 1",
+   "skratka": "AJS1",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-11",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08005",
+   "nazov": "manažérske informačné systémy",
+   "skratka": "MIS",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálna práca pozostávajúca zo štyroch samostatne hodnotených častí = 4 x (0 – 10) bodov, Test - sumárne hodnotenie výsledkov = 0 - 30 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Ústna skúška - sumárne hodnotenie výsledkov = 0 - 30 bodov",
+   "vahy": [
+    {
+     "co": "4x semestrálna práca (vypracovanie)",
+     "percent": 40
+    },
+    {
+     "co": "Test",
+     "percent": 30
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 30
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08006",
+   "nazov": "technická obsluha výroby",
+   "skratka": "TOV",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Dva semestrálne projekty na cvičeniach - sumárne hodnotenie = 0 - 40 bodov\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 25 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov, z toho:\nDidaktický test = 0 - 40 bodov Dve ústne otázky = 0 - 20 bodov",
+   "vahy": [
+    {
+     "co": "2 semestrálne projekty",
+     "percent": 40
+    },
+    {
+     "co": "Didaktický test",
+     "percent": 40
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC001",
+   "nazov": "cudzí jazyk 1 - Ing.",
+   "skratka": "Cj 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS001",
+   "nazov": "telovýchovné sústredenie 1",
+   "skratka": "TVS 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV001",
+   "nazov": "telesná výchova 1",
+   "skratka": "TV 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia 10 x aktívna účasť na cvičení",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2I08079",
+   "nazov": "manažment kvality",
+   "skratka": "MK",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálna práca pozostávajúca z troch samostatne hodnotených častí = 3 x (0 – 10) bodov. Záverečný test – sumárne hodnotenie výsledkov = 0 – 10 bodov. Účasť (ospravedlnená účasť) na laboratórnych cvičeniach – nutná podmienka k absolvovaniu predmetu.\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Záverečná skúška – sumárne hodnotenie výsledkov = 0 – 60 bodov.",
+   "vahy": [
+    {
+     "co": "Semestrálna práca (projekt)",
+     "percent": 30
+    },
+    {
+     "co": "Záverečný test zo semestra",
+     "percent": 10
+    },
+    {
+     "co": "Záverečná skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08080",
+   "nazov": "projektový manažment",
+   "skratka": "PMgm",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálna práca - sumárne hodnotenie výsledkov = 0 – 40 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 – 60 bodov",
+   "vahy": [
+    {
+     "co": "Semestrálna práca a jej prezentácia",
+     "percent": 40
+    },
+    {
+     "co": "Písomná časť skúšky",
+     "percent": 40
+    },
+    {
+     "co": "Ústna časť skúšky",
+     "percent": 20
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08081",
+   "nazov": "projektovanie výrobných a montážnych systémov 2",
+   "skratka": "PVMS2",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "2 priebežné testy počas semestra - sumárne hodnotenie výsledkov = 0 - 10 bodov, Semestrálna práca - sumárne hodnotenie výsledkov = 0 - 30 bodov,\nPre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "2 priebežné testy počas semestra",
+     "percent": 10
+    },
+    {
+     "co": "1 semestrálna práca",
+     "percent": 30
+    },
+    {
+     "co": "Záverečná skúška (písomná + ústna)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08082",
+   "nazov": "modelovanie a simulácia",
+   "skratka": "MS",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálne zadanie na laboratórnych cvičeniach - sumárne hodnotenie = 0 - 30 bodov Dva priebežné testy počas semestra - sumárne hodnotenie = 0 - 10 bodov\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 24 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "1 semestrálne zadanie na cvičeniach",
+     "percent": 30
+    },
+    {
+     "co": "2 testy",
+     "percent": 10
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08083",
+   "nazov": "odborná prax",
+   "skratka": "OP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Absolvovanie odbornej praxe v predpísanom rozsahu, spracovanie záverečnej správy a prezentácia výsledkov v podniku\n- sumárne hodnotenie 0- 100 bodov",
+   "zaverecne": "Absolvovanie odbornej praxe v predpísanom rozsahu, spracovanie záverečnej správy a prezentácia výsledkov v podniku\n- sumárne hodnotenie 0- 100 bodov",
+   "vahy": [
+    {
+     "co": "Záverečná správa",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC006",
+   "nazov": "anglický jazyk pre strojárov 2",
+   "skratka": "AJS 2",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-02-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I07040",
+   "nazov": "progresívne technológie",
+   "skratka": "PTE",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-12",
+   "priebezne": "Predmet Progresívne technológie je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (krátke zopakovanie učiva na úvod cvičení a laboratórnych cvičení ako vstup pre spracovanie referátov), odovzdanie 6 referátov (max. 20b.), 1 kontrolná písomná práca (5 b.) a záznam z absolvovania 1 odbornej exkurzie v praxi, ktorá je úzko zameraná na problematiku riešenú v rámci výučby (5 b.).",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvovanú písomnú prácu a exkurziu v praxi a získali min. 21 bodov zo 40.\nSkúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "1 priebežná kontrolná práca",
+     "percent": 10
+    },
+    {
+     "co": "6 referátov",
+     "percent": 20
+    },
+    {
+     "co": "1 x záznam z odbornej exkurzie",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov),",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08084",
+   "nazov": "tímová práca",
+   "skratka": "TIMP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Úlohy počas semestra - sumárne hodnotenie výsledkov = 0 – 20 bodov Workshop - sumárne hodnotenie výsledkov = 0 – 20 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 – 60 bodov",
+   "vahy": [
+    {
+     "co": "Riešenie úloh v tíme",
+     "percent": 20
+    },
+    {
+     "co": "Workshop",
+     "percent": 20
+    },
+    {
+     "co": "Písomná časť skúšky",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC002",
+   "nazov": "cudzí jazyk 2 - Ing.",
+   "skratka": "Cj 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS002",
+   "nazov": "telovýchovné sústredenie 2",
+   "skratka": "TVS 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "Aktívna účasť a zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV002",
+   "nazov": "telesná výchova 2",
+   "skratka": "TV 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia 10 x aktívna účasť na cvičení",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2I08098",
+   "nazov": "manažment výroby 2",
+   "skratka": "MV 2",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálna práca - sumárne hodnotenie výsledkov = 0 - 40 bodov,\nPre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 25 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 40
+    },
+    {
+     "co": "Písomná a ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08099",
+   "nazov": "inovačný manažment",
+   "skratka": "IM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Dve zadania na cvičeniach - sumárne hodnotenie = 0 - 10 bodov, Semestrálne zadanie na cvičeniach - sumárne hodnotenie = 0 - 20 bodov, Test = 0 - 10 bodov,\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 21 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "2 zadania na cvičeniach",
+     "percent": 10
+    },
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 20
+    },
+    {
+     "co": "Test",
+     "percent": 10
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08100",
+   "nazov": "ergonómia a meranie práce",
+   "skratka": "EMP",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "2 semestrálne práce = 2 x (0 – 15) bodov. Záverečný test – sumárne hodnotenie výsledkov = 0 – 10 bodov. Účasť (ospravedlnená neúčasť) na laboratórnych cvičeniach – nutná podmienka k absolvovaniu predmetu.\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Záverečná skúška – sumárne hodnotenie výsledkov = 0 – 60 bodov.",
+   "vahy": [
+    {
+     "co": "Semestrálna práca",
+     "percent": 15
+    },
+    {
+     "co": "Semestrálna práca (projekt)",
+     "percent": 15
+    },
+    {
+     "co": "Záverečný test zo semestra",
+     "percent": 10
+    },
+    {
+     "co": "Záverečná skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08101",
+   "nazov": "zásobovacia a distribučná logistika",
+   "skratka": "ZDL",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "2 priebežné testy počas semestra - sumárne hodnotenie výsledkov = 0 - 30 bodov, Pre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 17 bodov",
+   "zaverecne": "Hodnotenie výsledkov skúšky = 0 - 70 bodov",
+   "vahy": [
+    {
+     "co": "2 priebežné testy počas semestra",
+     "percent": 30
+    },
+    {
+     "co": "Záverečná skúška (písomná + ústna)",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I04129",
+   "nazov": "energetické audity a certifikácia",
+   "skratka": "EAC",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-02-03",
+   "priebezne": "Predmet Energetické audity a certifikácia je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra na cvičeniach a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 30 bodov na cvičeniach a 70 bodov na skúške.\nV priebehu semestra študenti absolvujú 2 testy s počtom bodov 7 za test a vypracujú písomnú správu za 16 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra je 30.",
+   "zaverecne": "Minimálny počet bodov pre prihlásenie sa na skúšku je 17. Pre prihlásenie sa na skúšku musí mať študent absolvované cvičenia, absolvované testy a odovzdať písomnú správu. Skúška pozostáva z písomnej a ústnej odpovede na otázky z okruhu otázok predmetu s maximálnym počtom dosiahnutých bodov 70. Body získané na cvičeniach (max. 30) sa pripočítajú k bodom získaným počas skúšky (max. 70) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2x test",
+     "percent": 14
+    },
+    {
+     "co": "Písomná správa",
+     "percent": 16
+    },
+    {
+     "co": "Písomná časť skúšky",
+     "percent": 30
+    },
+    {
+     "co": "Ústna časť skúšky",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08102",
+   "nazov": "semestrálny projekt",
+   "skratka": "SP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Spracovanie časti záverečnej (diplomovej) práce v príslušnej šablóne = 0 - 26 bodov, Hodnotenie vedúceho práce = 0 – 50 bodov. Aktívna účasť na cvičeniach = 0 – 24 bodov.",
+   "zaverecne": null,
+   "vahy": [
+    {
+     "co": "Semestrálne zadanie spracované v príslušnej šablóne",
+     "percent": 26
+    },
+    {
+     "co": "Aktívna účasť na cvičeniach",
+     "percent": 24
+    },
+    {
+     "co": "Hodnotenie vedúceho práce",
+     "percent": 50
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC003",
+   "nazov": "cudzí jazyk 3 - Ing.",
+   "skratka": "Cj 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS003",
+   "nazov": "telovýchovné sústredenie 3",
+   "skratka": "TS 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV003",
+   "nazov": "telesná výchova 3",
+   "skratka": "TV 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia 10 x aktívna účasť na cvičení",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2I08121",
+   "nazov": "projektová štúdia v anglickom jazyku",
+   "skratka": "PSCJ",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Semestrálna práca – dokumentácia vo worde = 0 - 55 bodov, Semestrálna práca – prezentácia výsledkov = 0 - 35 bodov, Sumárne hodnotenie aktivity na cvičeniach = 0 - 10 bodov\nPre absolvovanie predmetu musí študent dosiahnuť najmenej 61 bodov",
+   "zaverecne": null,
+   "vahy": [
+    {
+     "co": "Semestrálna práca – dokumentácia vo worde",
+     "percent": 55
+    },
+    {
+     "co": "Semestrálna práca – prezentácia výsledkov",
+     "percent": 35
+    },
+    {
+     "co": "Sumárne hodnotenie aktivity na cvičeniach",
+     "percent": 10
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08152",
+   "nazov": "digitálny podnik",
+   "skratka": "DP",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Semestrálne zadanie na cvičeniach - sumárne hodnotenie = 0 - 30 bodov Test = 0 - 10 bodov\nPre prihlásenie sa na skúšku musí študent dosiahnuť minimálne 24 bodov",
+   "zaverecne": "Hodnotenie výsledku skúšky = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "1 semestrálne zadanie na cvičeniach",
+     "percent": 30
+    },
+    {
+     "co": "Test",
+     "percent": 10
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08153",
+   "nazov": "záverečný projekt",
+   "skratka": "ZP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 8,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 5,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Hodnotí sa progres pri spracovávaní témy. Študent má spracovaním diplomovej práce preukázať odborné vedomosti a zručnosti pri výbere a aplikácii vhodných metód pri riešení zadanej témy. Autor preukazuje, že je schopný prostredníctvom systémového prístupu identifikovať súvislosti riešeného problému diplomovej práce a navrhnúť tak v praxi realizovateľné riešenia.",
+   "zaverecne": "Prezentácia výsledkov v rámci predmetu, vyhodnotenie finálneho stavu spracovania zadanej témy - sumárne hodnotenie výsledkov = 0 - 100 bodov",
+   "vahy": [
+    {
+     "co": "1 hodnotenie vyučujúceho - postupný progres stavu riešenia zadanej diplomovej práce",
+     "percent": 20
+    },
+    {
+     "co": "1 hodnotenie vedúceho",
+     "percent": 40
+    },
+    {
+     "co": "1 prezentácia - hodnotenie finálneho stavu vypracovania diplomovej práce",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08154",
+   "nazov": "diplomová práca",
+   "skratka": "DP",
+   "typ": "povinný",
+   "ukoncenie": "Štátna skúška",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": null,
+   "zaverecne": "Štátna skúška/obhajoba záverečnej (diplomovej) práce má kolokviálny charakter. Obhajobu záverečnej (diplomovej) práce tvorí:\n1. prezentácia práce študentom,\n2. odpovede na otázky vedúceho práce a oponenta uvedené v posudkoch diplomovej práce,\n3. kolokviálna rozprava (jej obsahom budú odpovede na ďalšie otázky vedúceho práce, oponenta a členov skúšobnej komisie).\nZáverečnú prácu klasifikujú obidvaja posudzovatelia: vedúci záverečnej práce a oponent záverečnej práce. Výsledná klasifikácia predmetu Diplomová práca je výsledným rozhodnutím komisie na jej neverejnom zasadnutí, a to na základe hodnotení záverečnej práce a celkového výkonu študenta počas jej obhajoby a kolokviálnej rozpravy.",
+   "vahy": [
+    {
+     "co": "1 záverečná práca",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08143",
+   "nazov": "podnikanie a podnik",
+   "skratka": "PaP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-07-12",
+   "priebezne": "Prípadová štúdia - sumárne hodnotenie – 0 – 30 bodov Záverečný test - sumárne hodnotenie výsledkov = 0 – 10 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 30
+    },
+    {
+     "co": "Test",
+     "percent": 10
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I08166",
+   "nazov": "kontroling",
+   "skratka": "KON",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "2 priebežné testy počas semestra - sumárne hodnotenie výsledkov = 0 -10 bodov, Záverečný test - sumárne hodnotenie výsledkov = 0 – 10 bodov Prípadová štúdia - sumárne hodnotenie – 0 – 20 bodov\nPre prihlásenie sa na skúšku musí študent počas semestra dosiahnuť najmenej 24 bodov",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov",
+   "vahy": [
+    {
+     "co": "2 testy počas semestra",
+     "percent": 10
+    },
+    {
+     "co": "1 test záverečný",
+     "percent": 10
+    },
+    {
+     "co": "1 semestrálne zadanie",
+     "percent": 20
+    },
+    {
+     "co": "Ústna skúška",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC004",
+   "nazov": "cudzí jazyk 4 - Ing.",
+   "skratka": "Cj 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS004",
+   "nazov": "telovýchovné sústredenie 4",
+   "skratka": "TS 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-03",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV004",
+   "nazov": "telesná výchova 4",
+   "skratka": "TV 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/Informacne-listy_PI_ING.pdf",
+   "zmenene": "2022-08-11",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia 10 x aktívna účasť na cvičení",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  }
+ ]
+}

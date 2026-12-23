@@ -1,0 +1,937 @@
+{
+ "id": "uk-fmfi-manazerska-matematika-mgr",
+ "skola": "Univerzita Komenského v Bratislave",
+ "skratkaSkoly": "UK",
+ "fakulta": "Fakulta matematiky, fyziky a informatiky",
+ "forma": "denná",
+ "program": "Manažérska matematika",
+ "stupen": "Mgr. (2. stupeň)",
+ "roky": 2,
+ "akademickyRok": "2026/2027",
+ "plan": "https://zona.fmph.uniba.sk/fileadmin/fmfi/studium/archiv/SP_Mgr_2026.pdf",
+ "zdroj": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+ "poznamka": "Spoločné predmety celej fakulty (telesná výchova, jazyky) tu nie sú.",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2-MMN-107/22",
+   "nazov": "Finančný manažment",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-03-15",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť na hodinách, priebežný test, podmienka ku skúške je min. 70% priebežného hodnotenia (t.j. 21 bodov)\nZáverečné hodnotenie: písomná skúška - teoretická a výpočtová časť",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-380/22",
+   "nazov": "Analýza časových radov",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy (75%), test (25%);",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-361/22",
+   "nazov": "Nelineárna a stochastická optimalizácia",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2023-09-04",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy\nSkúška: písomná skúška na doma",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-103/22",
+   "nazov": "Obyčajné diferenciálne rovnice",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 3,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-01-24",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-101/22",
+   "nazov": "Numerické metódy",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-21",
+   "podmienky": "Priebežné hodnotenie: 2 domáce úlohy po 10 bodov, projekt 20 bodov\nSkúška: písomná skúška 50 bodov, ústna skúška 10 bodov",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 48 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-109/22",
+   "nazov": "Parciálne diferenciálne rovnice",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-16",
+   "podmienky": "Priebežné hodnotenie: test\nSkúška: skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "1-DAV-304/20",
+   "nazov": "Veda o sieťach",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1PMA.pdf",
+   "zmenene": "2022-06-24",
+   "podmienky": "Priebežné hodnotenie: domáce úlohy (30%), projekt (15%), prezentácia projektu (5%)\nSkúška: písomná (50%) Na úspešné absolvovanie predmetu musí študent získať aspoň 50% bodov zo skúšky Stupnica hodnotenia: A 90%, B 80%, C 70%, D 60%, E 50%",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "1-EFM-380/00",
+   "nazov": "Ekonometria",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1EFM.pdf",
+   "zmenene": "2022-06-25",
+   "podmienky": "Priebežné hodnotenie: projekt (10%) a test (20%); na postup na skúšku treba aspoň 10% z max. 30%\nSkúška: písomná skúška (70%)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-920/22",
+   "nazov": "Diplomový seminár (1)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 1
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-16",
+   "podmienky": "Priebežné hodnotenie: samostatná práca, prezentovanie a odovzdávanie zadaní.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-222/22",
+   "nazov": "Investičné analýzy",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-03-15",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť na hodinách, spracovanie a odprezentovanie vybranej témy, príprava a realizácia oponentúry k priradenej téme\nZáverečné hodnotenie: skúška vo forme písomného testu s ústnym doskúšaním",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-204/22",
+   "nazov": "Strategický manažment",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2026-09-15",
+   "podmienky": "Priebežné hodnotenie za semester (60 percent), skúška v skúškovom období (40 percent). 60 percent počas semestra je možné získať za vypracovanie a prezentovanie riešení zadaných prípadových štúdií, vedenie diskusií na danú tému a kontrolné testovanie vedomostí počas semestra. Skúška v skúšobnom období je písomná."
+  },
+  {
+   "kod": "2-MMN-921/00",
+   "nazov": "Diplomový seminár (2)",
+   "skratka": null,
+   "typ": "povinný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-03-15",
+   "podmienky": "Priebežné hodnotenie: spracovanie formálnych častí a náležitostí záverečnej práce, vypracovanie zadaných úloh v rámci seminárov Samostatná práca - spracovanie diplomovej práce na základe odporúčaní a konzultácií so školiteľom",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-123/22",
+   "nazov": "Organizačné správanie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2026-09-14",
+   "podmienky": "50% priebežné hodnotenie a 50% záverečné hodnotenie.\nPriebežné hodnotenie:20 % – vypracovanie riešenia a prezentovanie prípadovej štúdie (váha 0,2) + 30 % - písomný test (midterm – váha 0,3)\nZáverečné hodnotenie: 50 % – záverečná písomná skúška (váha 0,5). Na získanie hodnotenia A je potrebné získať najmenej 91 %, na získanie hodnotenia B najmenej 81 %, na hodnotenie C najmenej 73 %, na hodnotenie D najmenej 66 % a na hodnotenie E najmenej 60 %. Získanie 59 a menej bodov značí hodnotenie Fx.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-132/00",
+   "nazov": "Počítačová grafika (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Za semester môže študent získať50% za cvičenia, 20% za midterm a záverečná písomná skúška má váhu 30%. Študent musí získať aspoň polovicu bodov za cvičenia ako aj za projekt, aby mohol absolvovať záverečnú písomnú skúšku. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 20% (midterm)/ + 50% projekt 30% záverečna skúška."
+  },
+  {
+   "kod": "2-MMN-122/22",
+   "nazov": "Marketingový manažment",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 7,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-01-24",
+   "podmienky": "Na hodnotenie A je nutné získať najmenej 91 bodov, na hodnotenie B 81 bodov, na hodnotenie C 73 bodov, na hodnotenie D 66 bodov, na hodnotenie E 60 bodov. Ak študent získa menej ako 60 bodov, nevyhovel a bude mu udelené hodnotenie Fx.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-PMS-129/22",
+   "nazov": "Stochastické optimalizačné metódy",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1DAV.pdf",
+   "zmenene": "2022-03-10",
+   "podmienky": "Hodnotenie: projekt (priebežné)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "1-MAT-410/00",
+   "nazov": "Funkcionálna analýza (1)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/1MAT.pdf",
+   "zmenene": "2022-09-19",
+   "podmienky": "Priebežné hodnotenie z cvičení: 2 písomky po 20 bodov, pre účasť na skúške je potrebné získať minimálne 10 bodov z cvičení.\nSkúška: ústna",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "od 90 %"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "od 80 %"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "od 70 %"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "od 60 %"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "od 50 %"
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-126/22",
+   "nazov": "Manažérske účtovníctvo",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2023-10-10",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-133/00",
+   "nazov": "Počítačová grafika (2)",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-22",
+   "podmienky": "Za semester môže študent získať50% za cvičenia, 20% za midterm a záverečná písomná skúška má váhu 30%. Študent musí získať aspoň polovicu bodov za cvičenia ako aj za projekt, aby mohol absolvovať záverečnú písomnú skúšku. Známkovanie: A (100-91), B (90-81), C (80-71), D (70-61), E (60-51), Fx (50-0). Váha priebežného / záverečného hodnotenia: Váha priebežného / záverečného hodnotenia:\nPriebežné hodnotenie 20% (midterm)/ + 50% projekt 30% záverečna skúška."
+  },
+  {
+   "kod": "2-MMN-125/22",
+   "nazov": "Manažérske rozhodovanie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-04-05",
+   "podmienky": "Celkové hodnotenie je v súlade s fakultným systémom hodnotenia: A = 91-100%; B = 81 90%; C = 73-80%; D = 66-72%; E = 65-60%; F = 0-59%. Váha priebežného / záverečného hodnotenia: Priebežne: 40% / Skúška: 60%. Skúška pozostáva z písomnej previerky v priebehu semestra (mid-term) 30% a záverečnej skúšky v skúškovom období 30%."
+  },
+  {
+   "kod": "2-MMN-127/22",
+   "nazov": "Marketingový výskum",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2025-02-17",
+   "podmienky": "40% priebežné hodnotenie:\n- aktívna účasť (v prípade neospravedlnenej neúčasti alebo nepripravenosti na cvičenie, resp. seminár strata 10%)\n- aplikácia získaných teoretických znalostí na vybrané problémy – 40% 60 % záverečné hodnotenie:\n- skúška – písomná, online test s využitím vybranej aplikácie (MS Forms) Elektronická komunikácia a spôsob distribúcie študijných materiálov prebieha cez aplikáciu MS Teams. Celkové hodnotenie študentov pozostáva zo súčtu bodov/percent za aktívnu účasť na seminároch a z bodov získaných za absolvovanie skúšky. Skúška je písomná, resp. uskutočnená prostredníctvom vybranej aplikácie (MS Forms). Systém priebežného hodnotenia je stanovený na začiatku semestra. Termíny skúšok budú určené na základe koordinácie termínov najneskôr 1 týždeň pred začiatkom skúškového obdobia. Vedomosti, zručnosti, kompetentnosti a prenositeľné spôsobilosti, ktoré získa študent úspešným absolvovaním predmetu a ovplyvňujú jeho osobný rozvoj a môžu byť využité v jeho budúcom kariérnom uplatnení a v živote ako aktívnych občanov v demokratických spoločnostiach sú uvedené v sylabe predmetu. V súlade s ustanoveniami vnútorného predpisu č. 14/2023 schváleného Akademickým senátom Univerzity Komenského v Bratislave Úplné znenie predpisu č. 23/2021 Vnútorný systém zabezpečovania kvality vysokoškolského vzdelávania Univerzity Komenského v Bratislave v znení Dodatku č. 1 a Dodatku č. 2, každý študent počas štúdia svoje študijné výsledky dosahuje vždy len poctivým spôsobom; nepodvádza a nepoužíva nečestné postupy počas akejkoľvek formy overovania jeho študijných poznatkov a vedomostí. Prípady porušenia Etického kódexu UK môžu byť posúdené ako porušenie povinností vyplývajúcich z právnych predpisov, (...). …",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-141/22",
+   "nazov": "Medzinárodné financie",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-03-17",
+   "podmienky": "Priebežné hodnotenie: aktívna účasť na hodinách, písomná seminárna práca, priebežný test\nZáverečné hodnotenie: písomná skúška",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 30
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-112/00",
+   "nazov": "Modelovanie ekonomických procesov",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2025-02-16",
+   "podmienky": "Hodnotenie predmetu počas semestra: 1 písomka za 40 bodov. Testy je možné robiť v náhradnom termíne počas semestra len ak bol študent v čase písania testu PN, čo vydokladuje potvrdením od lekára. Hodnotenie počas skúšobného: záverečný test za 60 bodov. Študenti budú vypracúvať zadané úlohy pre zadané časové dáta. Výpočty modelov a spracovanie dát sa budú realizovať pomocou open source softvéru R (https://www.r-project.org/). Dlhodobá práceneschopnosť sa bude riešiť individuálne, treba oznámiť túto skutočnosť prednášajúcemu a cvičiacemu čo najskôr e-mailom. IŠP treba nahlásiť prednášajúcim a cvičiacemu najneskôr do konca februára 2025.\nSkúška: študent môže absolvovať 1 riadny a jeden opravný termín ak na riadnom termíne nedosiahne potrebný počet bodov na absolvovanie predmetu. Termíny budú celoročníkové a budú zverejnené v dostatočnom predstihu v AIS2. Študent môže ísť na skúšku ak získa minimálne 60% bodov (tj. 24 bodov) z priebežného hodnotenia. Skúšku spraví, ak získa minimálne 60 bodov za priebežné hodnotenie a hodnotenie zo skúšky. Body, ktoré študent získa v priebehu semestra a na skúške sa započítavajú do výslednej známky z predmetu.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 40
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2-EFM-125/00",
+   "nazov": "Ekonomika informácií",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EMM.pdf",
+   "zmenene": "2022-06-15",
+   "podmienky": "Priebežné hodnotenie: štyri domáce úlohy s rovnakou váhou hodnotenia",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-140/15",
+   "nazov": "Netradičné aplikácie matematickej analýzy",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-06-16",
+   "podmienky": "Priebežné hodnotenie: samostatná práca, prezentácia na zadanú tému.",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-EFM-201/22",
+   "nazov": "Poisťovníctvo",
+   "skratka": null,
+   "typ": "povinne voliteľný",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2DAV.pdf",
+   "zmenene": "2025-12-12",
+   "podmienky": "Hodnotenie predmetu je založené iba na záverečnej skúške (s váhou 100 %), ktorá má písomnú formu, a aj možnú (doplňujúcu) ústnu časť. Stupnica hodnotenia: A: aspoň 90,00 %; B: 89,99 % – 80,00 %; C: 79,99 % – 70,00 %; D: 69,99 % – 60,00 %; E: 59,99 % – 50,00 %; Fx: 49,99 % – 0,00 %. Váha priebežného / záverečného hodnotenia: Priebežné hodnotenie 0 % / záverečná skúška 100 %."
+  },
+  {
+   "kod": "2-MMN-205/22",
+   "nazov": "E-Business a E-Marketing",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 6,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "K": 4
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-01-24",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-143/25",
+   "nazov": "Origami",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": null,
+   "podmienky": null
+  },
+  {
+   "kod": "2-MMN-142/24",
+   "nazov": "Dátové trendy v digitálnom marketingu",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2025-01-21",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2-PMS-135/00",
+   "nazov": "Dôchodkové poistenie a penzijné fondy",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EMM.pdf",
+   "zmenene": "2025-12-12",
+   "podmienky": "Za semester, v rámci priebežného hodnotenia, môže študent získať 50 % hodnotenia, a to za jednu prezentáciu, ktorú pripraví na vopred dohodnutú tému. Ústna skúška má váhu 50 %. Stupnica hodnotenia: A: aspoň 90,00 %; B: 89,99 % – 80,00 %; C: 79,99 % – 70,00 %; D: 69,99 % – 60,00 %; E: 59,99 % – 50,00 %; Fx: 49,99 % – 0,00 %. Váha priebežného / záverečného hodnotenia: Priebežné hodnotenie 50 % / záverečná skúška 50 %."
+  },
+  {
+   "kod": "2-MMN-238/23",
+   "nazov": "Dáta v digitálnom marketingu",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2EMM.pdf",
+   "zmenene": "2026-09-15",
+   "podmienky": "Priebežné hodnotenie: rýchly online test (Kahoot) po každom seminári\nZáverečné hodnotenie: projekt Odporúčané prerekvizity:\nzáklady štatistiky práca s tabuľkovým editorom (funkcie ako VLOOKUP a pod.)",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 50
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2-MMN-237/15",
+   "nazov": "Zručnosti manažérskeho matematika",
+   "skratka": null,
+   "typ": "výberový",
+   "ukoncenie": "",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0,
+    "S": 2
+   },
+   "url": "https://ais2.uniba.sk/repo2/repository/default/ais/informacnelistypodprogramov/2026-2027/FMFI/SK/2MMN.pdf",
+   "zmenene": "2022-03-25",
+   "podmienky": null,
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie",
+     "percent": 70
+    },
+    {
+     "co": "záverečné hodnotenie",
+     "percent": 30
+    }
+   ]
+  }
+ ]
+}

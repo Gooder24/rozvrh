@@ -1,0 +1,1879 @@
+{
+ "id": "uniza-sjf-pks-ing",
+ "skola": "Žilinská univerzita v Žiline",
+ "skratkaSkoly": "UNIZA",
+ "fakulta": "Strojnícka fakulta",
+ "forma": "denná",
+ "stupen": "Ing. (2. stupeň)",
+ "roky": 2,
+ "program": "Počítačové konštruovanie a simulácie",
+ "zdroj": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+ "stiahnute": "2026-12-23",
+ "predmety": [
+  {
+   "kod": "2I00059",
+   "nazov": "inžinierska matematika",
+   "skratka": "IM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-12",
+   "priebezne": "Predmet Inžinierska matematika je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške. V priebehu semestra študenti vypracujú dve semestrálne práce, každú s maximálnym počtom dosiahnutých bodov 15 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na seminároch hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (rozprava k písomnej časti skúšky). Maximálny počet dosiahnutých bodov za skúšku je 60. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 riešené semestrálne práce",
+     "percent": 30
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška (písomná časť+ústna rozprava)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I01051",
+   "nazov": "pružnosť a plasticita",
+   "skratka": "PrP",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Pružnosť a plasticita je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia z 1-2 priebežných testov, schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce a aktívnej účasti na cvičeniach. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 21 bodov. Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí a riešenie príkladov) a ústnej časti (diskusia a obhajoba dosiahnutých výsledkov). Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "zaverecne": "Sumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1-2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "prezentácia a aktívna účasť na cvičeniach",
+     "percent": 10
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 10
+    },
+    {
+     "co": "skúška (test/písomná časť + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I01058",
+   "nazov": "aplikácie metódy konečných prvkov",
+   "skratka": "AMKP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Aplikácie metódy konečných prvkov je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na laboratórnych cvičeniach, individuálnej/tímovej práce, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 40 bodov.\nZáverečná obhajoba a prezentácia semestrálneho projektu - sumárne hodnotenie výsledkov = 0 - 60 bodov. Hodnotenie zahŕňa spôsob prezentácie, ústny prejav, vhodnosť použitých postupov, grafické spracovanie prezentácie, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "zaverecne": "Sumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia prezentácie semestrálneho projektu (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "Priebežné hodnotenie aktivity, študentské portfólio",
+     "percent": 40
+    },
+    {
+     "co": "Prezentácia výsledkov pri obhajobe semestrálneho projektu",
+     "percent": 20
+    },
+    {
+     "co": "Odborná úroveň a správnosť riešenia pri obhajobe semestrálneho projektu",
+     "percent": 40
+    }
+   ]
+  },
+  {
+   "kod": "2I05009",
+   "nazov": "konštruovanie 3",
+   "skratka": "K3",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 8,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 3,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Na cvičeniach sa priebežne hodnotí odborné spracovanie semestrálnych prác, technika prezentovania a termín odovzdania prác – max. 40 bodov.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, ohodnotené semestrálne práce a získali min. 31 bodov zo 40. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí) – max. 40 bodov a ústnej časti (odpovede na individuálne otázky) – max. 20 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "2 semestrálne práce",
+     "percent": 40
+    },
+    {
+     "co": "Skúška – test",
+     "percent": 40
+    },
+    {
+     "co": "Skúška – pohovor",
+     "percent": 20
+    }
+   ]
+  },
+  {
+   "kod": "2I05014",
+   "nazov": "Simultánne konštruovanie 1",
+   "skratka": "SK1",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Cvičenia: Študenti vypracúvajú 3 semestrálne práce zamerané na pokročilé metódy modelovania a správu dát pomocou CAD a PDM systému. Hodnotí sa grafická úroveň, komplexnosť, správnosť a samostatnosť riešenia prác – max. 42 bodov",
+   "zaverecne": "Skúška: Študenti aplikujú v CAD systéme pokročilé metódy s použitím odborných vedomostí z prednášok a praktických zručností získaných na cvičeniach – max. 58 bodov\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Zadania aplikácie pokročilých metód a správy dát aplikované v príkladoch.",
+     "percent": 42
+    },
+    {
+     "co": "Skúška odborných vedomostí a praktických zručností.",
+     "percent": 58
+    }
+   ]
+  },
+  {
+   "kod": "2I05052",
+   "nazov": "metodika konštruovania",
+   "skratka": "MK",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Cvičenia: Študenti vypracúvajú komplexnú semestrálnu úlohu zameranú na riešenie reálnej konštrukčnej úlohy, kde zadávateľom je vyučujúci. Hodnotí sa grafická úroveň, komplexnosť, správnosť a samostatnosť riešenia úlohy – max. 40 bodov.",
+   "zaverecne": "Skúška: Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia odovzdanú semestrálnu úlohu a získali min. 21 bodov zo 40. Študenti na skúške vypracúvajú otázky z teoretickej časti predmetu a ústne odpovedajú z individuálnych otázok zameraných na ich komplexnú semestrálnu úlohu – max.60 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.",
+   "vahy": [
+    {
+     "co": "Komplexná semestrálna úloha",
+     "percent": 40
+    },
+    {
+     "co": "Ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I06008",
+   "nazov": "materiálové charakteristiky a voľba materiálov",
+   "skratka": "MCHVM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 1,
+    "L": 1
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Predmet Materiálové charakteristiky a voľba materiálov je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 na laboratórnych cvičeniach a 60 na skúške.\nNa cvičeniach a laboratórnych cvičeniach sa priebežne hodnotia: teoretická príprava na cvičenie (formou úvodnej diskusie), odovzdané referáty (max. 2b), t. j. hodnotí sa max. 5 referátov x 2 b = 10 bodov; 1 kontrolná písomná práca - 1 x 10 bodov = 10 bodov a 1 semestrálna práca (obsahová náplň, formálna úprava, prezentácia), t.j. 1 x 15 b = 15 bodov za semestrálnu prácu.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, odovzdané všetky referáty, absolvovanú 1 kontrolnú písomnú prácu a prezentáciu semestrálnej práce a získali min. 21 bodov zo 40.\nSkúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nBody získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "1 kontrolná písomná práca",
+     "percent": 10
+    },
+    {
+     "co": "5 referátov",
+     "percent": 10
+    },
+    {
+     "co": "1 semestrálna práca",
+     "percent": 15
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov, pri spracovaní semestrálnej práce)",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I06024",
+   "nazov": "degradačné procesy a medzné stavy",
+   "skratka": "DPMS",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "Predmet Degradačné procesy a medzné stavy je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške.\nNa cvičeniach sa priebežne hodnotia: teoretická príprava (odborná diskusia na úvod cvičení ako vstup pre spracovanie prezentácií) + odovzdané prezentácie (max. 20b), t. j. hodnotia sa 2 prezentácie x 20b = 40 bodov. Maximálny dosiahnutý počet bodov na cvičeniach je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, absolvované prezentácie a získali počas semestra min. 21 bodov zo 40b.\nVýsledné hodnotenie pozostáva z bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným na skúške (max. 60), a tým ovplyvnia výsledné hodnotenie absolvovaného predmetu. Skúška pozostáva z písomnej a ústnej časti.",
+   "vahy": [
+    {
+     "co": "2 prezentácie",
+     "percent": 35
+    },
+    {
+     "co": "študentské portfólio - (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 5
+    },
+    {
+     "co": "ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC001",
+   "nazov": "cudzí jazyk 1 - Ing.",
+   "skratka": "Cj 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC005",
+   "nazov": "anglický jazyk pre strojárov 1",
+   "skratka": "AJS1",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS001",
+   "nazov": "telovýchovné sústredenie 1",
+   "skratka": "TVS 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV001",
+   "nazov": "telesná výchova 1",
+   "skratka": "TV 1",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2I00077",
+   "nazov": "variačný počet a jeho aplikácie",
+   "skratka": "VPJA",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-12",
+   "priebezne": "Predmet Variačný počet a jeho aplikácie je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške. V priebehu semestra študenti vypracujú dve semestrálne práce, každú s maximálnym počtom dosiahnutých bodov 15 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na seminároch hodnotená maximálnym počtom 10 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40. Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 24 bodov.",
+   "zaverecne": "Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (rozprava k písomnej časti skúšky). Maximálny počet dosiahnutých bodov za skúšku je 60. Body získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "2 riešené semestrálne práce",
+     "percent": 30
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 5
+    },
+    {
+     "co": "Skúška (písomná časť+ústna rozprava)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I01041",
+   "nazov": "metóda konečných prvkov",
+   "skratka": "MKP",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": "Predmet Metóda konečných prvkov je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na laboratórnych cvičeniach, individuálnej/tímovej práce, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 20 bodov.",
+   "zaverecne": "Skúška prebieha formou záverečnej obhajoby a prezentácie semestrálneho projektu. - sumárne hodnotenie výsledkov = 0 - 60 bodov. Hodnotenie zahŕňa spôsob prezentácie, ústny prejav, vhodnosť použitých postupov, grafické spracovanie prezentácie, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie aktivity, študentské portfólio, prezentácia výsledkov pri obhajobe semestrálneho projektu",
+     "percent": 40
+    },
+    {
+     "co": "skúška (odborná úroveň a správnosť riešenia pri obhajobe semestrálneho projektu)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I01064",
+   "nazov": "modelovanie a simulácie technických systémov",
+   "skratka": "MSTS",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce, aktívnej účasti na laboratórnych cvičeniach, správnosti riešenia čiastkových úloh. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 20 bodov.",
+   "zaverecne": "Skúšku predstavuje písomné spracovanie semestrálneho projektu, záverečná prezentácia s obhajobou semestrálneho projektu - sumárne hodnotenie výsledkov = 0 - 60 bodov. Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov\n= 40 %) a hodnotenia prezentácie a výsledkov semestrálneho projektu (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "študentské portfólio",
+     "percent": 40
+    },
+    {
+     "co": "Skúška – prezentácia výsledkov pri obhajobe semestrálneho projektu",
+     "percent": 30
+    },
+    {
+     "co": "Skúška - písomné spracovanie témy semestrálneho projektu",
+     "percent": 30
+    }
+   ]
+  },
+  {
+   "kod": "2I01073",
+   "nazov": "spracovanie údajov z experimentálnych meraní",
+   "skratka": "SUEM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet je hodnotený bodovo.\nV priebehu semestra bude zadaný (počet / maximálne bodové hodnotenie za jednotku): test ( 1 / 20b ), referáty ( 4 / 5b). Študent môže získať maximálne 40b. Podmienkou pred vykonaním skúšky je získanie minimálne 20 bodov a odovzdanie všetkých referátov. Je hodnotená: schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálna/tímová práca a aktívnej účasti na cvičeniach.",
+   "zaverecne": "Skúška bude je vykonaná prípravou semestrálnej práce a jej prezentáciou (zvolenej metódy merania) a jej obhájením ( 1 / 30b ) a zodpovedaním otázok ( - / 30b). Konkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1 priebežný test, 20b",
+     "percent": 20
+    },
+    {
+     "co": "priebežné referáty, prezentácia a aktívna účasť na cvičeniach, 20b",
+     "percent": 20
+    },
+    {
+     "co": "semestrálna práca, 30b",
+     "percent": 30
+    },
+    {
+     "co": "zodpovedanie otázok, 30b",
+     "percent": 30
+    }
+   ]
+  },
+  {
+   "kod": "2I01074",
+   "nazov": "inžinierske aplikácie v Matlabe",
+   "skratka": "IAM",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Inžinierske aplikácie v MATLABe je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na laboratórnych cvičeniach, individuálnej/tímovej práce, úrovne tvorby programov, ich funkčnosti, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 40 bodov.",
+   "zaverecne": "Záverečná obhajoba a prezentácia semestrálneho projektu - sumárne hodnotenie výsledkov = 0 - 60 bodov. Hodnotenie zahŕňa spôsob prezentácie, ústny prejav, vhodnosť použitých postupov, grafické spracovanie prezentácie, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia prezentácie semestrálneho projektu (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "Priebežné hodnotenie aktivity, študentské portfólio",
+     "percent": 40
+    },
+    {
+     "co": "Prezentácia výsledkov pri obhajobe semestrálneho projektu",
+     "percent": 20
+    },
+    {
+     "co": "Odborná úroveň a správnosť riešenia pri obhajobe semestrálneho projektu",
+     "percent": 40
+    }
+   ]
+  },
+  {
+   "kod": "2I05016",
+   "nazov": "konštruovanie 4 - projekt",
+   "skratka": "K4",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Cvičenia:\n- študenti rozdelení do tímov vypracúvajú semestrálny projekt zameraný na návrh automatizovanej linky. Hodnotí sa úroveň technickej správy, konštrukčného riešenia, CAD modelov a technickej dokumentácie – max. 100 bodov.",
+   "zaverecne": "Výsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Projekt automatizovanej linky",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2I05037",
+   "nazov": "Simultánne konštruovanie 2",
+   "skratka": "SK2",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Cvičenia: Študenti vypracúvajú semestrálnu prácu zamerané na pokročilé metódy modelovania a správu dát pomocou CAD a PDM systému. Hodnotí sa grafická úroveň, komplexnosť, správnosť a samostatnosť riešenia prác – max. 40 bodov",
+   "zaverecne": "Skúška: Študenti aplikujú v CAD systéme pokročilé metódy s použitím odborných vedomostí z prednášok a praktických zručností získaných na cvičeniach – max. 60 bodov\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Zadania aplikácie pokročilých metód a správy dát aplikované v príkladoch.",
+     "percent": 40
+    },
+    {
+     "co": "Skúška odborných vedomostí a praktických zručností",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I05075",
+   "nazov": "technologickosť konštrukcií",
+   "skratka": "TK",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-14",
+   "priebezne": "Cvičenia: Študenti vypracúvajú komplexnú semestrálnu úlohu zameranú na riešenie reálnej konštrukčnej úlohy, kde zadávateľom je vyučujúci. Pokračuje sa v komplexnej úlohe riešenej na predmete Metodika konštruovania. Hodnotí sa grafická úroveň, komplexnosť, správnosť a samostatnosť riešenia úlohy – max. 40 bodov.",
+   "zaverecne": "Skúška: Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia odovzdanú semestrálnu úlohu a získali min. 21 bodov zo 40. Študenti na skúške vypracúvajú otázky z teoretickej časti predmetu a ústne odpovedajú z individuálnych otázok zameraných na ich komplexnú semestrálnu úlohu – max.60 bodov.\nVýsledné hodnotenie:\n- výborne (A) – 100 až 93 bodov,\n- veľmi dobre (B) – 92 – 85 bodov,\n- dobre (C) – 84 – 77 bodov,\n- uspokojivo (D) – 76 – 69 bodov,\n- dostatočne (E) – 68 – 61 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky bude upresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu - vyjadrené známkou - sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Komplexná semestrálna úloha",
+     "percent": 40
+    },
+    {
+     "co": "Ústna skúška (test + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I0P078",
+   "nazov": "odborná prax",
+   "skratka": "OP",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 3,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 4,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": null,
+   "zaverecne": "Absolvovanie exkurzií a odbornej praxe v predpísanom rozsahu, spracovanie záverečnej správy (100 % hodnotenia).\nKonkrétny spôsob ohodnotenia práce študenta počas semestra je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.",
+   "vahy": [
+    {
+     "co": "Správa z odbornej praxe",
+     "percent": 100
+    }
+   ]
+  },
+  {
+   "kod": "2IJC002",
+   "nazov": "cudzí jazyk 2 - Ing.",
+   "skratka": "Cj 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2IJC006",
+   "nazov": "anglický jazyk pre strojárov 2",
+   "skratka": "AJS 2",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS002",
+   "nazov": "telovýchovné sústredenie 2",
+   "skratka": "TVS 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Aktívna účasť a zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV002",
+   "nazov": "telesná výchova 2",
+   "skratka": "TV 2",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 1,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "221011",
+   "nazov": "aplikovaná tribológia",
+   "skratka": "ATR",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Priebežná práca na projekte počas semestra",
+   "zaverecne": "Sumárne hodnotenie výsledkov práce počas semestra = 20 bodov, Projekt a prezentácia projektu max. 60% + skúška rozpravou max. 40 % = 80 bodov",
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I01095",
+   "nazov": "meranie, diagnostika a skúšanie strojov",
+   "skratka": "MDSS",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet je hodnotený bodovo. V priebehu semestra bude zadaný (počet / maximálne bodové hodnotenie za jednotku): test ( 1 / 20b ), referáty ( 4 / 5b). Študent môže získať maximálne 40b. Podmienkou pred vykonaním skúšky je získanie minimálne 21b a odovzdanie všetkých referátov.",
+   "zaverecne": "Skúška bude je vykonaná prípravou semestrálnej práce a jej prezentáciou (zvolenej metódy merania) a jej obhájením ( 1 / 30b ) a zodpovedaním otázok ( - / 30b).\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov\n= 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1 priebežný test",
+     "percent": 20
+    },
+    {
+     "co": "priebežné referáty, prezentácia a aktívna účasť na cvičeniach, 20b",
+     "percent": 20
+    },
+    {
+     "co": "semestrálna práca, 30b",
+     "percent": 30
+    },
+    {
+     "co": "zodpovedanie otázok, 30b",
+     "percent": 30
+    }
+   ]
+  },
+  {
+   "kod": "2I01107",
+   "nazov": "modelovanie nelineárnych úloh v mechanike",
+   "skratka": "MNUM",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "V priebehu semestra budú zadané 2 semestrálne práce, hodnotené po 20 bodov, maximálny počet bodov v priebehu semestra je 40 bodov. Minimálny počet bodov pre vykonanie skúšky je 20 bodov.",
+   "zaverecne": "Skúška prebieha formou prezentácie výsledkov riešenia zadných problémov a študent môže získať maximálne 60 bodov, pri preukázaní excelentných znalostí pri prezentácii výsledkov na skúške môže byť uvedený počet 60 bodov pri skúške zvýšený, avšak celkový počet bodov za semester nesmie presahovať 100.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1-2 priebežné testy",
+     "percent": 40
+    },
+    {
+     "co": "skúška (teoretická a praktická časť + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I01117",
+   "nazov": "optimalizačné metódy v konštruovaní",
+   "skratka": "OMK",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": "Predmet Optimalizačné metódy v konštruovaní je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na laboratórnych cvičeniach, individuálnej/tímovej práce, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 50 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 20 bodov.",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 50 bodov. Skúška pozostáva z písomnej časti, ktorej súčasťou je preverenie teoretických vedomostí a ústnej časti (diskusia a obhajoba dosiahnutých výsledkov).\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 50 bodov = 50 %) a hodnotenia výsledku skúšky (max. 50 bodov = 50 %).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie aktivity, študentské portfólio, prezentácia a aktívna účasť na cvičeniach",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia výsledkov pri riešení úloh počas semestra",
+     "percent": 20
+    },
+    {
+     "co": "skúška (test/písomná časť + pohovor)",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2I01168",
+   "nazov": "životnosť a spoľahlivosť konštrukcií",
+   "skratka": "ZSK",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Predmet Životnosť a spoľahlivosť konštrukcií je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia z 1-2 priebežných testov, schopnosti prezentovať a obhájiť dosiahnuté výsledky, individuálnej/tímovej práce a aktívnej účasti na cvičeniach. Sumárne hodnotenie výsledkov = 0 - 40 bodov. Pre prihlásenie sa na skúšku musí študent počas semestra získať najmenej 20 bodov.",
+   "zaverecne": "Záverečná skúška - sumárne hodnotenie výsledkov = 0 - 60 bodov. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí a riešenie príkladov) a ústnej časti (diskusia a obhajoba dosiahnutých výsledkov).\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "1-2 priebežné testy",
+     "percent": 20
+    },
+    {
+     "co": "prezentácia a aktívna účasť na cvičeniach",
+     "percent": 10
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 10
+    },
+    {
+     "co": "skúška (test/písomná časť + pohovor)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I04128",
+   "nazov": "numerické simulácie prenosu tepla a hmoty",
+   "skratka": "NSPTH",
+   "typ": "výberový",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-14",
+   "priebezne": "Predmet Numerické simulácie prenosu tepla a hmoty je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra na cvičeniach a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 30 bodov na cvičeniach a 70 bodov na skúške.\nV priebehu semestra študenti absolvujú dva písomné testy, každý s maximálnym počtom dosiahnutých bodov 5. Vypracujú jednu projektovú úlohu s maximálnym počtom dosiahnutých bodov 15 a odbornú prezentáciu, ktorá bude hodnotená maximálnym počtom 5 bodov.",
+   "zaverecne": "Pre prihlásenie sa na skúšku musí študent dosiahnuť najmenej 16 bodov. Skúška pozostáva z písomnej časti, ktorej súčasťou je vyriešenie teoretickej úlohy za 25 bodov a z ústnej časti s preverením teoretických vedomostí s maximálnym počtom dosiahnutých bodov 45.",
+   "vahy": [
+    {
+     "co": "2 priebežné testy",
+     "percent": 10
+    },
+    {
+     "co": "1 riešená projektová úloha",
+     "percent": 15
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 5
+    },
+    {
+     "co": "Písomná časť skúšky",
+     "percent": 25
+    },
+    {
+     "co": "Ústna časť skúšky",
+     "percent": 45
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I05115",
+   "nazov": "alternatívne pohony",
+   "skratka": "AP",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-20",
+   "priebezne": "Na cvičeniach sa priebežne hodnotia: odborné spracovanie semestrálnych prác, technika prezentovania a termín odovzdania 3 prác x 20 b. = 60 b; a záverečného kontrolného testu a skúšky 20 b + 20 b, (spolu max. 40 b).",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, odprezentované semestrálne práce a získali min. 41 bodov zo 60. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky). Body získané na cvičeniach (max. 60) sa pripočítajú k bodom získaným počas skúšky (max. 40) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "3 semestrálne práce",
+     "percent": 60
+    },
+    {
+     "co": "Skúška - Test",
+     "percent": 20
+    },
+    {
+     "co": "Skúška - pohovor",
+     "percent": 20
+    }
+   ]
+  },
+  {
+   "kod": "2I05116",
+   "nazov": "inovácie technických systémov",
+   "skratka": "ITS",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 2,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "2 testy počas semestra Predmet Inovácie technických systémov je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra na cvičeniach a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nNa cvičeniach sa priebežne hodnotia: odborné spracovanie semestrálnych prác, technika prezentovania a termín odovzdania prác – max. 20 bodov a záverečného kontrolného testu – max. 20 bodov.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia, ohodnotené semestrálne práce, absolvovaný kontrolný test a získali min. 21 bodov zo 40. Skúška pozostáva z písomnej časti (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nSumárne hodnotenie výsledkov práce počas semestra = 30%, Hodnotenie výsledku skúšky = 70%",
+   "vahy": [
+    {
+     "co": "2 semestrálne práce",
+     "percent": 20
+    },
+    {
+     "co": "Test",
+     "percent": 20
+    },
+    {
+     "co": "Skúška (test + pohovor)",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I09104",
+   "nazov": "simulácie v technologických procesoch",
+   "skratka": "STP",
+   "typ": "výberový",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 1,
+    "C": 1,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-19",
+   "priebezne": "Predmet je hodnotený bodovo. Výsledné body sú súčtom bodov, ktoré študent získa počas semestra (na cvičeniach a laboratórnych cvičeniach) a bodov, ktoré získa na skúške. Za predmet je možné získať max. 100 bodov, z toho 40 bodov na cvičeniach a 60 bodov na skúške.\nV priebehu semestra budú študenti absolvovať tri projekty, s maximálnym počtom dosiahnutých bodov 30. 10 bodov budú môcť dosiahnuť za samostatnú prácu a individuálny prístup. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 40.",
+   "zaverecne": "Na skúšku sa môžu prihlásiť študenti, ktorí majú absolvované cvičenia a laboratórne cvičenia, absolvovanú kontrolnú písomnú prácu a získali min. 24 bodov zo 40. Skúška pozostáva z písomnej (test, ktorého súčasťou je preverenie teoretických vedomostí) a ústnej časti (odpovede na individuálne otázky).\nBody získané na cvičeniach (max. 40) sa pripočítajú k bodom získaným počas skúšky (max. 60) a z nich sa súčtom stanoví výsledné hodnotenie absolvovaného predmetu.",
+   "vahy": [
+    {
+     "co": "3 samostatné projekty",
+     "percent": 30
+    },
+    {
+     "co": "študentské portfólio (samostatná práca študentov s odbornou literatúrou ako úvod referátov)",
+     "percent": 10
+    },
+    {
+     "co": "skúška formou testu",
+     "percent": 60
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I0P097",
+   "nazov": "semestrálny projekt",
+   "skratka": "SP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 3
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Cieľom Semestrálneho projektu je spracovanie semestrálnej práce, zameranej na aplikáciu vedomostí a zručností získaných počas štúdia, pri riešení vybraného problému v rámci študijného odboru (riešenie témy diplomovej práce). Je to samostatná odborná práca študenta inžinierskeho študijného programu, ktorá má preukázať odborné vedomosti a zručnosti pri výbere a použití vhodných metód pri riešení témy diplomovej práce. Študent prácou preukazuje, že je schopný riešiť tému systémovo, identifikovať súvislosti a navrhovať originálne a realizovateľné variantné riešenia. Predmet Semestrálny projekt je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na cvičeniach/laboratórnych cvičeniach, individuálnej práce, správnosti riešenia čiastkových úloh počas cvičení a semestrálnej práce. Sumárne hodnotenie výsledkov = 0 - 50 bodov.\nPriebežne sa hodnotí rozpracovanosť semestrálnej práce, t.j. progres pri jej spracovávaní podľa danej osnovy. Semestrálna práca má obsahovať myšlienkový vstup do problematiky, formulácia problémov, cieľ práce, možnosti jej využitia v spoločenskej praxi, teoretickú časť - uvedenie do problematiky, podrobná analýza a spracovanie základných teoretických poznatkov a vedomostí, základný pojmový aparát, stručné zhrnutie teoretických poznatkov, stručné zhrnutie súčasného stavu riešenej problematiky doma aj v zahraničí.",
+   "zaverecne": "Pri záverečných prácach v druhom stupni VŠ štúdia musí byť súčasťou riešenia najmä kvalitnou analýzou podložené vypracovanie alternatívnych návrhov riešenia problému, vyhodnotenie návrhov a zdôvodnenie navrhnutých konkrétnych riešení. Študent musí preukázať, že vie použiť získané vedomosti a má schopnosti tvorivo riešiť problémy v rôznych podmienkach, v širších kontextoch presahujúcich jeho odbor štúdia. Má schopnosti aplikovať a integrovať vedomosti a formulovať rozhodnutia, výstupom čoho sú tvorivosť, originalita, komplexnosť aj spoločenská a etická\nzodpovednosť pri rozhodovaní. Sumárne hodnotenie výsledkov = 0 - 50 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 50 bodov = 50 %) a hodnotenia prezentácie semestrálneho projektu (max. 50 bodov = 50 %)."
+  },
+  {
+   "kod": "2IJC003",
+   "nazov": "cudzí jazyk 3 - Ing.",
+   "skratka": "Cj 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-13",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS003",
+   "nazov": "telovýchovné sústredenie 3",
+   "skratka": "TS 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV003",
+   "nazov": "telesná výchova 3",
+   "skratka": "TV 3",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "zimný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2I01147",
+   "nazov": "paralelné a distribuované výpočtové systémy",
+   "skratka": "PDVS",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Paralelné a distribuované výpočtové systémy je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na cvičeniach/laboratórnych cvičeniach, individuálnej/tímovej práce, správnosti riešenia úloh počas cvičení a semestrálnych prác. Sumárne hodnotenie výsledkov = 0 - 40 bodov.",
+   "zaverecne": "formou testu - sumárne hodnotenie výsledkov = 0 - 60 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia prezentácie semestrálneho projektu (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie aktivity, študentské portfólio",
+     "percent": 40
+    },
+    {
+     "co": "prezentácia výsledkov pri riešení úloh počas semestra",
+     "percent": 20
+    },
+    {
+     "co": "odborná úroveň vedomosti v záverečnom teste",
+     "percent": 40
+    }
+   ]
+  },
+  {
+   "kod": "2I01149",
+   "nazov": "nové trendy v mechanike a konštruovaní",
+   "skratka": "NTMK",
+   "typ": "povinný",
+   "ukoncenie": "Skúška",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 2,
+    "C": 0,
+    "L": 2
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Predmet Nové trendy v mechanike a konštruovaní je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na laboratórnych cvičeniach, individuálnej/tímovej práce, správnosti riešenia úloh počas cvičení a semestrálnej práce. Sumárne hodnotenie výsledkov = 0 - 40 bodov.",
+   "zaverecne": "Skúška prebieha formou záverečnej obhajoby a prezentácie semestrálneho projektu. - sumárne hodnotenie výsledkov = 0 - 60 bodov. Hodnotenie zahŕňa spôsob prezentácie, ústny prejav, vhodnosť použitých postupov, grafické spracovanie prezentácie, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim\npredmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 40 bodov = 40 %) a hodnotenia výsledku skúšky (max. 60 bodov = 60 %).",
+   "vahy": [
+    {
+     "co": "Priebežné hodnotenie aktivity, študentské portfólio, prezentácia výsledkov pri obhajobe semestrálneho projektu",
+     "percent": 40
+    },
+    {
+     "co": "skúška (odborná úroveň a správnosť riešenia pri obhajobe semestrálneho projektu)",
+     "percent": 60
+    }
+   ]
+  },
+  {
+   "kod": "2I0P121",
+   "nazov": "projektová štúdia v cudzom jazyku",
+   "skratka": "PSCJ",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Cieľom predmetu je spracovanie semestrálnej práce a jej prezentácia v cudzom jazyku. Je zameraná na aplikáciu vedomostí a zručností získaných počas štúdia, pri riešení vybraného problému v rámci študijného odboru (napr. riešenie témy diplomovej práce). Je to samostatná odborná práca študenta inžinierskeho študijného programu, ktorá má preukázať odborné vedomosti a zručnosti v spojení s odbornými jazykovými znalosťami.\nPredmet Projektová štúdia v cudzom jazyku je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na cvičeniach/laboratórnych cvičeniach, individuálnej práce, správnosti riešenia čiastkových úloh počas cvičení a semestrálnej práce. Sumárne hodnotenie výsledkov = 0 - 50 bodov.",
+   "zaverecne": "Ďalšie hodnotenie prebieha formou záverečnej obhajoby a prezentácie semestrálneho projektu v cudzom jazyku. Sumárne hodnotenie výsledkov = 0 - 50 bodov. Hodnotenie zahŕňa spôsob prezentácie, ústny prejav, vhodnosť použitých postupov, grafické spracovanie prezentácie, diskusiu a obhajobu dosiahnutých výsledkov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 50 bodov = 50 %) a hodnotenia výsledku skúšky (max. 50 bodov = 50 %).",
+   "vahy": [
+    {
+     "co": "priebežné hodnotenie aktivity, študentské portfólio, prezentácia výsledkov pri obhajobe semestrálneho projektu v cudzom jazyku",
+     "percent": 50
+    },
+    {
+     "co": "semestrálna práca - odborná a jazyková úroveň, správnosť riešenia pri obhajobe semestrálnej práce",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2I0P144",
+   "nazov": "obchodné právo a ochrana duševného vlastníctva",
+   "skratka": "OPODV",
+   "typ": "povinne voliteľný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 5,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 3,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "Predmet je hodnotený bodovo. V priebehu semestra študenti vypracujú dve semestrálne práce, každú s maximálnym počtom dosiahnutých bodov 30 a odbornú prezentáciu, ktorá bude spolu s celkovou prácou študenta na cvičeniach hodnotená maximálnym počtom 40 bodov. Maximálny počet bodov, ktoré bude môcť študent získať za svoju prácu počas semestra, je 100.",
+   "zaverecne": "Predmet nie je ukončený skúškou. V tomto prípade 100 % hodnotenia zohľadňuje prácu počas semestra.",
+   "vahy": [
+    {
+     "co": "2 riešené semestrálne práce",
+     "percent": 60
+    },
+    {
+     "co": "1 prezentácia",
+     "percent": 30
+    },
+    {
+     "co": "študentské portfólio",
+     "percent": 10
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2I0P150",
+   "nazov": "záverečný projekt",
+   "skratka": "ZP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 8,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 5
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Cieľom Záverečného projektu ako aplikačného projektového predmetu je spracovanie semestrálnej práce, zameranej na aplikáciu vedomostí a zručností získaných počas štúdia, pri riešení vybraného problému v rámci študijného odboru (riešenie témy diplomovej práce). Je to samostatná odborná práca študenta inžinierskeho študijného programu, ktorá má preukázať odborné vedomosti a zručnosti pri výbere a použití vhodných metód pri riešení témy diplomovej práce. Spracovaním experimentálnej časti diplomovej práce, vyslovením záverov a jej vyhodnotením študent preukazuje, že je schopný riešiť tému systémovo, je schopný aplikovať teoretické vedomosti, zvládnuť základné vedecké metódy, identifikovať súvislosti a navrhovať originálne a realizovateľné variantné riešenia. Preukazuje tiež schopnosť samostatnej odbornej práce z obsahového a formálneho hľadiska.\nPredmet Záverečný projekt je hodnotený bodovo. V priebehu semestra študent získava body na základe hodnotenia aktívnej účasti na cvičeniach/laboratórnych cvičeniach, individuálnej práce, správnosti riešenia čiastkových úloh počas cvičení a semestrálnej práce. Sumárne hodnotenie výsledkov = 0 - 50 bodov.\nPriebežne sa hodnotí rozpracovanosť semestrálnej práce (experimentálnej časti zadanej diplomovej práce), t.j. progres pri jej spracovávaní podľa danej osnovy. Semestrálna práca má obsahovať myšlienkový vstup do aplikačného riešenia problematiky, metodiku experimentov, numerických simulácií a spracovanie výsledkov experimentálnej časti, interpretáciu získaných výsledkov a ich vyhodnotenie, resp. porovnanie s výsledkami iných autorov a záverečné zhrnutie poznatkov získaných v experimentálnej časti práce.",
+   "zaverecne": "Pri záverečných prácach v druhom stupni VŠ štúdia musí byť súčasťou riešenia najmä kvalitnou analýzou podložené vypracovanie alternatívnych návrhov riešenia problému, vyhodnotenie návrhov a zdôvodnenie navrhnutých\nkonkrétnych riešení. Študent musí preukázať, že vie použiť získané vedomosti a má schopnosti tvorivo riešiť problémy v rôznych podmienkach, v širších kontextoch presahujúcich jeho odbor štúdia. Má schopnosti aplikovať a integrovať vedomosti a formulovať rozhodnutia, výstupom čoho sú tvorivosť, originalita, komplexnosť aj spoločenská a etická zodpovednosť pri rozhodovaní. Sumárne hodnotenie výsledkov = 0 - 50 bodov.\nKonkrétny spôsob ohodnotenia práce študenta počas semestra a skúšky je spresnený na začiatku semestra vyučujúcim predmetu. Výsledné hodnotenie študijných výsledkov študenta za absolvovanie predmetu – vyjadrené známkou – sa riadi § 9 Študijného poriadku pre 1. a 2. stupeň vysokoškolského štúdia Žilinskej univerzity v Žiline.\nSumárne hodnotenie (max. 100 bodov = 100 %) pozostáva z hodnotenia výsledkov práce počas semestra (max. 50 bodov = 50 %) a hodnotenia prezentácie semestrálneho projektu (max. 50 bodov = 50 %).",
+   "vahy": [
+    {
+     "co": "prezentácia výsledkov pri obhajobe záverečného projektu",
+     "percent": 50
+    },
+    {
+     "co": "záverečný projekt - odborná úroveň, správnosť riešenia pri obhajobe semestrálnej práce",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2I0P151",
+   "nazov": "diplomová práca",
+   "skratka": "DP",
+   "typ": "povinný",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 10,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 0,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-17",
+   "priebezne": "Štátna skúška a obhajoba záverečnej (diplomovej) práce má kolokviálny charakter. Obhajobu záverečnej práce tvorí:\n1. prezentácia práce študentom,\n2. odpovede na otázky vedúceho práce a oponenta uvedené v posudkoch diplomovej práce,\n3. kolokviálna rozprava (odpovede na ďalšie otázky vedúceho práce, oponenta a členov skúšobnej komisie súvisiace s témou diplomovej práce).",
+   "zaverecne": "Záverečnú prácu klasifikujú obidvaja posudzovatelia: vedúci záverečnej práce a oponent záverečnej práce. Výsledná klasifikácia predmetu Diplomová práca je výsledným rozhodnutím komisie na jej neverejnom zasadnutí, a to na základe hodnotení záverečnej práce a celkového výkonu študenta počas jej obhajoby a kolokviálnej rozpravy.",
+   "vahy": [
+    {
+     "co": "prezentácia výsledkov pri obhajobe záverečnej práce",
+     "percent": 50
+    },
+    {
+     "co": "záverečná práca - odborná úroveň, správnosť riešenia pri obhajobe záverečnej práce",
+     "percent": 50
+    }
+   ]
+  },
+  {
+   "kod": "2IJC004",
+   "nazov": "cudzí jazyk 4 - Ing.",
+   "skratka": "Cj 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "V priebehu semestra bude študent absolvovať jeden záverečný test s maximálnym počtom dosiahnutých bodov 40, vypracuje portfólio odborných článkov s maximálnym počtom dosiahnutých bodov 100 a odprezentuje jednu odbornú tému podľa študijného zamerania s maximálnym počtom dosiahnutých bodov 100.",
+   "zaverecne": "Sumatívne hodnotenie je tvorené percentuálnym podielom záverečného testu, portfóliom odborných článkov a prezentáciou.",
+   "vahy": [
+    {
+     "co": "záverečný test",
+     "percent": 30
+    },
+    {
+     "co": "portfólio odborných článkov",
+     "percent": 30
+    },
+    {
+     "co": "prezentácia",
+     "percent": 40
+    }
+   ],
+   "stupnica": [
+    {
+     "znamka": "A",
+     "rozsah": "93 – 100 bodov"
+    },
+    {
+     "znamka": "B",
+     "rozsah": "85 – 92 bodov"
+    },
+    {
+     "znamka": "C",
+     "rozsah": "77 – 84 bodov"
+    },
+    {
+     "znamka": "D",
+     "rozsah": "69 – 76 bodov"
+    },
+    {
+     "znamka": "E",
+     "rozsah": "61 – 68 bodov"
+    },
+    {
+     "znamka": "FX",
+     "rozsah": "menej ako 61 bodov"
+    }
+   ]
+  },
+  {
+   "kod": "2ITS004",
+   "nazov": "telovýchovné sústredenie 4",
+   "skratka": "TS 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 1,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 1,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na telovýchovnom sústredení\n- zvládnutie obsahovej náplne telovýchovných sústredení",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na telovýchovnom sústredení",
+     "percent": 30
+    },
+    {
+     "co": "zvládnutie obsahovej náplne telovýchovných sústredení",
+     "percent": 70
+    }
+   ]
+  },
+  {
+   "kod": "2ITV004",
+   "nazov": "telesná výchova 4",
+   "skratka": "TV 4",
+   "typ": "výberový",
+   "ukoncenie": "Hodnotenie",
+   "kredity": 2,
+   "rocnik": 2,
+   "semester": "letný",
+   "hodiny": {
+    "P": 0,
+    "C": 2,
+    "L": 0
+   },
+   "url": "https://www.fstroj.uniza.sk/images/pdf/akreditacia/informacne-listy-PMSS-Ing.pdf",
+   "zmenene": "2022-01-18",
+   "priebezne": "- aktívna účasť na cvičeniach TV\n- úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+   "zaverecne": "klasifikácia",
+   "vahy": [
+    {
+     "co": "aktívna účasť na cvičeniach TV",
+     "percent": 30
+    },
+    {
+     "co": "úroveň zvládnutia základných pohybových zručností a taktiky hry v danom športe",
+     "percent": 70
+    }
+   ]
+  }
+ ]
+}
