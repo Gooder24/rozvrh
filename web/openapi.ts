@@ -14,6 +14,8 @@ export const openapi = {
   },
   servers: [{ url: ADRESA }],
   paths: {
+    "/api/v1/programs": { get: { summary: "Študijné programy vysokých škôl (beta)", parameters: [{ name: "q", in: "query", schema: { type: "string", maxLength: 100 }, description: "Slová zo školy, fakulty, programu alebo stupňa" }], responses: { 200: ok("{ pocet, programy[] }"), 400: chyba, 429: limit } } },
+    "/api/v1/programs/{id}": { get: { summary: "Predmety programu z informačných listov: kredity, hodiny, kto učí, priebežné a záverečné hodnotenie, stupnica, odkaz na zdroj", parameters: [{ name: "id", in: "path", required: true, description: "id programu z /api/v1/programs", schema: { type: "string", pattern: "^[a-z0-9-]{1,100}$" } }], responses: { 200: ok("Program a jeho predmety"), 404: chyba, 429: limit } } },
     "/api/v1/schools": { get: {
       summary: "Hľadanie škôl", parameters: [
         { name: "q", in: "query", schema: { type: "string", maxLength: 100 }, description: "Slová z názvu, obce alebo okresu" },
@@ -25,6 +27,7 @@ export const openapi = {
       ], responses: { 200: ok("{ pocet, vytvorene, skoly[] }"), 400: chyba, 429: limit } } },
     "/api/v1/schools/{id}": { get: { summary: "Celý záznam školy vrátane rozvrhov tried", parameters: [id], responses: { 200: ok("Škola"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/zvonenie": { get: { summary: "Zvonenie školy", parameters: [id], responses: { 200: ok("Zvonenie a jeho zdroj"), 404: chyba, 429: limit } } },
+    "/api/v1/schools/{id}/znamkovanie": { get: { summary: "Ako škola známkuje: stupnica zo zverejneného klasifikačného poriadku, školský rok dokumentu a odkaz; aktualne=false je neoverený starší poriadok", parameters: [id], responses: { 200: ok("{ id, nazov, miesto, znamkovanie | null }"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/triedy": { get: { summary: "Zoznam tried s verejným rozvrhom", parameters: [id], responses: { 200: ok("Triedy"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/triedy/{trieda}/rozvrh": { get: {
       summary: "Týždenný rozvrh triedy", parameters: [id, { name: "trieda", in: "path", required: true, schema: { type: "string", maxLength: 50 }, description: "Názov triedy, napr. I.A" }],

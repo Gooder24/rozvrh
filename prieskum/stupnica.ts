@@ -1,0 +1,174 @@
+// Čítanie klasifikačných poriadkov: stupnica známok (percentá alebo body), slovné hodnotenie a rok dokumentu z textu.
+// Radšej nič ako zlé: stupnica platí, len keď má známky 1 až 5 za sebou, rozsahy na seba nadväzujú a pokrývajú všetko
+// od najvyššej hodnoty po nulu. Čokoľvek iné (chýbajúca známka, preklep v rozsahu, dvojznačný riadok) sa zahodí.
+import type { Stupnica } from "../web/typy";
+
+const bez = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const cislo = (s: string) => Number(s.replace(",", "."));
+
+const SLOVA: [RegExp, number][] = [[/(?<![a-z])nedostatocn/, 5], [/(?<![a-z])dostatocn/, 4], [/(?<![a-z])dobr[yaeo]/, 3], [/(?<![a-z])chvalitebn/, 2], [/(?<![a-z])vyborn/, 1]];
+const C = String.raw`(\d{1,3}(?:[.,]\d{1,2})?)`;
+const POMLCKA = String.raw`\s*(?:-|–|—|−|a[žz]|do)\s*`;
+const ROZSAH = new RegExp(String.raw`(?<![\d.,/])(?:od\s+)?${C}\s*(%|bod\p{L}*|b\.)?${POMLCKA}${C}\s*(%|bod\p{L}*|b\.)?(?![\d/])`, "giu");
+const MENEJ = new RegExp(String.raw`(?:menej\s+(?:ako|ne[žz])|pod|do|<)\s*${C}\s*(%|bod\p{L}*|b\.)|${C}\s*(%|bod\p{L}*|b\.)\s+a\s+menej`, "giu");
+
+type Rozsah = { od: number; do: number; jednotka: "%" | "body" | null; menej: boolean; i: number; dlzka: number };
+const jednotka = (s: string | undefined) => (!s ? null : s === "%" ? "%" as const : "body" as const);
+
+function rozsahy(povodny: string): Rozsah[] {
+  // Písmo v PDF občas vráti „áko“ namiesto „ako“; bez diakritiky sú pozície rovnaké.
+  const riadok = bez(povodny).length === povodny.length ? bez(povodny) : povodny;
+  const out: Rozsah[] = [];
+  for (const m of riadok.matchAll(ROZSAH)) {
+    const a = cislo(m[1]!), b = cislo(m[3]!);
+    out.push({ od: Math.min(a, b), do: Math.max(a, b), jednotka: jednotka(m[4] ?? m[2]), menej: false, i: m.index, dlzka: m[0].length });
+  }
+  for (const m of riadok.matchAll(MENEJ)) {
+    if (out.some((r) => m.index < r.i + r.dlzka && r.i < m.index + m[0].length)) continue;
+    const a = cislo(m[1] ?? m[3]!);
+    out.push({ od: 0, do: a, jednotka: jednotka(m[2] ?? m[4]), menej: !/a\s+menej|^do/i.test(m[0]), i: m.index, dlzka: m[0].length });
+  }
+  return out.sort((a, b) => a.i - b.i);
+}
+
+/** Známka zo zvyšku riadka bez rozsahu: slovo (výborný) alebo samostatná číslica 1–5; nejasný riadok = null. */
+function znamka(zvysok: string): number | null {
+  const t = bez(zvysok);
+  const slova = [...new Set(SLOVA.filter(([r]) => r.test(t)).map(([, n]) => n))];
+  const cisla = [...new Set([...t.matchAll(/(?<![\d.,%/-])([1-5])(?![\d%/]|[.,]\d)/g)].map((m) => Number(m[1])))];
+  if (slova.length > 1) return null;
+  if (slova.length === 1) return !cisla.length || cisla.includes(slova[0]!) ? slova[0]! : null;
+  return cisla.length === 1 ? cisla[0]! : null;
+}
+
+type Riadok = { znamka: number; r: Rozsah; riadok: number };
+
+/** Päť riadkov so známkami 1–5 je platná stupnica: rozsahy klesajú, nadväzujú a končia nulou. */
+function over(z: Riadok[], text: string): Stupnica | null {
+  if (z.length !== 5 || z.some((x, i) => x.znamka !== i + 1)) return null;
+  const j = new Set(z.map((x) => x.r.jednotka).filter(Boolean));
+  if (j.size > 1) return null;
+  const max = z[0]!.r.do;
+  const jedn = [...j][0] ?? (max === 100 && /%|percent/i.test(text) ? "%" : /bod/i.test(text) ? "body" : null);
+  if (!jedn || (jedn === "%" && max !== 100) || max < 10) return null;
+  const riadky = z.map((x) => ({ znamka: x.znamka, od: x.r.od, do: x.r.do, ...(x.r.menej ? { menejAko: true as const } : {}) }));
+  for (let i = 1; i < 5; i++) {
+    const vyssia = riadky[i - 1]!, t = riadky[i]!;
+    // „menej ako 30 %“ po „50 – 30 %“: horná hranica je presne spodok vyššej známky.
+    if (t.od >= t.do && !(i === 4 && t.do === 0)) return null;
+    const medzera = vyssia.od - t.do;
+    if (medzera < 0 || medzera > 1) return null;
+  }
+  if (riadky[4]!.od > 1) return null;
+  riadky[4]!.od = 0;
+  if (riadky[0]!.od >= riadky[0]!.do) return null;
+  return { jednotka: jedn, max, riadky };
+}
+
+/** Všetky platné stupnice v texte, v poradí výskytu, s číslom riadka, kde začínajú (na popis z nadpisu). */
+function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
+  const riadky = text.split(/\r?\n/);
+  const out: { stupnica: Stupnica; riadok: number }[] = [];
+  // a) Známka na riadok („90 – 100 %   výborný (1)“).
+  const kandidati: Riadok[] = [];
+  const neciste = new Set<number>();
+  riadky.forEach((l, i) => {
+    const r = rozsahy(l);
+    if (r.length !== 1) { if (r.length > 1) neciste.add(i); return; }
+    const z = znamka(`${l.slice(0, r[0]!.i)} ; ${l.slice(r[0]!.i + r[0]!.dlzka)}`);
+    if (z) kandidati.push({ znamka: z, r: r[0]!, riadok: i });
+  });
+  for (let i = 0; i + 5 <= kandidati.length; i++) {
+    const z = kandidati.slice(i, i + 5);
+    const [a, b] = [z[0]!.riadok, z[4]!.riadok];
+    if (b - a > 14 || [...neciste].some((n) => n > a && n < b)) continue;
+    // Stupnica zoradená od 5 po 1 je tá istá stupnica.
+    const zoradene = z[0]!.znamka === 5 ? [...z].reverse() : z;
+    const s = over(zoradene, riadky.slice(Math.max(0, a - 4), b + 2).join("\n"));
+    if (s) { out.push({ stupnica: s, riadok: a }); i += 4; }
+  }
+  // b) Tabuľka naležato: riadok so známkami 1 2 3 4 5 a do troch riadkov pod ním (alebo nad ním) päť rozsahov.
+  riadky.forEach((l, i) => {
+    const r = rozsahy(l);
+    if (r.length !== 5) return;
+    for (const k of [i - 1, i - 2, i - 3, i + 1, i + 2]) {
+      const h = riadky[k];
+      if (!h || rozsahy(h).length) continue;
+      const t = bez(h);
+      const cisla = [...t.matchAll(/(?<![\d.,%/])([1-5])(?![\d%/]|[.,]\d)/g)].map((m) => Number(m[1]));
+      const slova = [...t.matchAll(/(nedostatocn|dostatocn|dobr[yaeo]|chvalitebn|vyborn)/g)].map((m) => SLOVA.find(([x]) => x.test(m[1]!))![1]);
+      const zn = cisla.length === 5 ? cisla : slova.length === 5 ? slova : null;
+      if (!zn) continue;
+      const s = over(zn.map((n, x) => ({ znamka: n, r: r[x]!, riadok: i })), riadky.slice(Math.max(0, i - 6), i + 4).join("\n"));
+      if (s) { out.push({ stupnica: s, riadok: Math.min(i, k) }); return; }
+    }
+  });
+  return out.sort((a, b) => a.riadok - b.riadok);
+}
+
+/** Predmety a druhy prác, ktoré v nadpise nad stupnicou povedia, na čo je. */
+const POPISY: [RegExp, string][] = [
+  [/slovensk\S* jazyk|(?<![a-z])sjl(?![a-z])/, "slovenský jazyk"], [/cudz\S* jazy|anglick\S* jazy|nemeck\S* jazy/, "cudzie jazyky"], [/matemati/, "matematika"],
+  [/informatik/, "informatika"], [/fyzik/, "fyzika"], [/chemi/, "chémia"], [/biologi/, "biológia"], [/dejepis/, "dejepis"], [/geografi/, "geografia"],
+  [/prirodoved/, "prírodoveda"], [/vlastived/, "vlastiveda"], [/obcianska nauka/, "občianska náuka"], [/telesn\S* a sport/, "telesná a športová výchova"],
+  [/hudobn\S* vychov/, "hudobná výchova"], [/vytvarn\S* vychov/, "výtvarná výchova"], [/ekonomik/, "ekonomika"], [/uctovnictv/, "účtovníctvo"], [/odborn\S* predmet/, "odborné predmety"],
+  [/diktat/, "diktáty"], [/pravopisn/, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast|vyuc)/, "praktická časť"],
+];
+function popis(riadky: string[], i: number): string | null {
+  // Len blízky nadpis: najbližších päť neprázdnych riadkov nad stupnicou, nie dlhá veta.
+  const nad = riadky.slice(0, i).filter((l) => l.trim()).slice(-5).filter((l) => l.trim().length < 140).map(bez).join(" \n ");
+  const najdene = POPISY.filter(([r]) => r.test(nad)).map(([, p]) => p);
+  return najdene.length ? najdene.slice(0, 4).join(", ") : null;
+}
+
+const kluc = (s: Stupnica) => `${s.jednotka}|${s.max}|${s.riadky.map((r) => `${r.od}-${r.do}`).join(",")}`;
+
+/** Rôzne stupnice dokumentu, najčastejšia prvá; „pre“ hovorí, pri akých predmetoch ich dokument uvádza. */
+export function stupniceZTextu(text: string): Stupnica[] {
+  const riadky = text.split(/\r?\n/);
+  const podla = new Map<string, { s: Stupnica; popisy: (string | null)[] }>();
+  for (const { stupnica, riadok } of najdi(text)) {
+    const k = kluc(stupnica);
+    if (!podla.has(k)) podla.set(k, { s: stupnica, popisy: [] });
+    podla.get(k)!.popisy.push(popis(riadky, riadok));
+  }
+  return [...podla.values()].sort((a, b) => b.popisy.length - a.popisy.length).map(({ s, popisy }) => {
+    const pre = popisy.some((p) => !p) ? [] : [...new Set(popisy.flatMap((p) => p!.split(", ")))];
+    return pre.length ? { ...s, pre: pre.slice(0, 8) } : s;
+  });
+}
+
+/** Veta z dokumentu o tom, v ktorých ročníkoch sa hodnotí slovne (doslovná citácia), alebo null. */
+export function slovneZTextu(text: string): string | null {
+  const vety = text.replace(/-\n\s*/g, "").replace(/\s+/g, " ").split(/(?<=[a-zľščťžýáíéúäôňďŕĺ)]{2}[.;])\s+(?=\p{Lu}|\d|[a-z]\))/u);
+  for (const v of vety) {
+    const t = bez(v);
+    // Kus tabuľky, nadpisu alebo text s pokazenou diakritikou („šlovneho hodnoteniá“) sa necituje.
+    const veta = v.trim().replace(/^(?:\d{1,3}\s+)?(?:[-•–]|\(?[\da-z]{1,3}[.)])\s*/, "");
+    if (veta.length < 30 || veta.length > 260 || !/rocnik/.test(t) || !/^\p{Lu}\p{L}*\s/u.test(veta) || !/[.;]$/.test(veta)) continue;
+    if (/[\uE000-\uF8FF]|(?<!\p{L})(?:áko|žiák|žiáci|ná|šlov\p{L}*|\p{L}+niá)(?!\p{L})|(\S{4,}) \1 \1|(?<!\p{L})(?:Článok|Predmet:)/iu.test(veta)) continue;
+    if (!/(?<![a-z])(?:sa|su|je|prebieha|hodnotime|klasifikujeme|hodnoti)(?![a-z])/.test(t)) continue;
+    if (!/(hodnot|klasifik)\S*(?: \S+){0,4} (?:len |iba |vylucne )?slovne|slovn\S+ hodnoten/.test(t)) continue;
+    // Podmienečné a všeobecné vety („môže“, „ak“, „zákonný zástupca požiada“) o škole nič nehovoria.
+    if (/(?<![a-z])(?:alebo|moze|mozu|mozno|ak|pripade|poziada|ziadost|rozhodne|rozhodnut|znevyhodnen|specialn|vyvinov|postihnut)/.test(t)) continue;
+    return veta;
+  }
+  return null;
+}
+
+const MESIACE = ["januar", "februar", "marc", "april", "maj", "jun", "jul", "august", "septemb", "oktob", "novemb", "decemb"];
+/** Začiatok školského roka, z ktorého dokument je (2026 = 2026/2027), a deň, od ktorého platí. Budúce roky sa neberú. */
+export function rokDokumentu(text: string, terajsi: number): { rok: number; od: string | null } | null {
+  const t = bez(text).replace(/\s+/g, " ");
+  const roky = [...t.matchAll(/(?<!\d)(20[12]\d)\s*[/–-]\s*(?:20)?([12]\d)(?!\d)/g)].filter((m) => Number(m[2]) === (Number(m[1]) + 1) % 100).map((m) => Number(m[1]));
+  const datumy: string[] = [];
+  for (const m of t.matchAll(/(?:platnost|ucinnost|plati|platny|platna|platne|ucinny|nadobuda|vstupuje)[^.]{0,80}?(?<!\d)(\d{1,2})\s?\.\s?(\d{1,2}|[a-z]{3,10})\.?\s?(20[12]\d)/g)) {
+    const mes = /^\d/.test(m[2]!) ? Number(m[2]) : MESIACE.findIndex((x) => m[2]!.startsWith(x)) + 1;
+    if (mes >= 1 && mes <= 12 && Number(m[1]) >= 1 && Number(m[1]) <= 31) datumy.push(`${m[3]}-${String(mes).padStart(2, "0")}-${m[1]!.padStart(2, "0")}`);
+  }
+  // Školský rok dátumu: od augusta nový.
+  const zDatumu = (d: string) => Number(d.slice(0, 4)) - (Number(d.slice(5, 7)) >= 8 ? 0 : 1);
+  const od = datumy.filter((d) => zDatumu(d) <= terajsi).sort().at(-1) ?? null;
+  const rok = Math.max(...roky.filter((r) => r <= terajsi), od ? zDatumu(od) : 0);
+  return rok >= 2010 ? { rok, od: od && zDatumu(od) === rok ? od : null } : null;
+}

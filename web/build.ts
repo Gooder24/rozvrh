@@ -3,12 +3,13 @@
 import { cp, mkdir, rm } from "node:fs/promises";
 import { kratko, nacitajSkolyAKontext, slug, type Skola } from "./data";
 import { historiaSkoly } from "./historia";
-import { ADRESA, type Hlava, type Pocty, type Render, type VsProgram } from "./stranky";
+import { ADRESA, type Hlava, type Pocty, type Render } from "./stranky";
 import * as ui from "./ui/render";
 import { vObci } from "./obce";
 import { predmetySkoly, slovnik } from "./predmety";
 import { openapi } from "./openapi";
 import { meno } from "./sukromie";
+import { nacitajProgramy } from "./vs";
 import { textyHladania } from "../site/src/texty";
 
 const render: Render = ui;
@@ -198,9 +199,10 @@ await stranka("/", render.domov, {
 await stranka("/api/", render.api, { hlava: hlava("API a MCP: rozvrhy a zvonenie slovenských škôl", "Otvorené API bez kľúča a MCP server so zvonením a rozvrhmi tried základných a stredných škôl na Slovensku.", "/api/") });
 await stranka("/o-projekte/", render.oProjekte, { hlava: hlava("O projekte: odkiaľ sú údaje o rozvrhoch škôl", "Ako zbierame zvonenie a rozvrhy škôl, ako často sa obnovujú a ako školu z prehľadu vyradiť.", "/o-projekte/"), vytvorene, celkom });
 // Vysoké školy (beta): študijné programy z data/vs/*.json, plánovač rozvrhu je v klientovi.
-const programy: VsProgram[] = [];
-for (const f of [...new Bun.Glob("data/vs/*.json").scanSync()].sort()) programy.push((await Bun.file(f).json()) as VsProgram);
+const programy = await nacitajProgramy();
 await mkdir(`${VON}/data/vs`, { recursive: true });
+// Malý index programov pre API, MCP a zoznam (bez predmetov).
+await zapis("/data/vs/programy.json", JSON.stringify(programy.map(({ predmety, ...p }) => ({ ...p, pocetPredmetov: predmety.length, cesta: `/vysoke-skoly/${p.id}/` }))));
 const omrVs = [{ nazov: "Slovensko", cesta: "/" }, { nazov: "Vysoké školy (beta)", cesta: "/vysoke-skoly/" }];
 for (const p of programy) {
   await Bun.write(`${VON}/data/vs/${p.id}.json`, JSON.stringify(p));
@@ -242,14 +244,16 @@ await zapis("/llms.txt", `# Rozvrhy škôl (rozvrh.dvoriste.xyz)
 > zo zoznamu škôl CVTI SR a z verejných rozvrhov škôl. Obnovuje sa každé dva týždne; posledné zostavenie ${vytvorene.slice(0, 10)}.
 > Bell times and class timetables of Slovak primary and secondary schools. Open JSON API without a key, and an MCP server.
 
-Mená učiteľov a žiakov tu nie sú. Časy sú v miestnom čase (Europe/Bratislava).
+Mená učiteľov a žiakov základných a stredných škôl tu nie sú. Pri predmetoch vysokých škôl je vyučujúci tak, ako ho uvádza oficiálny informačný list. Časy sú v miestnom čase (Europe/Bratislava).
 
 ## Pre agentov
 
-- [MCP server](${ADRESA}/mcp): Streamable HTTP (POST). Nástroje: hladaj_skoly, zvonenie, rozvrh_triedy, porovnaj_skoly.
+- [MCP server](${ADRESA}/mcp): Streamable HTTP (POST). Nástroje: hladaj_skoly, zvonenie, znamkovanie, rozvrh_triedy, porovnaj_skoly, vs_programy, vs_predmety.
 - [OpenAPI](${ADRESA}/openapi.json): popis JSON API, bez kľúča, CORS povolený, najviac 60 požiadaviek za minútu z jednej IP.
 - Hľadanie školy: ${ADRESA}/api/v1/schools?q=<názov alebo obec>&stupen=SŠ|ZŠ&kraj=<kraj>
 - Zvonenie školy: ${ADRESA}/api/v1/schools/<id>/zvonenie (id z hľadania)
+- Známkovanie školy (stupnica, školský rok poriadku, odkaz): ${ADRESA}/api/v1/schools/<id>/znamkovanie
+- Vysoké školy: programy ${ADRESA}/api/v1/programs?q=<slová>, predmety programu ${ADRESA}/api/v1/programs/<id> (kto učí, ako predmet prebieha, stupnica, zdroj)
 - Triedy a rozvrh triedy: ${ADRESA}/api/v1/schools/<id>/triedy, ${ADRESA}/api/v1/schools/<id>/triedy/<trieda>/rozvrh
 
 ## Stránky

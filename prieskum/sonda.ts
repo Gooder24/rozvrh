@@ -19,6 +19,10 @@ type Row = Record<string, unknown>;
 // Ručné párovanie škôl, ktoré automaticky nejdú: data/rucne.json { eduid: { sub, poznamka } }.
 const RUCNE = (await Bun.file("data/rucne.json").json()) as Record<string, { sub: string; poznamka: string }>;
 export const UA = "rozvrh-prieskum/1.0 (+https://rozvrh.dvoriste.xyz/o-projekte/)";
+// Zber dokumentov (znamkovanie.ts, vs.ts) sa hlási všeobecným menom.
+let ua = UA;
+export const nastavUA = (x: string) => { ua = x; };
+export const UA_DOKUMENTY = "Mozilla/5.0 (compatible; skolske-dokumenty/1.0)";
 const PAUZA_MS = 1000;
 const IGNOROVANE_SUB = new Set(["www", "portal", "help", "login1", "cloud", "m", "api", "static", "help2"]);
 // robots.txt EduPage: tieto cesty nevoláme nikdy.
@@ -119,7 +123,7 @@ async function povoleneRobots(url: string) {
     if (!(await verejnaUrl(`${u.origin}/robots.txt`))) return [];
     await slot();
     // Bez presmerovaní: cieľ presmerovania by obišiel kontrolu verejnej adresy. Presmerovaný robots.txt = žiadne pravidlá.
-    const r = await fetch(`${u.origin}/robots.txt`, { headers: { "user-agent": UA }, redirect: "manual", signal: AbortSignal.timeout(10_000) }).catch(() => null);
+    const r = await fetch(`${u.origin}/robots.txt`, { headers: { "user-agent": ua }, redirect: "manual", signal: AbortSignal.timeout(10_000) }).catch(() => null);
     const data = r?.ok ? await citaj(r, 500_000) : null;
     const zakazy: string[] = [];
     let nas = false;
@@ -171,7 +175,7 @@ export async function stiahni(url: string, init: RequestInit = {}) {
     try {
       const res = await fetch(ciel, {
         ...metoda, redirect: "manual", signal: AbortSignal.timeout(20_000),
-        headers: { "user-agent": UA, ...(metoda.headers ?? {}) },
+        headers: { "user-agent": ua, ...(metoda.headers ?? {}) },
       });
       const kam = res.headers.get("location");
       if (res.status >= 300 && res.status < 400 && kam) {
@@ -221,9 +225,9 @@ async function textDocx(data: Uint8Array) {
   return xml.replace(/<\/w:p>/g, "\n").replace(/<[^>]+>/g, "");
 }
 
-const bezDiakritiky = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+export const bezDiakritiky = (s: string) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
-function zhodaAdresy(html: string, s: Skola) {
+export function zhodaAdresy(html: string, s: Skola) {
   const h = bezDiakritiky(html).replace(/\s+/g, " ");
   const ulicaSlovo = bezDiakritiky(s.ulica).replace(/[0-9/].*$/, "").trim().split(" ").filter((w) => w.length > 3).at(-1);
   const psc = s.psc.replace(/\s/g, "");
@@ -254,7 +258,7 @@ export function zvonenieZWidgetu(html: string): Hodina[] {
 }
 
 const ENTITY: Record<string, string> = { nbsp: " ", ndash: "–", mdash: "—", minus: "-", amp: "&", hellip: "…" };
-const dekoduj = (s: string) => s
+export const dekoduj = (s: string) => s
   .replace(/&#x([0-9a-f]+);/gi, (_, h: string) => String.fromCodePoint(parseInt(h, 16)))
   .replace(/&#(\d+);/g, (_, d: string) => String.fromCodePoint(Number(d)))
   .replace(/&([A-Za-z])(acute|caron|uml|circ|grave|ring);/g, (_, p: string, z: string) =>
@@ -312,7 +316,7 @@ function odkazyNaZvonenie(html: string, base: string) {
 
 const CUDZIE = /facebook|instagram|youtube|youtu\.be|twitter|x\.com|tiktok|linkedin|google|gstatic|edupage|asc\.sk|minedu|gov\.sk|iedu\.sk|cvtisr|eu\/|europa\.eu|zsk\.sk|vucbb|bbsk|kosickykraj|po-kraj|tsk\.sk|trnava-vuc|unsk|region-bsk|bratislavskykraj|wikipedia|microsoft|office|apple|schema\.org|w3\.org|cloudflare|jquery|fonts\.|maps\.|mapy\.|teams|zoom|erasmus|etwinning|sk-nic|osobnyudaj|gdpr|dpo\.|ochranaudajov/i;
 // Najčastejšia externá doména v odkazoch titulky EduPage, ktorá nie je sociálna sieť ani úrad.
-function vlastnyWeb(html: string) {
+export function vlastnyWeb(html: string) {
   const pocty = new Map<string, number>();
   for (const m of html.matchAll(/href="(https?:\/\/[^"\/]+)[^"]*"/gi)) {
     const origin = m[1]!.toLowerCase();

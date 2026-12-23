@@ -12,3 +12,12 @@ Stav a posledný beh: `systemctl --user list-timers rozvrh-obnova.timer`, `journ
 Keď poistka nenahradí dáta, zapíše riadok do inboxu na asuse a beh skončí s chybou.
 Beh, ktorý dáta nenahradil, sa zopakuje už o týždeň (aj v nepárnom týždni). Výpadok zoznamu škôl CVTI dáta nezahodí:
 ostane doterajší register, rozvrhy a zvonenia sa nahradia a problém sa ohlási. Len zoznamy CVTI: `bun prieskum/cvti.ts` (`--skus` nič nezapíše).
+
+# Časovač známkovania (asus)
+
+Raz za školský rok v októbri prečíta klasifikačné poriadky škôl (`prieskum/znamkovanie.ts`) do `data/znamkovanie.json`:
+
+    systemctl --user link ~/projects/rozvrh/systemd/rozvrh-znamkovanie.service
+    systemctl --user enable --now ~/projects/rozvrh/systemd/rozvrh-znamkovanie.timer
+
+Beh hneď (len 7:00–21:00): `systemctl --user start --no-block rozvrh-znamkovanie.service`, stav: `journalctl --user -u rozvrh-znamkovanie`.

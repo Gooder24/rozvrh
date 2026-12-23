@@ -8,5 +8,12 @@ Zvonenie a rozvrhy hodín základných a stredných škôl na Slovensku: https:/
 - `web/`: zostavenie statického webu a dát, filter mien (`web/sukromie.ts`).
 - `site/`: Cloudflare Worker s API a MCP.
 
+Známkovanie (`prieskum/znamkovanie.ts`) je z klasifikačných poriadkov, ktoré školy zverejnili. Stupnica sa ukáže, len keď sa
+dá prečítať celá; dokument, z ktorého nevyplýva, že platí tento školský rok, je označený ako neoverený.
+
+Vysoké školy (`prieskum/vs.ts`, beta) sú z verejných informačných listov predmetov. Mená vyučujúcich sú mimo gitu
+v `data/vs/ucia/`, aby sa dali naozaj odstrániť. Vyradenie osoby: `bun web/vs.ts "Meno Priezvisko"` vypíše odtlačok, ten patrí
+do `data/vs/vyradeni.json` ako `{"<odtlačok>": "<dátum žiadosti>"}`; po nasadení meno zmizne z webu aj z API.
+
 Chyba pri škole, meno v údajoch alebo škola, ktorá si neželá byť v prehľade:
 [napíšte issue](https://github.com/Gooder24/rozvrh/issues). Vyradené školy sú v `data/vyradene.json`.

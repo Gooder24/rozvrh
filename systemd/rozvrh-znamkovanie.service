@@ -1,0 +1,12 @@
+# Zber klasifikačných poriadkov škôl (prieskum/znamkovanie.ts). Inštalácia a odinštalácia: systemd/README.md.
+[Unit]
+Description=Známkovanie škôl z klasifikačných poriadkov
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/projects/rozvrh
+ExecStart=/usr/local/bin/reboot-when-idle hold %h/.local/share/vite-plus/bin/bun prieskum/znamkovanie.ts
+Nice=10
+MemoryMax=2G
+TimeoutStartSec=15h

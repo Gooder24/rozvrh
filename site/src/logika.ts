@@ -1,5 +1,5 @@
 // Spoločná logika API a MCP: údaje sa čítajú zo statických súborov webu (/data/…) cez väzbu ASSETS.
-import type { Skola, SkolaKratko, Stav, Stupen } from "../../web/typy";
+import type { Skola, SkolaKratko, Stav, Stupen, VsKratko, VsProgram } from "../../web/typy";
 import { bezDiakritiky, textyHladania, type TextyHladania } from "./texty";
 
 export type Env = {
@@ -80,6 +80,8 @@ export const zvonenie = (s: Skola) => ({
   skontrolovane: s.skontrolovane,
 });
 
+export const znamkovanie = (s: Skola) => ({ id: s.id, nazov: s.nazov, miesto: s.miesto, znamkovanie: s.znamkovanie ?? null });
+
 export function rozvrhTriedy(s: Skola, trieda: string) {
   const t = s.triedy.find((x) => x.nazov === trieda) ?? s.triedy.find((x) => bezDiakritiky(x.nazov).replace(/[\s.]/g, "") === bezDiakritiky(trieda).replace(/[\s.]/g, ""));
   if (!t) return null;
@@ -101,3 +103,18 @@ export const porovnanie = (z: Skola[]) => z.map((s) => ({
   }),
   triedy: s.rozvrh?.triedy ?? null, dvojhodiny: s.rozvrh?.dvojhodiny ?? null,
 }));
+
+/** Študijné programy vysokých škôl; `q` sú slová zo školy, fakulty, programu alebo stupňa. */
+export async function hladajProgramy(env: Env, q?: string, limit = 50) {
+  const vsetky = (await nacitaj<VsKratko[]>(env, "/data/vs/programy.json")) ?? [];
+  const slova = q ? bezDiakritiky(q).split(/\s+/).filter(Boolean) : [];
+  const z = vsetky.filter((p) => { const t = bezDiakritiky(`${p.skola} ${p.skratkaSkoly} ${p.fakulta} ${p.program} ${p.stupen}`); return slova.every((w) => t.includes(w)); });
+  return { pocet: z.length, programy: z.slice(0, limit) };
+}
+export const program = (env: Env, id: string) => (ID.test(id) && id !== "programy" ? nacitaj<VsProgram>(env, `/data/vs/${id.toLowerCase()}.json`) : Promise.resolve(null));
+/** Predmety programu bez dlhých textov; jeden predmet (kód) celý. */
+export const predmetyProgramu = (p: VsProgram, kod?: string) => {
+  const { predmety, ...o } = p;
+  if (kod) { const x = predmety.find((y) => y.kod.toLowerCase() === kod.toLowerCase()); return x ? { program: o, predmet: x } : null; }
+  return { program: o, predmety: predmety.map(({ priebezne: _p, zaverecne: _z, vahy: _v, stupnica: _s, ...x }) => x) };
+};

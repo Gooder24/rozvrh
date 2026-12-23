@@ -1,0 +1,11 @@
+# Raz za školský rok, v októbri (vtedy už školy majú nový poriadok zverejnený). Zber skončí o 21:00 a ďalší deň
+# pokračuje tam, kde prestal; keď je hotový, ďalšie dni skončia hneď. Web dostane výsledky pri najbližšej obnove.
+[Unit]
+Description=Známkovanie škôl raz za školský rok v októbri
+
+[Timer]
+OnCalendar=*-10-05..12 08:00:00
+Persistent=false
+
+[Install]
+WantedBy=timers.target

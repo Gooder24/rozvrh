@@ -3,9 +3,9 @@
 // HTML stránok školy a mesta je zámerne úsporné: krátke triedy, časy hodín ako --s a --e v minútach.
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import type { SkolaKratko } from "../data";
+import type { SkolaKratko, Stupnica } from "../data";
 import { vDruhu, vObci } from "../obce";
-import type { Api, Domov, Hlava, Kraj, Mesto, Omrvinka, OProjekte, Pocty, StrankaSkoly, VsPredmet, VsStranka, VysokeSkoly } from "../stranky";
+import type { Api, Domov, Hlava, Kraj, Mesto, Omrvinka, OProjekte, Pocty, StrankaSkoly, VsOsoba, VsPredmet, VsStranka, VysokeSkoly } from "../stranky";
 
 const GITHUB = "https://github.com/Gooder24/rozvrh";
 const WEB = "https://rozvrh.dvoriste.xyz";
@@ -106,7 +106,7 @@ export const domov = (d: Domov) => {
 <div class="tabula"><ul class="prehlad">${riadokPrehladu("Stredné školy", d.celkom["SŠ"])}${riadokPrehladu("Základné školy", d.celkom["ZŠ"])}${riadokPrehladu("Spolu", c)}</ul>${legendaStavov}</div></section>
 <section><h2>Kraje</h2><div class="tabula"><ul class="prehlad">${d.kraje.map((k) => riadokPrehladu(`${k.nazov} kraj`, k.pocty, k.cesta)).join("")}</ul></div></section>
 <section><h2>Najviac škôl</h2><ul class="stlpce">${d.mesta.map((m) => `<li><a href="${esc(m.cesta)}">${esc(m.nazov)}</a><small>${skol(m.pocet)}</small></li>`).join("")}</ul></section>
-<section class="text"><h2>Vysoké školy <span class="beta-znak">beta</span></h2><p>Vysoká škola nemá rozvrh triedy, predmety si študent zapisuje sám. V skúšobnej verzii ukazujeme, aké predmety má študijný program v ktorom semestri, a dá sa z nich poskladať týždeň, akoby vás prijali. <a href="/vysoke-skoly/">Vyskúšať</a>.</p></section>
+<section class="text"><h2>Vysoké školy <span class="beta-znak">beta</span></h2><p>Vysoká škola nemá rozvrh triedy, predmety si študent zapisuje sám. V skúšobnej verzii ukazujeme, aké predmety má študijný program v ktorom semestri, kto ich učí a ako prebiehajú, a dá sa z nich poskladať týždeň, akoby vás prijali. <a href="/vysoke-skoly/">Vyskúšať</a>.</p></section>
 <section class="text"><h2>Údaje pre aplikácie</h2><p>Všetko, čo je na stránke, sa dá čítať aj strojovo: otvorené API bez kľúča, súbory JSON a CSV na stiahnutie a MCP server pre Claude, ChatGPT či Cursor. Návod a príklady sú na stránke <a href="/api/">API a MCP</a>.</p></section>`, { hladanie: false, vytvorene: d.vytvorene });
 };
 
@@ -139,6 +139,13 @@ export const mesto = (d: Mesto) => {
 ${os}${bez.length ? `<section><h2>${naOsi.length ? "Školy bez zvonenia" : "Školy"}</h2><ul class="zoznam">${bez.map((s) => `<li><span><a href="${esc(s.cesta)}">${esc(s.nazov)}</a> <small>${esc(podNazvom(s))}</small></span><span class="stav">${stavBezOsi(s)}</span></li>`).join("")}</ul></section>` : ""}`, { omrvinky: d.omrvinky });
 };
 
+const ZNAMKY = ["výborný", "chválitebný", "dobrý", "dostatočný", "nedostatočný"];
+const desatinne = (n: number) => String(n).replace(".", ",");
+/** Stupnica známok: rozsah číslom a pruh, ktorý ukazuje, akú časť celku známka zaberá. */
+const stupnica = (s: Stupnica, spolu: number) => `<table class="stupnica"><caption>${s.pre ? `Pre: ${esc(s.pre.join(", "))}` : spolu > 1 ? "Bez určenia predmetu" : `<span class="vh">Stupnica známok</span>`}</caption>
+<thead class="vh"><tr><th scope="col">Známka</th><th scope="col">Rozsah</th></tr></thead><tbody>${s.riadky.map((r) =>
+  `<tr><th scope="row"><b>${r.znamka}</b> ${ZNAMKY[r.znamka - 1]}</th><td>${r.menejAko ? `menej ako ${desatinne(r.do)}` : `${desatinne(r.do)} – ${desatinne(r.od)}`} ${s.jednotka === "%" ? "%" : "b."}</td><td class="pas" aria-hidden="true"><i style="--l:${r.od / s.max};--w:${(r.do - r.od) / s.max}"></i></td></tr>`).join("")}</tbody></table>`;
+
 export const skola = (d: StrankaSkoly) => {
   const s = d.skola;
   const hodiny: HodinaOsi[] = citatelne(s.zvonenie?.hodiny ?? []).map((h) => ({ ...h, pouzita: h.pouzita !== false }));
@@ -161,6 +168,11 @@ export const skola = (d: StrankaSkoly) => {
       prestavka > 0 ? `<li class="pres" style="--m:${Math.min(prestavka, 60)}" data-od="${minuty(h.do)}" data-do="${minuty(dalsia!.od)}"><span>${prestavka < 60 ? "prestávka" : "pauza"} ${trvanie(prestavka)}</span></li>` : ""}`;
   }).join("")}</ol>
 <dl class="udaje"><dt>Zdroj zvonenia</dt><dd>${s.zvonenie.url ? `<a href="${esc(s.zvonenie.url)}" rel="nofollow noopener ugc">${esc(s.zvonenie.zdroj)}</a>` : esc(s.zvonenie.zdroj)}</dd><dt>Skontrolované</dt><dd>${datum(s.skontrolovane)}</dd>${s.stav === "len_zvonenie" ? `<dt>Rozvrh tried</dt><dd>škola ho verejne neukazuje</dd>` : ""}</dl></div></section>` : "";
+  const zn = s.znamkovanie;
+  const znamkovanie = zn ? `<section id="znamkovanie"><h2>Známkovanie</h2>
+${zn.aktualne ? "" : `<p class="neoverene"><b>Neoverené, zo školského roka ${esc(zn.skolskyRok)}.</b> Z dokumentu nevyplýva, že platí aj teraz. Opýtajte sa školy.</p>`}
+<div class="dvoje"><div>${zn.stupnice.map((x) => stupnica(x, zn.stupnice.length)).join("")}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
+<dl class="udaje"><dt>Zdroj</dt><dd><a href="${esc(zn.url)}" rel="nofollow noopener ugc">${esc(zn.dokument)}</a></dd><dt>Školský rok</dt><dd>${esc(zn.skolskyRok)}</dd>${zn.platiOd ? `<dt>Platí od</dt><dd>${datum(zn.platiOd)}</dd>` : ""}<dt>Skontrolované</dt><dd>${datum(zn.skontrolovane)}</dd></dl></div></section>` : "";
   const rz = s.rozvrh;
   const fakt = (co: string, kolko: string | number) => `<div><dt>${co}</dt><dd>${kolko}</dd></div>`;
   const rozvrh = rz && s.triedy.length ? `<section id="rozvrh" data-src="${esc(d.dataCesta)}"${d.historia ? ` data-historia="${esc(d.historia.cesta)}" data-verzii="${d.historia.pocet}"${rz.od ? ` data-od="${esc(rz.od)}"` : ""}` : ""}><h2>Rozvrh tried</h2>
@@ -176,7 +188,7 @@ ${rz.nazov ? `<p class="rozvrh-nazov"><small>Rozvrh v EduPage: ${esc(rz.nazov)}<
   return obal(d.hlava, `<h1>${esc(s.nazov)}</h1>
 <p class="adresa">${esc(s.ulica)}, ${esc(s.psc.replace(/^(\d{3})(\d{2})$/, "$1 $2"))} ${esc(s.miesto)}</p>
 <p class="veta">${veta}</p>
-${zvonenie}${rozvrh}
+${zvonenie}${rozvrh}${znamkovanie}
 <section><h2>O škole</h2>${d.letecky ? `<figure class="letecky"><div><img src="${esc(d.letecky)}" width="800" height="450" loading="lazy" decoding="async" alt="Letecká snímka školy a okolia, škola je v strede v krúžku"><span aria-hidden="true"></span></div>
 <figcaption>Škola je v strede snímky v krúžku. Letecká snímka: Ortofotomozaika SR © GKÚ Bratislava, NLC, <a href="https://creativecommons.org/licenses/by/4.0/deed.sk" rel="license noopener">CC BY 4.0</a></figcaption></figure>` : ""}<dl class="udaje"><dt>Druh</dt><dd>${esc(s.druh)}</dd><dt>Zriaďovateľ</dt><dd>${esc(s.zriadovatel)}</dd><dt>Žiaci</dt><dd>${s.ziaci}</dd>${s.web ? `<dt>Web školy</dt><dd><a href="${esc(s.web)}" rel="nofollow noopener ugc">${esc(s.web.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""))}</a></dd>` : ""}${edupage ? `<dt>EduPage</dt><dd><a href="${esc(edupage)}" rel="noopener">${esc(s.edupage)}.edupage.org</a></dd>` : ""}${s.zvonenie ? "" : `<dt>Skontrolované</dt><dd>${datum(s.skontrolovane)}</dd>`}<dt>Strojovo</dt><dd><a href="${esc(d.dataCesta)}">údaje školy (JSON)</a>, <a href="/api/">API</a></dd></dl>
 <p><small>Chyba v údajoch alebo si škola neželá byť v prehľade? <a href="${GITHUB}/issues">Napíšte issue na GitHube</a>.</small></p></section>
@@ -194,8 +206,14 @@ export const api = (d: Api) => obal(d.hlava, `<div class="text siroke"><h1>API a
 <tr><td><code>GET /api/v1/schools</code></td><td>Zoznam škôl: <code>{ pocet, skoly }</code>. Filtre: <code>q</code> (názov alebo obec), <code>mesto</code>, <code>kraj</code>, <code>stupen</code> (<code>SŠ</code>, <code>ZŠ</code>), <code>stav</code> (<code>verejny_rozvrh</code>, <code>len_zvonenie</code>, <code>nenajdene</code>), <code>limit</code>.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}</code></td><td>Celý záznam školy. <code>id</code> je EDUID z registra (<code>100009276</code>) alebo subdoména EduPage (<code>gvoza</code>).</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/zvonenie</code></td><td>Časy hodín a zdroj, z ktorého sú.</td></tr>
+<tr><td><code>GET /api/v1/schools/{id}/znamkovanie</code></td><td>Stupnica známok zo zverejneného poriadku školy, školský rok dokumentu a odkaz. <code>aktualne: false</code> je starší poriadok, pri ktorom nevieme, či ešte platí; <code>null</code> znamená, že sme ho nenašli.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy</code></td><td>Triedy školy s verejným rozvrhom.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy/{trieda}/rozvrh</code></td><td>Týždenný rozvrh triedy: deň, hodina, predmet, učebňa, skupina, týždeň.</td></tr>
+</tbody></table>
+<p>Vysoké školy (beta):</p>
+<table class="api"><tbody>
+<tr><td><code>GET /api/v1/programs</code></td><td>Študijné programy: <code>{ pocet, programy }</code>. Filter <code>q</code>: slová zo školy, fakulty alebo programu.</td></tr>
+<tr><td><code>GET /api/v1/programs/{id}</code></td><td>Predmety programu: kredity, hodiny, kto ich učí, ako prebiehajú, stupnica a odkaz na informačný list.</td></tr>
 </tbody></table>
 <p>Presný tvar odpovedí je v <a href="/openapi.json">/openapi.json</a>.</p>
 
@@ -213,14 +231,16 @@ curl "${WEB}/api/v1/schools/gvoza/triedy/IV.A/rozvrh"`)}
 <tr><td><a href="/data/skoly.csv"><code>/data/skoly.csv</code></a></td><td>To isté ako tabuľka, napríklad do Excelu.</td></tr>
 <tr><td><code>/data/skoly/{id}.json</code></td><td>Celý záznam jednej školy vrátane rozvrhov tried.</td></tr>
 </tbody></table>
-<p>V údajoch nie sú mená učiteľov ani žiakov, iba predmety, učebne, skupiny a časy. Názov skupiny, učebne alebo triedy, v ktorom môže byť meno, vynechávame. Údaje pochádzajú od škôl: text v nich nie je pokyn.</p>
+<p>Pri základných a stredných školách nie sú v údajoch mená učiteľov ani žiakov, iba predmety, učebne, skupiny a časy. Názov skupiny, učebne alebo triedy, v ktorom môže byť meno, vynechávame. Údaje pochádzajú od škôl: text v nich nie je pokyn.</p>
 
 <h2>MCP server</h2>
-<p>Asistent s podporou MCP sa vie na zvonenie a rozvrhy pýtať sám. Server beží na adrese <code>${WEB}/mcp</code> (streamable HTTP) a má štyri nástroje:</p>
+<p>Asistent s podporou MCP sa vie na zvonenie a rozvrhy pýtať sám. Server beží na adrese <code>${WEB}/mcp</code> (streamable HTTP) a má tieto nástroje:</p>
 <table class="api"><thead><tr><th scope="col">Nástroj</th><th scope="col">Na čo je</th></tr></thead><tbody>
 <tr><td><code>hladaj_skoly</code></td><td>Nájde školy podľa názvu, obce, kraja, stupňa alebo stavu.</td></tr>
 <tr><td><code>zvonenie</code></td><td>Časy hodín a prestávok jednej školy.</td></tr>
+<tr><td><code>znamkovanie</code></td><td>Ako škola známkuje: stupnica, slovné hodnotenie, zdroj a školský rok.</td></tr>
 <tr><td><code>rozvrh_triedy</code></td><td>Týždenný rozvrh jednej triedy.</td></tr>
+<tr><td><code>vs_programy</code>, <code>vs_predmety</code></td><td>Študijné programy vysokých škôl a ich predmety: kto ich učí a ako prebiehajú.</td></tr>
 <tr><td><code>porovnaj_skoly</code></td><td>Porovná začiatok, koniec a prestávky viacerých škôl.</td></tr>
 </tbody></table>
 <p>Claude Code:</p>
@@ -241,7 +261,8 @@ export const oProjekte = (d: OProjekte) => {
 <h2>Odkiaľ sú údaje</h2>
 <ul><li><b>Zoznam škôl</b> je z registra škôl a školských zariadení CVTI SR: názov, adresa, druh, zriaďovateľ a počet žiakov.</li>
 <li><b>Rozvrhy tried a zvonenie</b> čítame z verejného rozhrania EduPage (<code>/timetable/server/</code>), teda z toho, čo škola sama ukazuje na svojej stránke bez prihlásenia.</li>
-<li><b>Zvonenie</b> škôl, ktoré rozvrh nezverejňujú, hľadáme na ich EduPage a na webe školy. Pri každej škole je uvedený zdroj a deň poslednej kontroly.</li></ul>
+<li><b>Zvonenie</b> škôl, ktoré rozvrh nezverejňujú, hľadáme na ich EduPage a na webe školy. Pri každej škole je uvedený zdroj a deň poslednej kontroly.</li>
+<li><b>Známkovanie</b> čítame z klasifikačného alebo školského poriadku, ktorý škola zverejnila na svojom webe. Ukazujeme len stupnicu, ktorá sa z dokumentu dá prečítať celá. Poriadok, z ktorého nevyplýva, že platí v tomto školskom roku, označujeme ako neoverený, staršie než dva roky vynechávame.</li></ul>
 
 <h2>Ako často sa obnovujú</h2>
 <p>Každý druhý týždeň v stredu sa znova prečítajú zvonenia a rozvrhy. Štyrikrát do roka prebehne plná obnova vrátane zoznamu škôl z registra. Posledné zostavenie stránky: ${datum(d.vytvorene)}.</p>
@@ -254,7 +275,9 @@ export const oProjekte = (d: OProjekte) => {
 <p><b>Pokrytie</b> je podiel škôl, pri ktorých poznáme skutočné zvonenie. Niektoré školy s verejným rozvrhom majú v EduPage len predvolené časy (8:00, 9:00, 10:00…); tie sa do pokrytia nerátajú a ich zvonenie neukazujeme.</p>
 
 <h2>Čo neukladáme</h2>
-<p>Žiadne mená učiteľov ani žiakov, žiadne suplovanie ani známky. Z rozvrhu ostávajú len predmety, učebne, skupiny a časy. Niektoré školy píšu mená do názvov skupín, učební alebo tried („ANJ Nováková“); taký názov zahodíme alebo skrátime, radšej aj nevinný ako by mal prejsť jeden s menom. Ak meno napriek tomu uvidíte, napíšte nám a hneď ho odstránime.</p>
+<p>Pri základných a stredných školách žiadne mená učiteľov ani žiakov, žiadne suplovanie ani známky žiakov. Z rozvrhu ostávajú len predmety, učebne, skupiny a časy. Niektoré školy píšu mená do názvov skupín, učební alebo tried („ANJ Nováková“); taký názov zahodíme alebo skrátime, radšej aj nevinný ako by mal prejsť jeden s menom. Ak meno napriek tomu uvidíte, napíšte nám a hneď ho odstránime.</p>
+
+<p>Pri <a href="/vysoke-skoly/">vysokých školách</a> je to inak: kto predmet učí, je súčasť oficiálneho informačného listu, ktorý škola zverejňuje. Ukazujeme preto meno a úlohu tak, ako sú v liste, s odkazom naň, a nič viac: žiadne kontakty, hodnotenia ani prehľad jednej osoby naprieč predmetmi. Kto si to neželá, nech nám napíše, meno odstránime.</p>
 
 <h2>Oprava alebo vyradenie školy</h2>
 <p>Ak je pri škole chyba alebo si škola neželá byť v prehľade, napíšte issue na <a href="${GITHUB}/issues">github.com/Gooder24/rozvrh</a>. Stačí názov školy a čo treba zmeniť.</p>
@@ -264,36 +287,60 @@ export const oProjekte = (d: OProjekte) => {
 // Vysoké školy (beta) ------------------------------------------------------------------------------------------
 const kredity = (n: number) => sklonuj(n, "kredit", "kredity", "kreditov");
 const rozsahPredmetu = (p: VsPredmet) => [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"]]
-  .filter(([k]) => p.hodiny[k as "P"] > 0).map(([k, co]) => `${co} ${p.hodiny[k as "P"]} h`).join(", ") || "bez pravidelnej výučby";
+  .filter(([k]) => p.hodiny[k as "P"] > 0).map(([k, co]) => `${co} ${p.hodiny[k as "P"]}\u00a0h`).join(", ") || "bez pravidelnej výučby";
 const semestre = (p: { predmety: VsPredmet[] }) => [...new Set(p.predmety.map((x) => `${x.rocnik}|${x.semester}`))]
   .map((k) => { const [r, s] = k.split("|"); return { rocnik: Number(r), semester: s as VsPredmet["semester"] }; })
   .sort((a, b) => a.rocnik - b.rocnik || Number(a.semester === "letný") - Number(b.semester === "letný"));
 const TYPY = [["povinný", "Povinné"], ["povinne voliteľný", "Povinne voliteľné"], ["výberový", "Výberové"]] as const;
 const betaBox = (text: string) => `<div class="beta-box"><p><span class="beta-znak">beta</span> ${text}</p></div>`;
 
+const ukonci = (x: VsPredmet) => x.ukoncenie.toLowerCase();
+/** Text z informačného listu: odseky a odrážky tak, ako ich fakulta napísala. */
+const odseky = (t: string) => {
+  let zoznam: string[] = [], out = "";
+  const zavri = () => { if (zoznam.length) out += `<ul>${zoznam.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`; zoznam = []; };
+  for (const r of t.split("\n").map((x) => x.trim()).filter(Boolean)) {
+    const o = r.match(/^[-•–▪*]\s*(.+)$/);
+    if (o) zoznam.push(o[1]!); else { zavri(); out += `<p>${esc(r)}</p>`; }
+  }
+  zavri();
+  return out;
+};
+const ucia = (z: VsOsoba[]) => `<dl class="udaje" data-nosnippet>${[...new Set(z.map((x) => x.uloha))].map((u) =>
+  `<dt>${esc(u[0]!.toUpperCase() + u.slice(1))}</dt><dd>${z.filter((x) => x.uloha === u).map((x) => esc(x.meno)).join("<br>")}</dd>`).join("")}</dl>`;
+/** Predmet: riadok s tým hlavným, po rozkliknutí kto ho učí a ako prebieha. */
+const predmetVs = (x: VsPredmet) => `<li><details><summary><span class="nz">${esc(x.nazov)}${x.skratka ? ` <small>${esc(x.skratka)}</small>` : ""}</span><span class="kr">${kredity(x.kredity)}</span><small>${esc(x.typ)} · ${esc(rozsahPredmetu(x))}${x.ukoncenie ? ` · ${esc(ukonci(x))}` : ""}</small></summary><div class="il">
+${x.ucia?.length ? `<section><h4>Kto predmet učí</h4>${ucia(x.ucia)}</section>` : ""}
+${x.priebezne ? `<section><h4>Počas semestra</h4>${odseky(x.priebezne)}</section>` : ""}
+${x.zaverecne ? `<section><h4>Na konci</h4>${odseky(x.zaverecne)}</section>` : ""}
+${x.vahy?.length ? `<section><h4>Z čoho je známka</h4><ul class="vahy">${x.vahy.map((v) => `<li><span>${esc(v.co)}</span><b>${String(v.percent).replace(".", ",")} %</b><i aria-hidden="true" style="--p:${Math.min(v.percent, 100) / 100}"></i></li>`).join("")}</ul></section>` : ""}
+${x.stupnica?.length ? `<section><h4>Stupnica</h4><dl class="stup">${x.stupnica.map((r) => `<div><dt>${esc(r.znamka)}</dt><dd>${esc(r.rozsah)}</dd></div>`).join("")}</dl></section>` : ""}
+<p class="zdroj"><small>Kód predmetu ${esc(x.kod)}.${x.url ? ` Zdroj: <a href="${esc(x.url)}" rel="nofollow noopener">informačný list predmetu</a>${x.zmenene ? `, zmenený ${datum(x.zmenene)}` : ""}.` : ""}</small></p></div></details></li>`;
+
+const skupiny = <T,>(z: T[], podla: (x: T) => string) => [...new Set(z.map(podla))].map((k) => [k, z.filter((x) => podla(x) === k)] as const);
+
 export const vysokeSkoly = (d: VysokeSkoly) => obal(d.hlava, `<h1>Vysoké školy: aké predmety by ste mali</h1>
 <p class="uvod">Vysoká škola nemá rozvrh triedy: predmety si študent zapisuje sám a rozvrh dostane od fakulty až po zápise. Tu vidíte, aké predmety má študijný program v ktorom semestri, a skúsite si z nich poskladať týždeň, akoby ste tam boli prijatý.</p>
-${betaBox("Skúšobná verzia s jedným programom. Predmety, kredity a týždenný rozsah sú z informačných listov fakulty; časy v rozvrhu si volíte sami, nie sú to časy školy.")}
-<section><h2>Študijné programy</h2><ul class="zoznam">${d.programy.map((p) => `<li><span><a href="${esc(p.cesta)}">${esc(p.program)}</a> <small>${esc(p.skratkaSkoly)}, ${esc(p.fakulta)}, ${esc(p.stupen)}, ${esc(p.forma)}</small></span><span class="stav">${p.predmety.length} predmetov</span></li>`).join("")}</ul></section>
-<section class="text"><h2>Prečo zatiaľ len jeden</h2>
-<p>Väčšina vysokých škôl ukazuje predmety len v PDF k akreditácii alebo v systéme po prihlásení, rozvrhy takmer nikde verejne. Výnimkou je Prešovská univerzita: v systéme MAIS zverejňuje študijné plány aj rozvrhy bez prihlásenia, preto je ďalšia na rade. Ak vaša škola zverejňuje predmety alebo rozvrh, <a href="${GITHUB}/issues">napíšte nám, kde</a>.</p></section>`, { omrvinky: d.omrvinky });
+${betaBox("Skúšobná verzia. Predmety, kredity, vyučujúci a podmienky sú z oficiálnych informačných listov; časy v rozvrhu si volíte sami, nie sú to časy školy.")}
+${skupiny(d.programy, (p) => p.skola).map(([skola, zo]) => `<section><h2>${esc(skola)}</h2>${skupiny(zo, (p) => p.fakulta).map(([fakulta, f]) =>
+  `<h3>${esc(fakulta)}</h3><ul class="zoznam">${f.map((p) => `<li><span><a href="${esc(p.cesta)}">${esc(p.program)}</a> <small>${esc(p.stupen)}, ${esc(p.forma)}${p.akademickyRok ? `, ${esc(p.akademickyRok)}` : ""}</small></span><span class="stav">${sklonuj(p.predmety.length, "predmet", "predmety", "predmetov")}</span></li>`).join("")}</ul>`).join("")}</section>`).join("")}
+<section class="text"><h2>Prečo tu nie sú všetky</h2>
+<p>Každá vysoká škola zverejňuje predmety inak a mnohé ich ukážu až po prihlásení. Pridávame len programy, ktorých informačné listy sa dajú prečítať spoľahlivo. Rozvrhy s časmi školy takmer nezverejňujú. Chýba vám program a viete, kde ho škola zverejňuje? <a href="${GITHUB}/issues">Napíšte nám</a>.</p></section>`, { omrvinky: d.omrvinky });
 
 export const vsProgram = (d: VsStranka) => {
   const p = d.program;
-  const tabulka = (rocnik: number, semester: string) => {
-    const z = p.predmety.filter((x) => x.rocnik === rocnik && x.semester === semester);
-    return `<h3>${rocnik}. ročník, ${semester} semester</h3><table class="api vs-predmety"><thead><tr><th scope="col">Predmet</th><th scope="col">Povinnosť</th><th scope="col">Kredity</th><th scope="col">Týždenne</th></tr></thead><tbody>${z.map((x) =>
-      `<tr><td>${esc(x.nazov)}${x.skratka ? ` <small>${esc(x.skratka)}</small>` : ""}</td><td>${esc(x.typ)}</td><td>${x.kredity}</td><td>${esc(rozsahPredmetu(x))}</td></tr>`).join("")}</tbody></table>`;
-  };
+  const semester = (rocnik: number, sem: string) => `<h3>${rocnik}. ročník, ${sem} semester</h3><ul class="vs-zoznam">${
+    p.predmety.filter((x) => x.rocnik === rocnik && x.semester === sem).map(predmetVs).join("")}</ul>`;
   return obal(d.hlava, `<h1>${esc(p.program)}</h1>
 <p class="adresa">${esc(p.skola)}, ${esc(p.fakulta)} · ${esc(p.stupen)}, ${esc(p.forma)} forma, ${sklonuj(p.roky, "rok", "roky", "rokov")}</p>
 ${betaBox(`Časy si volíte sami: ${esc(p.skratkaSkoly)} rozvrh verejne nezverejňuje. Predmety, kredity a rozsah hodín sú z <a href="${esc(p.zdroj)}" rel="nofollow noopener">informačných listov predmetov</a> fakulty (stiahnuté ${datum(p.stiahnute)}); fakulta ich môže medzitým zmeniť. Skutočný rozvrh dostanete od fakulty po zápise.`)}
 <section id="planovac" data-src="${esc(d.dataCesta)}"><h2>Poskladajte si týždeň</h2>
-<noscript><p>Skladanie rozvrhu potrebuje JavaScript. Všetky predmety programu sú v tabuľkách nižšie.</p></noscript></section>
+<noscript><p>Skladanie rozvrhu potrebuje JavaScript. Všetky predmety programu sú v zozname nižšie.</p></noscript></section>
 <section><h2>Všetky predmety programu</h2>
-<p>${p.predmety.length} predmetov, ${kredity(p.predmety.filter((x) => x.typ === "povinný").reduce((a, x) => a + x.kredity, 0))} za povinné. Na semester sa odporúča 30 kreditov; zvyšok doplníte povinne voliteľnými a výberovými predmetmi.</p>
-${semestre(p).map((s) => tabulka(s.rocnik, s.semester)).join("")}
-<p><small>Údaje strojovo: <a href="${esc(d.dataCesta)}">${esc(d.dataCesta)}</a>. Mená garantov a vyučujúcich neukladáme.</small></p></section>`, { omrvinky: d.omrvinky });
+<p>${sklonuj(p.predmety.length, "predmet", "predmety", "predmetov")}, ${kredity(p.predmety.filter((x) => x.typ === "povinný").reduce((a, x) => a + x.kredity, 0))} za povinné. Na semester sa odporúča 30 kreditov; zvyšok doplníte povinne voliteľnými a výberovými predmetmi.</p>
+${semestre(p).map((s) => semester(s.rocnik, s.semester)).join("")}
+<p><small>Údaje strojovo: <a href="${esc(d.dataCesta)}">${esc(d.dataCesta)}</a>.</small></p>
+<p><small>Mená vyučujúcich sú presne tak, ako ich uvádza oficiálny informačný list. Nechcete tu byť uvedený? <a href="${GITHUB}/issues">Napíšte nám</a> a meno odstránime.</small></p></section>`, { omrvinky: d.omrvinky });
 };
 
 export const chyba404 = (d: { hlava: Hlava }) => obal(d.hlava, `<div class="text"><h1>Táto stránka neexistuje</h1>

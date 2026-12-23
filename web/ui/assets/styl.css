@@ -207,6 +207,23 @@ main{padding-block:1.5rem 4rem}
 .udaje dt{color:var(--ceruzka)}
 .udaje dd{margin:0;overflow-wrap:anywhere}
 
+/* Známkovanie: stupnica s pruhom, ktorý ukazuje, akú časť celku známka zaberá. */
+.stupnica{border-collapse:collapse;width:100%;margin-top:.75rem}
+.stupnica+.stupnica{margin-top:1.5rem}
+.stupnica caption{text-align:left;font-size:.9375rem;color:var(--ceruzka);padding-bottom:4px}
+.stupnica th,.stupnica td{border-top:1px solid var(--stvorcek);padding:6px 12px 6px 0;text-align:left;font-weight:400;white-space:nowrap}
+.stupnica th b{display:inline-block;min-width:1.4rem;font-weight:800;color:var(--atrament);font-size:1.0625rem}
+.stupnica td{font-weight:600}
+.stupnica .pas{width:38%;padding-right:0}
+.pas i{display:block;position:relative;height:14px;border-radius:var(--r-blok);background:var(--stvorcek);overflow:hidden}
+.pas i::after{content:"";position:absolute;inset-block:0;left:calc(var(--l)*100%);width:max(calc(var(--w)*100%),3px);background:var(--hodina);border-radius:var(--r-blok)}
+.neoverene{max-width:46rem;padding:10px 14px;background:var(--list);border-radius:var(--r-pole);box-shadow:0 0 0 1.5px var(--pero)}
+.neoverene b{color:var(--pero)}
+.slovne{margin:1rem 0 0;max-width:42rem}
+.slovne p{margin:0}
+.slovne p::before{content:"„"}
+.slovne p::after{content:"“"}
+
 /* Výber triedy a týždenná mriežka (vkladá klient) */
 .triedy{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .triedy li:not(:has(button)){padding:3px 10px;border:1px solid var(--stvorcek);border-radius:999px;background:var(--list);font-size:.9375rem}
@@ -342,8 +359,37 @@ h2 .beta-znak{font-size:.7rem}
 .st.pl-p{background:var(--bunka);box-shadow:inset 0 0 0 1px var(--stvorcek)}
 .st.pl-c{background:var(--hodina-slaba)}
 .st.pl-l{box-shadow:inset 0 0 0 1.5px var(--hodina)}
-.vs-predmety{margin-bottom:1.5rem}
-.vs-predmety td small{margin-left:4px}
+/* Predmety programu: riadok sa rozklikne na to, kto predmet učí a ako prebieha. */
+.vs-zoznam{list-style:none;margin:.5rem 0 1.75rem;padding:0;max-width:52rem}
+.vs-zoznam>li{border-top:1px solid var(--stvorcek)}
+.vs-zoznam summary{display:grid;grid-template-columns:1.1rem minmax(0,1fr) auto;gap:0 8px;align-items:baseline;padding:8px 0;cursor:pointer;list-style:none}
+.vs-zoznam summary::-webkit-details-marker{display:none}
+.vs-zoznam summary::before{content:"";width:7px;height:7px;border:solid var(--ceruzka);border-width:0 2px 2px 0;transform:rotate(-45deg);align-self:center}
+.vs-zoznam [open]>summary::before{transform:rotate(45deg)}
+.vs-zoznam summary:hover .nz{text-decoration:underline;text-underline-offset:.18em}
+.vs-zoznam .nz{font-weight:600;color:var(--atrament);overflow-wrap:anywhere}
+.vs-zoznam .kr{font-size:.9375rem;white-space:nowrap}
+.vs-zoznam summary>small{grid-column:2/-1}
+.il{margin:2px 0 14px 1.6rem;padding:4px 16px 14px;background:var(--list);border-radius:var(--r-pole);box-shadow:0 0 0 1px var(--stvorcek)}
+.il h4{margin-top:1rem;font-size:.9375rem}
+.il p,.il ul{margin:.35rem 0 0}
+.il section>ul:not(.vahy){padding-left:1.2rem}
+.il .udaje{margin-top:.35rem}
+.vahy{list-style:none;padding:0;max-width:34rem}
+.vahy li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;padding-block:4px}
+.vahy i{grid-column:1/-1;height:6px;border-radius:999px;background:linear-gradient(90deg,var(--hodina) calc(var(--p)*100%),var(--stvorcek) 0)}
+.stup{display:flex;flex-wrap:wrap;gap:6px 18px;margin:.35rem 0 0}
+.stup div{display:flex;gap:6px}
+.stup dt{font-weight:800;color:var(--atrament)}
+.stup dd{margin:0}
+.vs-zoznam+h3{margin-top:2rem}
+h2+h3,p+h3:has(+.vs-zoznam){margin-top:1.1rem}
+.zoznam+h3{margin-top:1.75rem}
+@media (max-width:720px){
+  .il{margin-left:0;padding-inline:12px}
+  .il .udaje{grid-template-columns:minmax(0,1fr);gap:0}
+  .il .udaje dd+dt{margin-top:6px}
+}
 .pl .mr-den .kedy{position:static;width:auto;height:auto;clip-path:none;font-size:.75rem;color:var(--ceruzka)}
 @media (max-width:820px){.pl-dvoje{grid-template-columns:minmax(0,1fr)}}
 

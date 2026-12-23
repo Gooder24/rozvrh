@@ -16,7 +16,7 @@ test("bezMien čistí aj názvy dní, hodín a týždňov (vymyslené mená)", a
     zriadovatel: "", ziaci: 0, stav: "verejny_rozvrh", edupage: null, zaciatok: null, koniec: null, pocetHodin: null, psc: "", web: null,
     zvonenie: { hodiny: [{ n: "Ing. Hraško", od: "08:00", do: "08:45" }, { n: "2", od: "08:55", do: "09:40" }], zdroj: "EduPage", url: "", predvolene: false },
     rozvrh: { nazov: null, od: null, dni: ["Pondelok", "Mgr. Jana Vzorná", "JH", "Štvrtok PT"], triedy: 1, ucebne: 0, lekcie: 0, karty: 0, dvojhodiny: 0 },
-    triedy: [{ nazov: "I.A", bloky: [blok, { ...blok, tyzden: "A" }] }], skontrolovane: "",
+    triedy: [{ nazov: "I.A", bloky: [blok, { ...blok, tyzden: "A" }] }], znamkovanie: null, skontrolovane: "",
   };
   bezMien(s, { ucitelia: new Set(["jh", "pt"]), vyskyt: new Map(), nazvy: new Map() });
   expect(s.rozvrh?.dni).toEqual(["Pondelok", "Deň 2", "Deň 3", "Štvrtok PT"]);
@@ -34,7 +34,7 @@ test("hodina s menom dostane voľné číslo aj pri nultej hodine; skratky učit
     zriadovatel: "", ziaci: 0, stav: "verejny_rozvrh", edupage: null, zaciatok: null, koniec: null, pocetHodin: null, psc: "", web: null,
     zvonenie: { hodiny: [{ n: "0", od: "07:00", do: "07:45" }, { n: "1", od: "08:00", do: "08:45" }, { n: dlhe.slice(0, 12), od: "08:55", do: "09:40" }, { n: "Ab", od: "09:50", do: "10:35" }, { n: "3", od: "10:45", do: "11:30" }], zdroj: "EduPage", url: "", predvolene: false },
     rozvrh: { nazov: null, od: null, dni: ["Pondelok Jh", "Utorok", "Streda pt", "Po", "Piatok 1.sk"], triedy: 1, ucebne: 0, lekcie: 0, karty: 0, dvojhodiny: 0 },
-    triedy: [{ nazov: "I.A", bloky: [blok("0"), blok("1"), blok(dlhe), blok("Ab", "AB"), blok("3", "A")] }], skontrolovane: "",
+    triedy: [{ nazov: "I.A", bloky: [blok("0"), blok("1"), blok(dlhe), blok("Ab", "AB"), blok("3", "A")] }], znamkovanie: null, skontrolovane: "",
   };
   bezMien(s, { ucitelia: new Set(["jh", "ab", "pt", "sk"]), vyskyt: new Map(), nazvy: new Map() });
   const hodiny = s.zvonenie!.hodiny.map((h) => h.n);
@@ -53,7 +53,7 @@ test("voľné číslo hodiny berie do úvahy aj hodiny blokov; názov rozvrhu so
     zriadovatel: "", ziaci: 0, stav: "verejny_rozvrh", edupage: null, zaciatok: null, koniec: null, pocetHodin: null, psc: "", web: null,
     zvonenie: { hodiny: [{ n: "0", od: "07:00", do: "07:45" }, { n: "1", od: "08:00", do: "08:45" }, { n: "Xy", od: "08:55", do: "09:40" }], zdroj: "EduPage", url: "", predvolene: false },
     rozvrh: { nazov: "2026/27 bez Xy (01. 10. 2026-?)", od: null, dni: ["Pondelok", "Utorok Pt"], triedy: 1, ucebne: 0, lekcie: 0, karty: 0, dvojhodiny: 0 },
-    triedy: [{ nazov: "I.A", bloky: [blok("Xy"), blok("3")] }], skontrolovane: "",
+    triedy: [{ nazov: "I.A", bloky: [blok("Xy"), blok("3")] }], znamkovanie: null, skontrolovane: "",
   };
   bezMien(s, { ucitelia: new Set(["xy", "pt"]), vyskyt: new Map(), nazvy: new Map() });
   expect(s.zvonenie!.hodiny.map((h) => h.n)).toEqual(["0", "1", "4"]);

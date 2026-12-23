@@ -4,7 +4,7 @@
 import { Hono } from "hono";
 import { createMcpHandler, McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
-import { hladaj, kluc, najdi, porovnanie, rozvrhTriedy, zvonenie, ID, type Env } from "./logika";
+import { hladaj, hladajProgramy, kluc, najdi, porovnanie, predmetyProgramu, program, rozvrhTriedy, znamkovanie, zvonenie, ID, type Env } from "./logika";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -62,6 +62,10 @@ app.get("/api/v1/schools/:id/zvonenie", async (c) => {
   const s = await najdi(c.env, c.req.param("id"), false);
   return s ? json(zvonenie(s)) : chyba(404, "Škola sa nenašla.");
 });
+app.get("/api/v1/schools/:id/znamkovanie", async (c) => {
+  const s = await najdi(c.env, c.req.param("id"), false);
+  return s ? json(znamkovanie(s)) : chyba(404, "Škola sa nenašla.");
+});
 app.get("/api/v1/schools/:id/triedy", async (c) => {
   const s = await najdi(c.env, c.req.param("id"));
   return s ? json({ id: s.id, nazov: s.nazov, stav: s.stav, triedy: s.triedy.map((t) => t.nazov) }) : chyba(404, "Škola sa nenašla.");
@@ -73,6 +77,15 @@ app.get("/api/v1/schools/:id/triedy/:trieda/rozvrh", async (c) => {
   if (!s) return chyba(404, "Škola sa nenašla.");
   const r = rozvrhTriedy(s, trieda);
   return r ? json(r) : chyba(404, s.triedy.length ? `Trieda sa nenašla. Triedy: ${s.triedy.map((t) => t.nazov).join(", ")}` : "Škola nemá verejný rozvrh tried.");
+});
+app.get("/api/v1/programs", async (c) => {
+  const q = c.req.query("q");
+  if (q && q.length > 100) return chyba(400, "Parameter je dlhší ako 100 znakov.");
+  return json(await hladajProgramy(c.env, q, 500));
+});
+app.get("/api/v1/programs/:id", async (c) => {
+  const p = await program(c.env, c.req.param("id"));
+  return p ? json(p) : chyba(404, "Študijný program sa nenašiel (id je z /api/v1/programs).");
 });
 app.all("/api/*", () => chyba(404, "Neznáma cesta API. Popis: /api/ a /openapi.json"));
 
@@ -100,6 +113,13 @@ function mcpServer(env: Env) {
     const s = await najdi(env, skola, false);
     return s ? text(zvonenie(s)) : { ...text({ chyba: "Škola sa nenašla." }), isError: true };
   });
+  server.registerTool("znamkovanie", {
+    description: "Ako škola známkuje podľa svojho zverejneného poriadku: stupnica (percentá alebo body na známku), slovné hodnotenie, školský rok dokumentu a odkaz. aktualne=false znamená, že z dokumentu nevyplýva platnosť v tomto školskom roku; null, že sme poriadok nenašli.",
+    inputSchema: z.object({ skola: idSchema }), annotations: { readOnlyHint: true },
+  }, async ({ skola }) => {
+    const s = await najdi(env, skola, false);
+    return s ? text(znamkovanie(s)) : { ...text({ chyba: "Škola sa nenašla." }), isError: true };
+  });
   server.registerTool("rozvrh_triedy", {
     description: "Týždenný rozvrh jednej triedy školy (predmety, učebne, skupiny, časy). Bez trieda vráti zoznam tried.",
     inputSchema: z.object({ skola: idSchema, trieda: z.string().max(50).optional() }), annotations: { readOnlyHint: true },
@@ -117,6 +137,18 @@ function mcpServer(env: Env) {
     const ids = [...new Set(skoly.map((s) => s.toLowerCase()))];
     const najdene = (await Promise.all(ids.map((id) => najdi(env, id, false)))).filter((s) => s !== null);
     return text({ porovnanie: porovnanie(najdene), nenajdene: ids.length - najdene.length });
+  });
+  server.registerTool("vs_programy", {
+    description: "Študijné programy vysokých škôl (beta): nájde program podľa školy, fakulty, názvu alebo stupňa. Vráti id programu pre vs_predmety.",
+    inputSchema: z.object({ q: z.string().max(100).optional().describe("Slová zo školy, fakulty alebo programu") }), annotations: { readOnlyHint: true },
+  }, async ({ q }) => text(await hladajProgramy(env, q)));
+  server.registerTool("vs_predmety", {
+    description: "Predmety študijného programu vysokej školy: ročník, semester, kredity, hodiny týždenne a kto predmet učí. S kódom predmetu aj ako prebieha: priebežné hodnotenie, skúška, váhy, stupnica a odkaz na informačný list.",
+    inputSchema: z.object({ program: z.string().regex(ID).describe("id programu z vs_programy"), predmet: z.string().max(60).optional().describe("Kód predmetu") }), annotations: { readOnlyHint: true },
+  }, async ({ program: id, predmet }) => {
+    const p = await program(env, id);
+    const r = p && predmetyProgramu(p, predmet);
+    return r ? text(r) : { ...text({ chyba: p ? "Predmet s týmto kódom v programe nie je." : "Program sa nenašiel." }), isError: true };
   });
   return server;
 }

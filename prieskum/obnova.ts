@@ -162,7 +162,7 @@ await ulozBeh();
 Bun.spawnSync(["bun", "prieskum/suhrn.ts"]);
 // Register, súhrn a poradie farieb predmetov idú do verejného repa Gooder24/rozvrh (výsledky po školách nie: môžu obsahovať mená z EduPage).
 // Commit len týchto ciest (--only); push len keď commit vznikol, bez autostash (cudziu rozrobenú prácu nepushne).
-const DATA = ["data/register", "data/skoly-register.json", "data/zs/skoly-register.json", "data/PRIESKUM.md", "data/prieskum-suhrn.json"];
+const DATA = ["data/register", "data/skoly-register.json", "data/zs/skoly-register.json", "data/PRIESKUM.md", "data/prieskum-suhrn.json", "data/znamkovanie.json"];
 Bun.spawnSync(["git", "add", "--", ...DATA]);
 const commit = Bun.spawnSync(["git", "commit", "-q", "--only", "-m", `chore(data): obnova ${den(dnes)} (${plna ? "plná" : "lacná"}${!nahradene ? ", poistka nenahradila dáta" : problemyRegistra.length ? ", register CVTI ostal starý" : ""})`, "--", ...DATA]);
 // Pull a push aj keď nový commit nevznikol, ale skorší ostal nepushnutý. Keď nevyjdú (napr. rozrobená práca

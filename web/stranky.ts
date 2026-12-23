@@ -1,6 +1,8 @@
 // Rozhranie medzi zostavením webu (web/build.ts) a vzhľadom (web/ui/). Vzhľad dostane hotové údaje
 // a hlavičku pre vyhľadávače a vráti celé HTML. Na stránke s údajmi nemení nič, len ich ukazuje.
 import type { Skola, SkolaKratko } from "./data";
+import type { VsProgram } from "./typy";
+export type { VsOsoba, VsPredmet, VsProgram } from "./typy";
 
 export const ADRESA = "https://rozvrh.dvoriste.xyz";
 
@@ -43,11 +45,6 @@ export type StrankaSkoly = {
 };
 export type Api = { hlava: Hlava };
 
-/** Vysoká škola (beta): študijný program z informačných listov predmetov fakulty, data/vs/<id>.json (prieskum/vs.ts). */
-export type VsPredmet = { kod: string; nazov: string; skratka: string | null; typ: "povinný" | "povinne voliteľný" | "výberový";
-  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; hodiny: { P: number; C: number; L: number } };
-export type VsProgram = { id: string; skola: string; skratkaSkoly: string; fakulta: string; program: string; stupen: string;
-  forma: string; roky: number; zdroj: string; stiahnute: string; predmety: VsPredmet[] };
 export type VysokeSkoly = { hlava: Hlava; omrvinky: Omrvinka[]; programy: (VsProgram & { cesta: string })[] };
 export type VsStranka = { hlava: Hlava; omrvinky: Omrvinka[]; program: VsProgram; dataCesta: string };
 export type OProjekte = { hlava: Hlava; vytvorene: string; celkom: Domov["celkom"] };
