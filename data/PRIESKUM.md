@@ -1,40 +1,40 @@
 # Prieskum rozvrhov stredných a základných škôl SR
 
-Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 16. 12. 2026 16:49:11. Zozbierané SŠ 734 z 734, ZŠ 2013 z 2013.
+Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 23. 12. 2026 8:04:34. Zozbierané SŠ 727 z 727, ZŠ 2013 z 2013.
 
 **Pokrytie** je podiel škôl, pri ktorých poznáme aspoň skutočné zvonenie (z verejného rozvrhu tried alebo samotné). Verejný rozvrh, ktorý má v EduPage len predvolené zvonenie (8:00, 9:00, 10:00…), sa do pokrytia neráta. „Nenájdené“ znamená, že zberač nenašiel verejný rozvrh ani zvonenie, nie že ich škola nikde nezverejňuje.
 
-- **Stredné školy:** 734 škôl, verejný rozvrh 328 (45 %), len zvonenie 216, nenájdené 190. **Pokrytie 74 %** (542 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 2).
-- **Základné školy:** 2013 škôl, verejný rozvrh 1134 (56 %), len zvonenie 478, nenájdené 401. **Pokrytie 78 %** (1562 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 50).
-- **Spolu:** 2747 škôl, verejný rozvrh 1462 (53 %), len zvonenie 694, nenájdené 591. **Pokrytie 77 %** (2104 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 52).
+- **Stredné školy:** 727 škôl, verejný rozvrh 322 (44 %), len zvonenie 215, nenájdené 190. **Pokrytie 74 %** (535 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 2).
+- **Základné školy:** 2013 škôl, verejný rozvrh 1134 (56 %), len zvonenie 479, nenájdené 400. **Pokrytie 78 %** (1563 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 50).
+- **Spolu:** 2740 škôl, verejný rozvrh 1456 (53 %), len zvonenie 694, nenájdené 590. **Pokrytie 77 %** (2098 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 52).
 
 ## Po krajoch (pokrytie)
 | Kraj | SŠ | ZŠ | Spolu | Verejný rozvrh spolu |
 |---|---|---|---|---|
-| Žilinský | 86 % z 90 | 90 % z 254 | 89 % z 344 | 67 % |
+| Žilinský | 84 % z 87 | 90 % z 254 | 89 % z 341 | 66 % |
 | Trenčiansky | 81 % z 62 | 87 % z 183 | 86 % z 245 | 66 % |
-| Prešovský | 73 % z 128 | 80 % z 369 | 78 % z 497 | 53 % |
-| Nitriansky | 78 % z 81 | 75 % z 272 | 76 % z 353 | 54 % |
-| Trnavský | 75 % z 71 | 76 % z 203 | 76 % z 274 | 46 % |
+| Prešovský | 74 % z 125 | 80 % z 369 | 79 % z 494 | 53 % |
+| Trnavský | 76 % z 70 | 76 % z 203 | 76 % z 273 | 46 % |
+| Nitriansky | 78 % z 80 | 75 % z 272 | 76 % z 352 | 55 % |
 | Košický | 70 % z 108 | 73 % z 290 | 73 % z 398 | 47 % |
 | Banskobystrický | 73 % z 81 | 69 % z 256 | 70 % z 337 | 54 % |
-| Bratislavský | 62 % z 113 | 70 % z 186 | 67 % z 299 | 41 % |
+| Bratislavský | 61 % z 114 | 70 % z 186 | 67 % z 300 | 41 % |
 
 ## Podľa typu
 | Skupina | Škôl | Verejný rozvrh | Len zvonenie | Nenájdené | Pokrytie |
 |---|---|---|---|---|---|
-| ZŠ základná | 2013 | 1134 (56 %) | 478 | 401 | 78 % |
-| SŠ odborná | 385 | 199 (52 %) | 104 | 82 | 79 % |
-| SŠ gymnázium / športová | 220 | 85 (39 %) | 71 | 64 | 71 % |
-| SŠ špeciálna | 113 | 39 (35 %) | 36 | 38 | 65 % |
-| SŠ konzervatórium | 16 | 5 (31 %) | 5 | 6 | 63 % |
+| ZŠ základná | 2013 | 1134 (56 %) | 479 | 400 | 78 % |
+| SŠ odborná | 377 | 195 (52 %) | 103 | 79 | 79 % |
+| SŠ gymnázium / športová | 222 | 84 (38 %) | 70 | 68 | 69 % |
+| SŠ špeciálna | 112 | 39 (35 %) | 36 | 37 | 65 % |
+| SŠ konzervatórium | 16 | 4 (25 %) | 6 | 6 | 63 % |
 
 ## Podľa zriaďovateľa
 | Skupina | Škôl | Verejný rozvrh | Len zvonenie | Nenájdené | Pokrytie |
 |---|---|---|---|---|---|
-| ZŠ obecná | 1776 | 1021 (57 %) | 438 | 317 | 80 % |
-| SŠ krajská | 397 | 199 (50 %) | 120 | 78 | 80 % |
-| SŠ súkromná | 133 | 50 (38 %) | 28 | 55 | 58 % |
+| ZŠ obecná | 1776 | 1021 (57 %) | 439 | 316 | 80 % |
+| SŠ krajská | 389 | 194 (50 %) | 118 | 77 | 80 % |
+| SŠ súkromná | 134 | 49 (37 %) | 29 | 56 | 57 % |
 | SŠ štátna | 119 | 42 (35 %) | 42 | 35 | 70 % |
 | ZŠ cirkevná | 118 | 70 (59 %) | 24 | 24 | 78 % |
 | ZŠ súkromná | 108 | 39 (36 %) | 12 | 57 | 46 % |
@@ -42,43 +42,43 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | SŠ obecná | 10 | 8 (80 %) | 1 | 1 | 90 % |
 | ZŠ krajská | 7 | 3 (43 %) | 2 | 2 | 71 % |
 | ZŠ štátna | 4 | 1 (25 %) | 2 | 1 | 75 % |
-| SŠ iná | 1 | 1 (100 %) | 0 | 0 | 100 % |
+| SŠ 8 | 1 | 1 (100 %) | 0 | 0 | 100 % |
 
 ## Od kedy platí aktuálny verejný rozvrh
 | Mesiac | SŠ | ZŠ |
 |---|---|---|
 | 2026-08 | 1 | 1 |
-| 2026-09 | 136 | 753 |
-| 2026-10 | 51 | 117 |
-| 2026-11 | 111 | 201 |
-| 2026-12 | 29 | 62 |
+| 2026-09 | 128 | 739 |
+| 2026-10 | 44 | 109 |
+| 2026-11 | 86 | 180 |
+| 2026-12 | 60 | 105 |
+| 2027-01 | 3 | 0 |
 
 ## Odkiaľ je zvonenie
-- EduPage API (rozvrh): 1462
-- nenájdené: 591
-- EduPage widget na titulke: 492
+- EduPage API (rozvrh): 1456
+- nenájdené: 590
+- EduPage widget na titulke: 494
 - text stránky na EduPage (súbor): 107
 - text stránky na EduPage: 53
 - web školy: 12
 - text podstránky webu školy (súbor): 11
-- web školy (súbor): 9
+- web školy (súbor): 7
 - text podstránky webu školy: 6
 - text webu školy: 3
 - widget na webe školy: 1
 
 ## Stav rozvrhu v EduPage
-- verejny: 1462
-- len_prihlasenie: 999
-- bez_rozvrhu: 155
-- bez_edupage: 121
+- verejny: 1456
+- len_prihlasenie: 1000
+- bez_rozvrhu: 152
+- bez_edupage: 123
 - prazdny_rozvrh: 9
-- chyba: 1
 
 ## Iné systémy a formáty na weboch
 - rozvrh v PDF: 7
 - aSc Rozvrhy (export): 6
 
-## Nespárované s EduPage (121)
+## Nespárované s EduPage (123)
 | Stupeň | Škola | Miesto | Kraj | Web | Zvonenie |
 |---|---|---|---|---|---|
 | SŠ | Gymnázium Mikuláša Kováča | Banská Bystrica | Banskobystrický | https://gmkbb.sk | – |
@@ -92,10 +92,11 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | SŠ | Praktická škola, ako organizačná zložka Spojenej školy | Bratislava-Karlova Ves | Bratislavský | www.dubravska.sk | – |
 | SŠ | Súkromné bulharské gymnázium Christa Boteva | Bratislava-Petržalka | Bratislavský | bsu-bratislava.com | – |
 | SŠ | Súkromná stredná odborná škola Johannes Senio Service | Bratislava-Petržalka | Bratislavský | www.jss.sk | – |
-| SŠ | Stredná odborná škola technická | Bratislava-Petržalka | Bratislavský | www.sosvranovska.sk (nedostupný) | – |
 | SŠ | Súkromná stredná športová škola GAUDEAMUS | Bratislava-Podunajské Bis | Bratislavský | www.dudva.sk | – |
 | SŠ | Stredná priemyselná škola informačných technológií a umelej inteligencie Skyro | Bratislava-Podunajské Bis | Bratislavský | https://skyro.ai | – |
 | SŠ | Súkromná obchodná akadémia Profi - Kamo | Bratislava-Podunajské Bis | Bratislavský | www.dudva.sk | – |
+| SŠ | Súkromné gymnázium EISB | Bratislava-Ružinov | Bratislavský | https://eisbratislava.org/ | – |
+| SŠ | Súkromné gymnázium Quality Schools International ako organizačná zložka Súkromnej spojenej školy Quality Schools Interna | Šamorín | Bratislavský | https://bratislava.qsi.org/ | – |
 | SŠ | Odborné učilište pri reedukačnom centre | Veľké Leváre | Bratislavský | https://42290049.edupage.org/ | – |
 | SŠ | Gymnázium a Stredná odborná škola techniky a služieb | Gelnica | Košický | – | – |
 | SŠ | Súkromné gymnázium ako organizačná zložka Súkromnej spojenej školy | Košice-Košická Nová Ves | Košický | https://www.keis.sk | – |
@@ -106,6 +107,7 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | SŠ | Piaristické gymnázium sv. Jozefa Kalazanského ako organizačná zložka Piaristickej spojenej školy sv. Jozefa Kalazanského | Nitra | Nitriansky | https://piarko.sk/ | – |
 | SŠ | Súkromná stredná odborná škola ANIMUS | Nitra | Nitriansky | https://animus.sk | – |
 | SŠ | Obchodná akadémia a Stredná odborná škola obchodu a služieb, SNP 5, Zlaté Moravce | Zlaté Moravce | Nitriansky | – | – |
+| SŠ | Stredná odborná škola a Hotelová akadémia Otta Brucknera | Kežmarok | Prešovský | https://garbina.edupage.org/ | – |
 | SŠ | Praktická škola internátna ako organizačná zložka Spojenej školy internátnej | Levoča | Prešovský | www.skola.nevidiaci.sk | – |
 | SŠ | Súkromné konzervatórium Prešov | Prešov | Prešovský | https://www.skpo.sk/ | text podstránky webu školy (súbor) |
 | SŠ | Spojená škola | Stará Ľubovňa | Prešovský | http://www.ssjsl.sk/ | – |
@@ -114,12 +116,12 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | SŠ | Spojená škola internátna | Trenčín | Trenčiansky | www.szsitrencin.edupage.orh (nedostupný) | – |
 | SŠ | Súkromné gymnázium s vyučovacím jazykom maďarským - Magyar Tanítási Nyelvu Magángimnázium | Dunajská Streda | Trnavský | www.mgds.eu | – |
 | SŠ | Súkromné bilingválne gymnázium | Galanta | Trnavský | https://www.sbggalanta.sk | text podstránky webu školy (súbor) |
-| SŠ | Súkromné gymnázium Quality Schools International ako organizačná zložka Súkromnej spojenej školy Quality Schools Interna | Šamorín | Trnavský | https://bratislava.qsi.org/ | – |
 | SŠ | Praktická škola internátna ako organizačná zložka Spojenej školy | Senica | Trnavský | spojenaskolase.edupage.org | – |
 | SŠ | Praktická škola - Készségfejlesztő Iskola ako organizačná zložka Spojenej školy | Sládkovičovo | Trnavský | https://www.spojenaskolasladkovicovo.sk/ | widget na webe školy |
 | SŠ | Praktická škola ako organizačná zložka Spojenej školy | Trnava | Trnavský | www.spojenaskolatt.sk | – |
 | SŠ | Gymnázium Jána Baltazára Magina | Vrbové | Trnavský | https://gvrbove.sk/ | text podstránky webu školy |
 | SŠ | Stredná odborná škola stavebná a Stredná odborná škola agropotravinárska a technická | Liptovský Mikuláš | Žilinský | – | – |
+| SŠ | Gymnázium Viliama Paulinyho - Tótha, Obchodná akadémia a Stredná zdravotnícka škola | Martin | Žilinský | – | – |
 | SŠ | Praktická škola ako organizačná zložka Spojenej školy | Martin | Žilinský | www.spzmt.sk | – |
 | SŠ | Stredná priemyselná škola informačných technológií Ignáca Gessaya, Stredná odborná škola lesnícka a Gymnázium | Tvrdošín | Žilinský | – | – |
 | SŠ | Súkromná praktická škola | Žilina | Žilinský | – | – |
@@ -203,8 +205,9 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | ZŠ | Základná škola | Vydrany | Trnavský | – | – |
 | ZŠ | Základná škola Petra Škrabáka ako organizačná zložka Spojenej školy | Dolný Kubín | Žilinský | – | – |
 
-## Na EduPage, ale zvonenie sa nenašlo (487)
+## Na EduPage, ale zvonenie sa nenašlo (484)
 - SŠ Gymnázium sv. Uršule ako organizačná zložka Spojenej školy sv. Uršule, Bratislava-Staré Mesto (gsurba, len_prihlasenie)
+- SŠ Gymnázium ako organizačná zložka Spojenej školy Kolégia Antona Neuwirtha, Bratislava-Staré Mesto (citadela, len_prihlasenie)
 - SŠ Súkromné gymnázium GALILEO SCHOOL, Bratislava-Podunajské Bis (galileoschool, len_prihlasenie)
 - SŠ 1. súkromné gymnázium v Bratislave, Bratislava-Ružinov (1sg, len_prihlasenie)
 - SŠ Súkromná stredná športová škola EISB, Bratislava-Ružinov (eisbratislava, len_prihlasenie)
@@ -217,8 +220,8 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Súkromné gymnázium MERCURY, Bratislava-Petržalka (sgm, len_prihlasenie)
 - SŠ Gymnázium, Malacky (gymal, len_prihlasenie)
 - SŠ Gymnázium Antona Bernoláka, Senec (gab, len_prihlasenie)
-- SŠ Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium, Šamorín (madach, len_prihlasenie)
 - SŠ Gymnázium M.R. Štefánika ako organizačná zložka Gymnázia M. R. Štefánika a Základnej školy, Šamorín (gymmrssam, len_prihlasenie)
+- SŠ Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium, Šamorín (madach, len_prihlasenie)
 - SŠ Gymnázium Ivana Kupca, Hlohovec (gymhc, len_prihlasenie)
 - SŠ Gymnázium Pierra de Coubertina, Piešťany (gypy, len_prihlasenie)
 - SŠ Súkromné bilingválne gymnázium BESST, Trnava (sbgbesst, len_prihlasenie)
@@ -239,6 +242,7 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Gymnázium Milana Rúfusa, Žiar nad Hronom (gymziar, len_prihlasenie)
 - SŠ Gymnázium sv. Cyrila a Metoda ako organizačná zložka Cirkevnej spojenej školy, Humenné (gymazshe, len_prihlasenie)
 - SŠ Gymnázium arm. gen. Ludvíka Svobodu, Humenné (gaglshe, len_prihlasenie)
+- SŠ Gymnázium Pavla Országha Hviezdoslava a Škola umeleckého priemyslu, Kežmarok (gpohsupkk, len_prihlasenie)
 - SŠ Gymnázium sv. Františka Assiského, Levoča (gsfalev, len_prihlasenie)
 - SŠ Gymnázium Janka Francisciho - Rimavského, Levoča (gymjfrle, len_prihlasenie)
 - SŠ Gymnázium ako organizačná zložka Spojenej školy, Poprad (gpdt, len_prihlasenie)
@@ -267,7 +271,6 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Súkromná stredná odborná škola pedagogická, Bratislava-Podunajské Bis (ssospedagogba, len_prihlasenie)
 - SŠ Stredná odborná škola dopravná, Bratislava-Ružinov (sosdba, len_prihlasenie)
 - SŠ Stredná odborná škola kaderníctva a vizážistiky, Bratislava-Ružinov (beautycare, len_prihlasenie)
-- SŠ Škola umeleckého priemyslu, Bratislava-Ružinov (tokajicka, len_prihlasenie)
 - SŠ Stredná zdravotnícka škola, Bratislava-Ružinov (szsbaza, len_prihlasenie)
 - SŠ Súkromná stredná odborná škola HOST, Bratislava-Nové Mesto (skolahost, len_prihlasenie)
 - SŠ Stredná odborná škola polygrafická, Bratislava-Rača (polygraficka, len_prihlasenie)
@@ -299,7 +302,7 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Súkromná spojená škola, Martin (ssusmartin, len_prihlasenie)
 - SŠ Súkromná stredná odborná škola podnikania, Ružomberok (skola-podnikania, prazdny_rozvrh)
 - SŠ Stredná zdravotnícka škola M. T. Schererovej, Ružomberok (szsmtsrbk, len_prihlasenie)
-- SŠ Spojená škola, Ružomberok (zssos, len_prihlasenie)
+- SŠ Stredná odborná škola polytechnická, Stredná odborná škola obchodu a služieb, Obchodná akadémia a Škola umeleckého priem, Ružomberok (zssos, len_prihlasenie)
 - SŠ Stredná odborná škola, Banská Bystrica (sosbanbb, len_prihlasenie)
 - SŠ Katolícka spojená škola sv. Františka Assiského, Banská Štiavnica (katgymbs, len_prihlasenie)
 - SŠ Stredná zdravotnícka škola, Lučenec (szslc, len_prihlasenie)
@@ -309,8 +312,6 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Súkromná škola umeleckého priemyslu a vizuálneho umenia, Zvolen (ssuszv, len_prihlasenie)
 - SŠ Stredná zdravotnícka škola, Humenné (szshe, len_prihlasenie)
 - SŠ Hotelová akadémia, Humenné (hahe, len_prihlasenie)
-- SŠ Hotelová akadémia Otta Brucknera, Kežmarok (haobkk, bez_rozvrhu)
-- SŠ Škola umeleckého priemyslu, Kežmarok (gpohsupkk, len_prihlasenie)
 - SŠ Stredná zdravotnícka škola Štefana Kluberta, Levoča (szslevoca, len_prihlasenie)
 - SŠ Stredná odborná škola elektrotechnická, Poprad (sosematej, len_prihlasenie)
 - SŠ Súkromná stredná odborná škola, Poprad (ssosta, len_prihlasenie)
@@ -347,16 +348,15 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - SŠ Spojená škola, Nová Baňa (ssnovabana, len_prihlasenie)
 - SŠ Spojená škola, Bardejov (ssbj, len_prihlasenie)
 - SŠ Spojená škola internátna, Humenné (spojskolahe, len_prihlasenie)
-- SŠ Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej, Červenica (essicervenica, bez_rozvrhu)
 - SŠ Súkromná praktická škola ako organizačná zložka Súkromnej spojenej školy, Prešov (autistipresov, len_prihlasenie)
-- SŠ Súkromné odborné učilište ELBA, Svinia (souelba, len_prihlasenie)
+- SŠ Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej, Červenica (essicervenica, bez_rozvrhu)
 - SŠ Spojená škola, Sabinov (spojenasb, len_prihlasenie)
 - SŠ Súkromné odborné učilište, Stropkov (sukromneousp, bez_rozvrhu)
 - SŠ Spojená škola internátna, Vranov nad Topľou (szsivt, len_prihlasenie)
 - SŠ Súkromná praktická škola, Košice-Myslava (rubikonps, len_prihlasenie)
 - SŠ Praktická škola ako organizačná zložka Spojenej školy, Pavlovce nad Uhom (szspavlovce, bez_rozvrhu)
 - SŠ Spojená škola, Rudňany (ssrudnany, len_prihlasenie)
-- SŠ Praktická škola, Sečovce (pssecovce, bez_rozvrhu)
+- SŠ Praktická škola ako organizačná zložka Spojenej školy, Sečovce (szssecovce, len_prihlasenie)
 - ZŠ Základná škola ako organizačná zložka Základnej školy s materskou školou, Bratislava-Staré Mesto (zsdubova, len_prihlasenie)
 - ZŠ Súkromná základná škola Fantastická, Bratislava-Staré Mesto (szsfan, len_prihlasenie)
 - ZŠ Súkromná základná škola Edulienka, Bratislava-Staré Mesto (edulienka, len_prihlasenie)
@@ -591,7 +591,6 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - ZŠ Súkromná základná škola Aves, Bardejov (aves, len_prihlasenie)
 - ZŠ Základná škola, Gaboltov (zsmsgaboltov, bez_rozvrhu)
 - ZŠ Základná škola, Hankovce (76476892, bez_rozvrhu)
-- ZŠ Základná škola, Lascov (zslascov11, bez_rozvrhu)
 - ZŠ Základná škola, Lukov (skolalukov, bez_rozvrhu)
 - ZŠ Základná škola, Rokytov (zssms-rokytov, bez_rozvrhu)
 - ZŠ Základná škola Emila Kubeka, Snakov (zssnakov, bez_rozvrhu)

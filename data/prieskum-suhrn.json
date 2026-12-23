@@ -1,45 +1,45 @@
 {
- "vytvorene": "2026-12-16T15:49:10.969Z",
+ "vytvorene": "2026-12-23T07:04:34.156Z",
  "zozbierane": {
-  "SŠ": "734 z 734",
+  "SŠ": "727 z 727",
   "ZŠ": "2013 z 2013"
  },
  "celkom": {
   "SŠ": {
-   "spolu": 734,
-   "verejný rozvrh": 328,
-   "len zvonenie": 216,
+   "spolu": 727,
+   "verejný rozvrh": 322,
+   "len zvonenie": 215,
    "nenájdené": 190,
    "predvolene": 2,
-   "pokrytie": 542
+   "pokrytie": 535
   },
   "ZŠ": {
    "spolu": 2013,
    "verejný rozvrh": 1134,
-   "len zvonenie": 478,
-   "nenájdené": 401,
+   "len zvonenie": 479,
+   "nenájdené": 400,
    "predvolene": 50,
-   "pokrytie": 1562
+   "pokrytie": 1563
   },
   "spolu": {
-   "spolu": 2747,
-   "verejný rozvrh": 1462,
+   "spolu": 2740,
+   "verejný rozvrh": 1456,
    "len zvonenie": 694,
-   "nenájdené": 591,
+   "nenájdené": 590,
    "predvolene": 52,
-   "pokrytie": 2104
+   "pokrytie": 2098
   }
  },
  "poKrajoch": [
   {
    "kraj": "Žilinský",
    "SŠ": {
-    "spolu": 90,
-    "verejný rozvrh": 55,
+    "spolu": 87,
+    "verejný rozvrh": 51,
     "len zvonenie": 22,
-    "nenájdené": 13,
+    "nenájdené": 14,
     "predvolene": 0,
-    "pokrytie": 77
+    "pokrytie": 73
    },
    "ZŠ": {
     "spolu": 254,
@@ -50,12 +50,12 @@
     "pokrytie": 229
    },
    "spolu": {
-    "spolu": 344,
-    "verejný rozvrh": 229,
+    "spolu": 341,
+    "verejný rozvrh": 225,
     "len zvonenie": 79,
-    "nenájdené": 36,
+    "nenájdené": 37,
     "predvolene": 2,
-    "pokrytie": 306
+    "pokrytie": 302
    }
   },
   {
@@ -88,90 +88,90 @@
   {
    "kraj": "Prešovský",
    "SŠ": {
-    "spolu": 128,
+    "spolu": 125,
     "verejný rozvrh": 53,
-    "len zvonenie": 41,
-    "nenájdené": 34,
+    "len zvonenie": 39,
+    "nenájdené": 33,
     "predvolene": 0,
-    "pokrytie": 94
+    "pokrytie": 92
    },
    "ZŠ": {
     "spolu": 369,
     "verejný rozvrh": 208,
-    "len zvonenie": 97,
-    "nenájdené": 64,
+    "len zvonenie": 98,
+    "nenájdené": 63,
     "predvolene": 10,
-    "pokrytie": 295
+    "pokrytie": 296
    },
    "spolu": {
-    "spolu": 497,
+    "spolu": 494,
     "verejný rozvrh": 261,
-    "len zvonenie": 138,
-    "nenájdené": 98,
+    "len zvonenie": 137,
+    "nenájdené": 96,
     "predvolene": 10,
-    "pokrytie": 389
-   }
-  },
-  {
-   "kraj": "Nitriansky",
-   "SŠ": {
-    "spolu": 81,
-    "verejný rozvrh": 41,
-    "len zvonenie": 23,
-    "nenájdené": 17,
-    "predvolene": 1,
-    "pokrytie": 63
-   },
-   "ZŠ": {
-    "spolu": 272,
-    "verejný rozvrh": 151,
-    "len zvonenie": 60,
-    "nenájdené": 61,
-    "predvolene": 7,
-    "pokrytie": 204
-   },
-   "spolu": {
-    "spolu": 353,
-    "verejný rozvrh": 192,
-    "len zvonenie": 83,
-    "nenájdené": 78,
-    "predvolene": 8,
-    "pokrytie": 267
+    "pokrytie": 388
    }
   },
   {
    "kraj": "Trnavský",
    "SŠ": {
-    "spolu": 71,
+    "spolu": 70,
     "verejný rozvrh": 31,
     "len zvonenie": 22,
-    "nenájdené": 18,
+    "nenájdené": 17,
     "predvolene": 0,
     "pokrytie": 53
    },
    "ZŠ": {
     "spolu": 203,
-    "verejný rozvrh": 96,
-    "len zvonenie": 62,
+    "verejný rozvrh": 95,
+    "len zvonenie": 63,
     "nenájdené": 45,
     "predvolene": 4,
     "pokrytie": 154
    },
    "spolu": {
-    "spolu": 274,
-    "verejný rozvrh": 127,
-    "len zvonenie": 84,
-    "nenájdené": 63,
+    "spolu": 273,
+    "verejný rozvrh": 126,
+    "len zvonenie": 85,
+    "nenájdené": 62,
     "predvolene": 4,
     "pokrytie": 207
+   }
+  },
+  {
+   "kraj": "Nitriansky",
+   "SŠ": {
+    "spolu": 80,
+    "verejný rozvrh": 40,
+    "len zvonenie": 23,
+    "nenájdené": 17,
+    "predvolene": 1,
+    "pokrytie": 62
+   },
+   "ZŠ": {
+    "spolu": 272,
+    "verejný rozvrh": 152,
+    "len zvonenie": 59,
+    "nenájdené": 61,
+    "predvolene": 7,
+    "pokrytie": 204
+   },
+   "spolu": {
+    "spolu": 352,
+    "verejný rozvrh": 192,
+    "len zvonenie": 82,
+    "nenájdené": 78,
+    "predvolene": 8,
+    "pokrytie": 266
    }
   },
   {
    "kraj": "Košický",
    "SŠ": {
     "spolu": 108,
-    "verejný rozvrh": 31,
-    "len zvonenie": 45,
+    "verejný rozvrh": 30,
+    "len zvonenie": 46,
     "nenájdené": 32,
     "predvolene": 0,
     "pokrytie": 76
@@ -186,8 +186,8 @@
    },
    "spolu": {
     "spolu": 398,
-    "verejný rozvrh": 187,
-    "len zvonenie": 117,
+    "verejný rozvrh": 186,
+    "len zvonenie": 118,
     "nenájdené": 94,
     "predvolene": 15,
     "pokrytie": 289
@@ -223,10 +223,10 @@
   {
    "kraj": "Bratislavský",
    "SŠ": {
-    "spolu": 113,
+    "spolu": 114,
     "verejný rozvrh": 42,
     "len zvonenie": 28,
-    "nenájdené": 43,
+    "nenájdené": 44,
     "predvolene": 0,
     "pokrytie": 70
    },
@@ -239,10 +239,10 @@
     "pokrytie": 130
    },
    "spolu": {
-    "spolu": 299,
+    "spolu": 300,
     "verejný rozvrh": 122,
     "len zvonenie": 78,
-    "nenájdené": 99,
+    "nenájdené": 100,
     "predvolene": 0,
     "pokrytie": 200
    }
@@ -252,39 +252,39 @@
   "ZŠ základná": {
    "spolu": 2013,
    "verejný rozvrh": 1134,
-   "len zvonenie": 478,
-   "nenájdené": 401,
+   "len zvonenie": 479,
+   "nenájdené": 400,
    "predvolene": 50,
-   "pokrytie": 1562
+   "pokrytie": 1563
   },
   "SŠ odborná": {
-   "spolu": 385,
-   "verejný rozvrh": 199,
-   "len zvonenie": 104,
-   "nenájdené": 82,
+   "spolu": 377,
+   "verejný rozvrh": 195,
+   "len zvonenie": 103,
+   "nenájdené": 79,
    "predvolene": 0,
-   "pokrytie": 303
+   "pokrytie": 298
   },
   "SŠ gymnázium / športová": {
-   "spolu": 220,
-   "verejný rozvrh": 85,
-   "len zvonenie": 71,
-   "nenájdené": 64,
+   "spolu": 222,
+   "verejný rozvrh": 84,
+   "len zvonenie": 70,
+   "nenájdené": 68,
    "predvolene": 0,
-   "pokrytie": 156
+   "pokrytie": 154
   },
   "SŠ špeciálna": {
-   "spolu": 113,
+   "spolu": 112,
    "verejný rozvrh": 39,
    "len zvonenie": 36,
-   "nenájdené": 38,
+   "nenájdené": 37,
    "predvolene": 2,
    "pokrytie": 73
   },
   "SŠ konzervatórium": {
    "spolu": 16,
-   "verejný rozvrh": 5,
-   "len zvonenie": 5,
+   "verejný rozvrh": 4,
+   "len zvonenie": 6,
    "nenájdené": 6,
    "predvolene": 0,
    "pokrytie": 10
@@ -294,24 +294,24 @@
   "ZŠ obecná": {
    "spolu": 1776,
    "verejný rozvrh": 1021,
-   "len zvonenie": 438,
-   "nenájdené": 317,
+   "len zvonenie": 439,
+   "nenájdené": 316,
    "predvolene": 47,
-   "pokrytie": 1412
+   "pokrytie": 1413
   },
   "SŠ krajská": {
-   "spolu": 397,
-   "verejný rozvrh": 199,
-   "len zvonenie": 120,
-   "nenájdené": 78,
+   "spolu": 389,
+   "verejný rozvrh": 194,
+   "len zvonenie": 118,
+   "nenájdené": 77,
    "predvolene": 0,
-   "pokrytie": 319
+   "pokrytie": 312
   },
   "SŠ súkromná": {
-   "spolu": 133,
-   "verejný rozvrh": 50,
-   "len zvonenie": 28,
-   "nenájdené": 55,
+   "spolu": 134,
+   "verejný rozvrh": 49,
+   "len zvonenie": 29,
+   "nenájdené": 56,
    "predvolene": 1,
    "pokrytie": 77
   },
@@ -371,7 +371,7 @@
    "predvolene": 0,
    "pokrytie": 3
   },
-  "SŠ iná": {
+  "SŠ 8": {
    "spolu": 1,
    "verejný rozvrh": 1,
    "len zvonenie": 0,
@@ -382,28 +382,28 @@
  },
  "zdrojeZvonenia": {
   "EduPage API (rozvrh)": {
-   "spolu": 1462,
-   "verejný rozvrh": 1462,
+   "spolu": 1456,
+   "verejný rozvrh": 1456,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1410
+   "pokrytie": 1404
   },
   "nenájdené": {
-   "spolu": 591,
+   "spolu": 590,
    "verejný rozvrh": 0,
    "len zvonenie": 0,
-   "nenájdené": 591,
+   "nenájdené": 590,
    "predvolene": 0,
    "pokrytie": 0
   },
   "EduPage widget na titulke": {
-   "spolu": 492,
+   "spolu": 494,
    "verejný rozvrh": 0,
-   "len zvonenie": 492,
+   "len zvonenie": 494,
    "nenájdené": 0,
    "predvolene": 0,
-   "pokrytie": 492
+   "pokrytie": 494
   },
   "text stránky na EduPage (súbor)": {
    "spolu": 107,
@@ -438,12 +438,12 @@
    "pokrytie": 11
   },
   "web školy (súbor)": {
-   "spolu": 9,
+   "spolu": 7,
    "verejný rozvrh": 0,
-   "len zvonenie": 9,
+   "len zvonenie": 7,
    "nenájdené": 0,
    "predvolene": 0,
-   "pokrytie": 9
+   "pokrytie": 7
   },
   "text podstránky webu školy": {
    "spolu": 6,
@@ -472,34 +472,34 @@
  },
  "stavy": {
   "verejny": {
-   "spolu": 1462,
-   "verejný rozvrh": 1462,
+   "spolu": 1456,
+   "verejný rozvrh": 1456,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1410
+   "pokrytie": 1404
   },
   "len_prihlasenie": {
-   "spolu": 999,
+   "spolu": 1000,
    "verejný rozvrh": 0,
-   "len zvonenie": 618,
+   "len zvonenie": 619,
    "nenájdené": 381,
    "predvolene": 0,
-   "pokrytie": 618
+   "pokrytie": 619
   },
   "bez_rozvrhu": {
-   "spolu": 155,
+   "spolu": 152,
    "verejný rozvrh": 0,
    "len zvonenie": 53,
-   "nenájdené": 102,
+   "nenájdené": 99,
    "predvolene": 0,
    "pokrytie": 53
   },
   "bez_edupage": {
-   "spolu": 121,
+   "spolu": 123,
    "verejný rozvrh": 0,
    "len zvonenie": 17,
-   "nenájdené": 104,
+   "nenájdené": 106,
    "predvolene": 0,
    "pokrytie": 17
   },
@@ -510,14 +510,6 @@
    "nenájdené": 4,
    "predvolene": 0,
    "pokrytie": 5
-  },
-  "chyba": {
-   "spolu": 1,
-   "verejný rozvrh": 0,
-   "len zvonenie": 1,
-   "nenájdené": 0,
-   "predvolene": 0,
-   "pokrytie": 1
   }
  },
  "inySystem": {
@@ -639,15 +631,6 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100000975",
-   "nazov": "Stredná odborná škola technická",
-   "miesto": "Bratislava-Petržalka",
-   "kraj": "Bratislavský",
-   "web": "www.sosvranovska.sk",
-   "web_stav": 0
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100000182",
    "nazov": "Súkromná stredná športová škola GAUDEAMUS",
    "miesto": "Bratislava-Podunajské Bis",
@@ -671,6 +654,24 @@
    "miesto": "Bratislava-Podunajské Bis",
    "kraj": "Bratislavský",
    "web": "www.dudva.sk",
+   "web_stav": 200
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100021208",
+   "nazov": "Súkromné gymnázium EISB",
+   "miesto": "Bratislava-Ružinov",
+   "kraj": "Bratislavský",
+   "web": "https://eisbratislava.org/",
+   "web_stav": 200
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100018901",
+   "nazov": "Súkromné gymnázium Quality Schools International ako organizačná zložka Súkromnej spojenej školy Quality Schools Interna",
+   "miesto": "Šamorín",
+   "kraj": "Bratislavský",
+   "web": "https://bratislava.qsi.org/",
    "web_stav": 200
   },
   {
@@ -783,6 +784,21 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100020795",
+   "nazov": "Stredná odborná škola a Hotelová akadémia Otta Brucknera",
+   "miesto": "Kežmarok",
+   "kraj": "Prešovský",
+   "web": "https://garbina.edupage.org/",
+   "zamietnute": [
+    {
+     "sub": "garbina",
+     "zdroj": "register",
+     "dovod": "HTTP 0"
+    }
+   ]
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100012259",
    "nazov": "Praktická škola internátna ako organizačná zložka Spojenej školy internátnej",
    "miesto": "Levoča",
@@ -861,15 +877,6 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100018901",
-   "nazov": "Súkromné gymnázium Quality Schools International ako organizačná zložka Súkromnej spojenej školy Quality Schools Interna",
-   "miesto": "Šamorín",
-   "kraj": "Trnavský",
-   "web": "https://bratislava.qsi.org/",
-   "web_stav": 200
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100002567",
    "nazov": "Praktická škola internátna ako organizačná zložka Spojenej školy",
    "miesto": "Senica",
@@ -934,6 +941,14 @@
    "eduid": "100020781",
    "nazov": "Stredná odborná škola stavebná a Stredná odborná škola agropotravinárska a technická",
    "miesto": "Liptovský Mikuláš",
+   "kraj": "Žilinský",
+   "web": null
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100021004",
+   "nazov": "Gymnázium Viliama Paulinyho - Tótha, Obchodná akadémia a Stredná zdravotnícka škola",
+   "miesto": "Martin",
    "kraj": "Žilinský",
    "web": null
   },
@@ -1726,6 +1741,14 @@
   },
   {
    "stupen": "SŠ",
+   "eduid": "100020984",
+   "nazov": "Gymnázium ako organizačná zložka Spojenej školy Kolégia Antona Neuwirtha",
+   "miesto": "Bratislava-Staré Mesto",
+   "sub": "citadela",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
    "eduid": "100000180",
    "nazov": "Súkromné gymnázium GALILEO SCHOOL",
    "miesto": "Bratislava-Podunajské Bis",
@@ -1822,18 +1845,18 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100001827",
-   "nazov": "Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium",
-   "miesto": "Šamorín",
-   "sub": "madach",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100020238",
    "nazov": "Gymnázium M.R. Štefánika ako organizačná zložka Gymnázia M. R. Štefánika a Základnej školy",
    "miesto": "Šamorín",
    "sub": "gymmrssam",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100001827",
+   "nazov": "Gymnázium Imre Madácha s vyučovacím jazykom maďarským - Madách Imre Magyar Tanítási Nyelvű Gimnázium",
+   "miesto": "Šamorín",
+   "sub": "madach",
    "stav": "len_prihlasenie"
   },
   {
@@ -1994,6 +2017,14 @@
    "nazov": "Gymnázium arm. gen. Ludvíka Svobodu",
    "miesto": "Humenné",
    "sub": "gaglshe",
+   "stav": "len_prihlasenie"
+  },
+  {
+   "stupen": "SŠ",
+   "eduid": "100020983",
+   "nazov": "Gymnázium Pavla Országha Hviezdoslava a Škola umeleckého priemyslu",
+   "miesto": "Kežmarok",
+   "sub": "gpohsupkk",
    "stav": "len_prihlasenie"
   },
   {
@@ -2218,14 +2249,6 @@
    "nazov": "Stredná odborná škola kaderníctva a vizážistiky",
    "miesto": "Bratislava-Ružinov",
    "sub": "beautycare",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100020654",
-   "nazov": "Škola umeleckého priemyslu",
-   "miesto": "Bratislava-Ružinov",
-   "sub": "tokajicka",
    "stav": "len_prihlasenie"
   },
   {
@@ -2478,8 +2501,8 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100017459",
-   "nazov": "Spojená škola",
+   "eduid": "100021236",
+   "nazov": "Stredná odborná škola polytechnická, Stredná odborná škola obchodu a služieb, Obchodná akadémia a Škola umeleckého priem",
    "miesto": "Ružomberok",
    "sub": "zssos",
    "stav": "len_prihlasenie"
@@ -2554,22 +2577,6 @@
    "nazov": "Hotelová akadémia",
    "miesto": "Humenné",
    "sub": "hahe",
-   "stav": "len_prihlasenie"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100012031",
-   "nazov": "Hotelová akadémia Otta Brucknera",
-   "miesto": "Kežmarok",
-   "sub": "haobkk",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
-   "eduid": "100012044",
-   "nazov": "Škola umeleckého priemyslu",
-   "miesto": "Kežmarok",
-   "sub": "gpohsupkk",
    "stav": "len_prihlasenie"
   },
   {
@@ -2862,14 +2869,6 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100012628",
-   "nazov": "Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej",
-   "miesto": "Červenica",
-   "sub": "essicervenica",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "SŠ",
    "eduid": "100017827",
    "nazov": "Súkromná praktická škola ako organizačná zložka Súkromnej spojenej školy",
    "miesto": "Prešov",
@@ -2878,11 +2877,11 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100017290",
-   "nazov": "Súkromné odborné učilište ELBA",
-   "miesto": "Svinia",
-   "sub": "souelba",
-   "stav": "len_prihlasenie"
+   "eduid": "100012628",
+   "nazov": "Evanjelická praktická škola internátna ako organizačná zložka Evanjelickej spojenej školy internátnej",
+   "miesto": "Červenica",
+   "sub": "essicervenica",
+   "stav": "bez_rozvrhu"
   },
   {
    "stupen": "SŠ",
@@ -2934,11 +2933,11 @@
   },
   {
    "stupen": "SŠ",
-   "eduid": "100020362",
-   "nazov": "Praktická škola",
+   "eduid": "100020995",
+   "nazov": "Praktická škola ako organizačná zložka Spojenej školy",
    "miesto": "Sečovce",
-   "sub": "pssecovce",
-   "stav": "bez_rozvrhu"
+   "sub": "szssecovce",
+   "stav": "len_prihlasenie"
   },
   {
    "stupen": "ZŠ",
@@ -4810,14 +4809,6 @@
    "nazov": "Základná škola",
    "miesto": "Hankovce",
    "sub": "76476892",
-   "stav": "bez_rozvrhu"
-  },
-  {
-   "stupen": "ZŠ",
-   "eduid": "100011613",
-   "nazov": "Základná škola",
-   "miesto": "Lascov",
-   "sub": "zslascov11",
    "stav": "bez_rozvrhu"
   },
   {
