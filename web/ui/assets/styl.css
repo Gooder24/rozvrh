@@ -353,7 +353,7 @@ h2 .beta-znak{font-size:.7rem}
 .pl-bloky .pole{padding:3px 6px}
 .pl-bloky li.kolizia{box-shadow:inset 3px 0 0 var(--pero);padding-left:8px}
 .pl-pozor{color:var(--pero);margin-top:.4rem}
-.mr-den ul li.pl-C{background:var(--hodina-slaba)}
+.mr-den ul li:is(.pl-C,.pl-S){background:var(--hodina-slaba)}
 .mr-den ul li.pl-L{background:var(--list);box-shadow:inset 0 0 0 1.5px var(--hodina)}
 .mr-den ul li.kolizia{box-shadow:inset 0 0 0 2px var(--pero)}
 .st.pl-p{background:var(--bunka);box-shadow:inset 0 0 0 1px var(--stvorcek)}

@@ -286,8 +286,8 @@ export const oProjekte = (d: OProjekte) => {
 
 // Vysoké školy (beta) ------------------------------------------------------------------------------------------
 const kredity = (n: number) => sklonuj(n, "kredit", "kredity", "kreditov");
-const rozsahPredmetu = (p: VsPredmet) => [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"]]
-  .filter(([k]) => p.hodiny[k as "P"] > 0).map(([k, co]) => `${co} ${p.hodiny[k as "P"]}\u00a0h`).join(", ") || "bez pravidelnej výučby";
+const rozsahPredmetu = ({ hodiny: h }: VsPredmet) => (h ? ([["P", "prednáška"], ["S", "seminár"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"]] as const)
+  .filter(([k]) => (h[k] ?? 0) > 0).map(([k, co]) => `${co} ${String(h[k]).replace(".", ",")}\u00a0h`).join(", ") || "bez pravidelnej výučby" : "týždenný rozsah list neuvádza");
 const semestre = (p: { predmety: VsPredmet[] }) => [...new Set(p.predmety.map((x) => `${x.rocnik}|${x.semester}`))]
   .map((k) => { const [r, s] = k.split("|"); return { rocnik: Number(r), semester: s as VsPredmet["semester"] }; })
   .sort((a, b) => a.rocnik - b.rocnik || Number(a.semester === "letný") - Number(b.semester === "letný"));
@@ -311,6 +311,7 @@ const ucia = (z: VsOsoba[]) => `<dl class="udaje" data-nosnippet>${[...new Set(z
 /** Predmet: riadok s tým hlavným, po rozkliknutí kto ho učí a ako prebieha. */
 const predmetVs = (x: VsPredmet) => `<li><details><summary><span class="nz">${esc(x.nazov)}${x.skratka ? ` <small>${esc(x.skratka)}</small>` : ""}</span><span class="kr">${kredity(x.kredity)}</span><small>${esc(x.typ)} · ${esc(rozsahPredmetu(x))}${x.ukoncenie ? ` · ${esc(ukonci(x))}` : ""}</small></summary><div class="il">
 ${x.ucia?.length ? `<section><h4>Kto predmet učí</h4>${ucia(x.ucia)}</section>` : ""}
+${x.podmienky ? `<section><h4>Podmienky</h4>${odseky(x.podmienky)}</section>` : ""}
 ${x.priebezne ? `<section><h4>Počas semestra</h4>${odseky(x.priebezne)}</section>` : ""}
 ${x.zaverecne ? `<section><h4>Na konci</h4>${odseky(x.zaverecne)}</section>` : ""}
 ${x.vahy?.length ? `<section><h4>Z čoho je známka</h4><ul class="vahy">${x.vahy.map((v) => `<li><span>${esc(v.co)}</span><b>${String(v.percent).replace(".", ",")} %</b><i aria-hidden="true" style="--p:${Math.min(v.percent, 100) / 100}"></i></li>`).join("")}</ul></section>` : ""}

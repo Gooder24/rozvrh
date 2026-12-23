@@ -1,48 +1,52 @@
-// Vysoké školy (beta): študijný program z informačných listov predmetov (PDF fakulty) do data/vs/<id>.json.
-//   bun prieskum/vs.ts data/vs/zdroj/uniza-sjf-avs-ing.pdf
-// PDF stiahni ručne cez deň (1 súbor, robots fakulty to dovoľuje) do data/vs/zdroj/ (nie je v gite).
-// Do JSON ide len predmet, kód, povinnosť, kredity, semester a rozsah; garant ani vyučujúci nie.
-import { basename } from "node:path";
+// Vysoké školy (beta): študijné programy z verejných informačných listov predmetov (PDF) do data/vs/<id>.json.
+//   bun prieskum/vs.ts            všetky programy zo zoznamu
+//   bun prieskum/vs.ts uniza-…    len vybrané
+// Zber beží cez deň, 1 požiadavka za sekundu, podľa robots.txt (vzdelavanie.uniza.sk roboty zakazuje, preto len PDF fakulty).
+// Vyučujúci idú do data/vs/ucia/<id>.json mimo gitu (web/vs.ts); kontakty ani nič iné o ľuďoch sa neberie.
+import { mkdir } from "node:fs/promises";
+import type { VsOsoba, VsProgram } from "../web/typy";
+import { cezDen } from "./historia";
+import { listyUniza } from "./list";
+import { nastavUA, stiahni, UA_DOKUMENTY, zamkni } from "./sonda";
 
-type Predmet = { kod: string; nazov: string; skratka: string | null; typ: "povinný" | "povinne voliteľný" | "výberový";
-  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; hodiny: { P: number; C: number; L: number } };
-
-/** Známe programy: kde je zdroj a ako sa volá. Nový program = nový riadok tu a PDF v data/vs/zdroj/. */
-const PROGRAMY: Record<string, { skola: string; skratkaSkoly: string; fakulta: string; program: string; stupen: string; forma: string; roky: number; zdroj: string }> = {
-  "uniza-sjf-avs-ing": {
-    skola: "Žilinská univerzita v Žiline", skratkaSkoly: "UNIZA", fakulta: "Strojnícka fakulta",
-    program: "Automatizované výrobné systémy", stupen: "Ing. (2. stupeň)", forma: "denná", roky: 2,
-    zdroj: "https://www.fstroj.uniza.sk/images/pdf/akreditacia/AVS-II__D_Informacne-listy-predmetov.pdf",
-  },
+type Popis = Omit<VsProgram, "id" | "stiahnute" | "predmety">;
+const SJF = { skola: "Žilinská univerzita v Žiline", skratkaSkoly: "UNIZA", fakulta: "Strojnícka fakulta", forma: "denná" };
+const ING = { stupen: "Ing. (2. stupeň)", roky: 2 }, BC = { stupen: "Bc. (1. stupeň)", roky: 3 };
+const AKR = "https://www.fstroj.uniza.sk/images/pdf/akreditacia/";
+/** Nový program = nový riadok s adresou PDF, v ktorom sú listy všetkých jeho predmetov. */
+const UNIZA: Record<string, Popis> = {
+  "uniza-sjf-avs-ing": { ...SJF, ...ING, program: "Automatizované výrobné systémy", zdroj: `${AKR}AVS-II__D_Informacne-listy-predmetov.pdf` },
 };
 
-const subor = process.argv[2];
-const id = subor ? basename(subor, ".pdf") : "";
-const program = PROGRAMY[id];
-if (!subor || !program) throw new Error(`Použitie: bun prieskum/vs.ts data/vs/zdroj/<id>.pdf (známe: ${Object.keys(PROGRAMY).join(", ")})`);
-
-const p = Bun.spawnSync(["pdftotext", "-layout", subor, "-"], { stdout: "pipe", stderr: "pipe" });
-if (p.exitCode !== 0) throw new Error(`pdftotext: ${p.stderr.toString()}`);
-const text = p.stdout.toString();
-
-const cislo = (s: string | undefined) => Number((s ?? "0").replace(",", "."));
-const predmety: Predmet[] = [];
-for (const list of text.split(/(?=Kód predmetu:)/).slice(1)) {
-  const kod = list.match(/Kód predmetu:\s*(\S+)/)?.[1];
-  // Dlhý názov pokračuje na ďalšom riadku („…systémoch“ / „(AVMS)“), až po „Povinnosť predmetu“.
-  const nazovCely = list.match(/Názov predmetu:\s*([\s\S]*?)\n\s*Povinnosť predmetu:/)?.[1]?.replace(/\s+/g, " ").trim();
-  const typ = list.match(/Povinnosť predmetu:\s*(povinne voliteľný|povinný|výberový)/)?.[1] as Predmet["typ"] | undefined;
-  const sem = list.match(/Odporúčaný semester\/trimester štúdia:\s*(zimný|letný),\s*(\d)\.\s*ročník/);
-  if (!kod || !nazovCely || !typ || !sem) throw new Error(`Neúplný list predmetu ${kod ?? "?"}`);
-  const [, nazov, skratka] = nazovCely.match(/^(.*?)\s*(?:\(([^()]+)\))?$/)!;
-  predmety.push({
-    kod, nazov: nazov!, skratka: skratka ?? null, typ,
-    ukoncenie: list.match(/Ukončenie:\s*([^\n;]+)/)?.[1]?.trim() ?? "",
-    kredity: cislo(list.match(/Počet kreditov:\s*([\d.,]+)/)?.[1]),
-    rocnik: Number(sem[2]), semester: sem[1] as Predmet["semester"],
-    hodiny: { P: cislo(list.match(/Prednášky:\s*([\d.,]+)/)?.[1]), C: cislo(list.match(/Cvičenia:\s*([\d.,]+)/)?.[1]), L: cislo(list.match(/Lab\.\s*cvičenia:?\s*([\d.,]+)/)?.[1]) },
-  });
+/** Text celého PDF (stiahni() číta len prvých 30 strán). */
+async function textCeleho(data: Uint8Array) {
+  await mkdir("data/tmp", { recursive: true });
+  const subor = `data/tmp/${crypto.randomUUID()}.pdf`;
+  await Bun.write(subor, data);
+  try {
+    const p = Bun.spawn(["pdftotext", "-q", "-layout", "-l", "900", subor, "-"], { stdout: "pipe", stderr: "ignore", timeout: 60_000, killSignal: "SIGKILL" });
+    return await new Response(p.stdout).text();
+  } finally { await Bun.file(subor).delete().catch(() => {}); }
 }
-if (predmety.length < 10) throw new Error(`Len ${predmety.length} predmetov, formát PDF sa asi zmenil.`);
-await Bun.write(`data/vs/${id}.json`, JSON.stringify({ id, ...program, stiahnute: new Date().toISOString().slice(0, 10), predmety }, null, 1) + "\n");
-console.log(`data/vs/${id}.json: ${predmety.length} predmetov`);
+
+async function uloz(id: string, popis: Popis, v: { predmety: VsProgram["predmety"]; ucia: Record<string, VsOsoba[]>; vynechane: string[] }) {
+  // Keď sa neprečíta desatina listov, zmenil sa formát: starý súbor ostáva.
+  if (v.predmety.length < 10 || v.vynechane.length > v.predmety.length / 10) { console.log(`${id}: NEULOŽENÉ, ${v.predmety.length} predmetov, neprečítané ${v.vynechane.length}: ${v.vynechane.slice(0, 8).join(", ")}`); return; }
+  await Bun.write(`data/vs/${id}.json`, JSON.stringify({ id, ...popis, stiahnute: new Date().toISOString().slice(0, 10), predmety: v.predmety } satisfies VsProgram, null, 1) + "\n");
+  await Bun.write(`data/vs/ucia/${id}.json`, JSON.stringify(v.ucia, null, 1));
+  const s = v.predmety.filter((x) => v.ucia[x.kod]?.length).length;
+  console.log(`${id}: ${v.predmety.length} predmetov, s vyučujúcim ${s}, so stupnicou ${v.predmety.filter((x) => x.stupnica).length}${v.vynechane.length ? `, neprečítané ${v.vynechane.join(", ")}` : ""}`);
+}
+
+if (import.meta.main) {
+  if (!cezDen()) { console.log("zber beží len od 7:00 do 21:00"); process.exit(0); }
+  zamkni();
+  nastavUA(UA_DOKUMENTY);
+  const chcem = process.argv.slice(2);
+  for (const [id, popis] of Object.entries(UNIZA)) {
+    if (chcem.length && !chcem.includes(id)) continue;
+    const p = await stiahni(popis.zdroj);
+    if (!p.ok || !p.pdf) { console.log(`${id}: nestiahnuté (${p.status} ${"chyba" in p ? p.chyba : ""})`); continue; }
+    await uloz(id, popis, listyUniza(await textCeleho(p.data), popis.zdroj));
+  }
+}

@@ -55,11 +55,14 @@ export type VsKratko = { id: string; skola: string; skratkaSkoly: string; fakult
 export type VsOsoba = { meno: string; uloha: string };
 /** Vysoká škola (beta): študijný program z informačných listov predmetov, data/vs/<id>.json (prieskum/vs.ts). */
 export type VsPredmet = { kod: string; nazov: string; skratka: string | null; typ: "povinný" | "povinne voliteľný" | "výberový";
-  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; hodiny: { P: number; C: number; L: number };
+  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; /** Týždenne: prednáška, cvičenie, laboratórne cvičenie, seminár; null = list ich neuvádza. */
+  hodiny: { P: number; C: number; L: number; S?: number } | null;
   /** Informačný list predmetu a deň jeho poslednej zmeny (RRRR-MM-DD). */
   url?: string; zmenene?: string | null;
   /** Doslovný text podmienok z informačného listu; null = list ho nemá. */
   priebezne?: string | null; zaverecne?: string | null;
+  /** Podmienky v celku, keď ich list nedelí na priebežné a záverečné. */
+  podmienky?: string | null;
   vahy?: { co: string; percent: number }[];
   stupnica?: { znamka: string; rozsah: string }[];
   ucia?: VsOsoba[] };

@@ -579,8 +579,9 @@ if (planovac?.dataset.src) {
   const zdroj = planovac.dataset.src;
   const DNI = ["Pondelok", "Utorok", "Streda", "Štvrtok", "Piatok"];
   const OD = 7, DO = 20; // hodiny v mriežke 7:00–20:00
-  const DRUHY = [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"]] as const;
+  const DRUHY = [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"], ["S", "seminár"]] as const;
   type Druh = (typeof DRUHY)[number][0];
+  const tyzdenne1 = (x: VsPredmet, k: Druh) => x.hodiny?.[k] ?? 0;
   type BlokVs = { id: string; predmet: VsPredmet; druh: Druh; dlzka: number };
   type Stav = { sem: string; vybrane: string[]; casy: Record<string, { den: number; od: number }> };
   const pamat = `vs:${zdroj}`;
@@ -597,8 +598,8 @@ if (planovac?.dataset.src) {
 
     const vSemestri = () => p.predmety.filter((x) => `${x.rocnik}|${x.semester}` === stav.sem);
     const zvolene = () => vSemestri().filter((x) => x.typ === "povinný" || stav.vybrane.includes(x.kod));
-    const bloky = (): BlokVs[] => zvolene().flatMap((x) => DRUHY.filter(([k]) => x.hodiny[k] > 0)
-      .map(([k]) => ({ id: `${x.kod}:${k}`, predmet: x, druh: k, dlzka: Math.max(1, Math.round(x.hodiny[k])) })));
+    const bloky = (): BlokVs[] => zvolene().flatMap((x) => DRUHY.filter(([k]) => tyzdenne1(x, k) > 0)
+      .map(([k]) => ({ id: `${x.kod}:${k}`, predmet: x, druh: k, dlzka: Math.max(1, Math.round(tyzdenne1(x, k))) })));
     const kolizie = (b: BlokVs[]) => {
       const zle = new Set<string>();
       for (const x of b) for (const y of b) {
@@ -648,7 +649,7 @@ if (planovac?.dataset.src) {
 <div class="pl-meter" aria-hidden="true"><i style="--p:${Math.min(sucet / 30, 1.2)}"></i></div>
 ${([["povinný", "Povinné"], ["povinne voliteľný", "Povinne voliteľné"], ["výberový", "Výberové"]] as const).map(([typ, nadpis]) => {
         const z2 = v.filter((x) => x.typ === typ);
-        return z2.length ? `<h3>${nadpis}</h3><ul class="pl-zoznam">${z2.map((x) => `<li><label><input type="checkbox" data-kod="${esc(x.kod)}"${typ === "povinný" || stav.vybrane.includes(x.kod) ? " checked" : ""}${typ === "povinný" ? " disabled" : ""}> <span>${esc(x.nazov)}<small>${x.kredity} kr · ${DRUHY.filter(([k]) => x.hodiny[k] > 0).map(([k]) => `${k}${x.hodiny[k]}`).join(" ") || "bez výučby"} · ${esc(x.ukoncenie.toLowerCase())}</small></span></label></li>`).join("")}</ul>` : "";
+        return z2.length ? `<h3>${nadpis}</h3><ul class="pl-zoznam">${z2.map((x) => `<li><label><input type="checkbox" data-kod="${esc(x.kod)}"${typ === "povinný" || stav.vybrane.includes(x.kod) ? " checked" : ""}${typ === "povinný" ? " disabled" : ""}> <span>${esc(x.nazov)}<small>${x.kredity} kr · ${DRUHY.filter(([k]) => tyzdenne1(x, k) > 0).map(([k]) => `${k}${tyzdenne1(x, k)}`).join(" ") || (x.hodiny ? "bez výučby" : "rozsah neuvedený")}${x.ukoncenie ? ` · ${esc(x.ukoncenie.toLowerCase())}` : ""}</small></span></label></li>`).join("")}</ul>` : "";
       }).join("")}
 </div>
 <div class="pl-casy"><h3>Časy blokov</h3>

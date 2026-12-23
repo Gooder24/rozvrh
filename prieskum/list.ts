@@ -101,3 +101,86 @@ export function hodnotenie(list: string): Pick<VsPredmet, "priebezne" | "zaverec
     ...(v ? { vahy: v } : {}), ...(s ? { stupnica: s } : {}),
   };
 }
+
+// Žilinská univerzita -----------------------------------------------------------------------------------------
+
+/** Všetky listy z PDF Žilinskej univerzity: predmety a vyučujúci podľa kódu. Neúplný list sa vynechá a spočíta. */
+export function listyUniza(text: string, url: string) {
+  const predmety: VsPredmet[] = [], ucia: Record<string, VsOsoba[]> = {}, vynechane: string[] = [];
+  for (const l of text.replace(/\f/g, "\n").split(/(?=Kód predmetu:)/).slice(1)) {
+    const kod = l.match(/Kód predmetu:\s*(\S+)/)?.[1];
+    // Dlhý názov pokračuje na ďalšom riadku, až po „Povinnosť predmetu“.
+    const cely = l.match(/Názov predmetu:\s*([\s\S]*?)\n\s*Povinnosť predmetu:/)?.[1];
+    const typ = l.match(/Povinnosť predmetu:\s*(povinne voliteľný|povinný|výberový)/)?.[1] as VsPredmet["typ"] | undefined;
+    const sem = l.match(/Odporúčaný semester\/trimester štúdia:\s*(zimný|letný),\s*(\d)\.\s*ročník/);
+    const kredity = l.match(/Počet kreditov:\s*([\d.,]+)/)?.[1];
+    if (!kod || !cely || !typ || !sem || !kredity) { vynechane.push(kod ?? "?"); continue; }
+    const [, nazov, skratka] = jeden(cely).match(/^(.*?)\s*(?:\(([^()]+)\))?$/)!;
+    const hodin = (r: RegExp) => cislo(l.match(r)?.[1]);
+    const rocnik = Number(sem[2]), semester = sem[1] as VsPredmet["semester"];
+    if (predmety.some((x) => x.kod === kod && x.rocnik === rocnik && x.semester === semester)) continue;
+    predmety.push({
+      kod, nazov: nazov!, skratka: skratka ?? null, typ, ukoncenie: jeden(l.match(/Ukončenie:\s*([^\n;]+)/)?.[1] ?? ""), kredity: cislo(kredity), rocnik, semester,
+      hodiny: { P: hodin(/Prednášky:\s*([\d.,]+)/), C: hodin(/Cvičenia:\s*([\d.,]+)/), L: hodin(/Lab\.\s*cvičenia:?\s*([\d.,]+)/) },
+      url, zmenene: l.match(/Dátum poslednej zmeny:\s*(\d{4}-\d{2}-\d{2})/)?.[1] ?? null, ...hodnotenie(l),
+    });
+    ucia[kod] = osoby([...(medzi(l, /\nVyučujúci:/, /\nDátum/) ?? "").split("\n"), ...(l.match(/\nGarant predmetu:[^\n]*/g) ?? [])]);
+  }
+  return { predmety, ucia, vynechane };
+}
+
+// Univerzita Komenského (AiS2) -------------------------------------------------------------------------------
+
+/** „RNDr. A B, PhD., doc. Mgr. C D“: tituly za čiarkou patria k predošlému menu. Úloha v liste nie je, ostáva „vyučujúci“. */
+export function mena(t: string): VsOsoba[] {
+  const out: string[] = [];
+  for (const k of jeden(t).split(",").map((x) => x.trim()).filter(Boolean)) {
+    if (out.length && /^(?:PhD|CSc|DrSc|Dr|MBA|MPH|ArtD|LL\.? ?M|MSc|M\.? ?A|DiS|Ph\.? ?D|univ\. prof|mim\. prof|h\. ?c)\.?$/i.test(k)) out[out.length - 1] += `, ${k}`;
+    else out.push(k);
+  }
+  return [...new Set(out)].filter(jeMeno).map((meno) => ({ meno, uloha: "vyučujúci" }));
+}
+
+/** „A 90%, B 80%, C 70%, D 60%, E 50%“: dolné hranice; Fx sa uvedie, len keď ho list uvádza. */
+export function stupnicaHranic(t: string): { znamka: string; rozsah: string }[] | null {
+  const m = jeden(t).match(/stupnica hodnotenia:\s*A\s*(\d+)\s*%[,;]?\s*B\s*(\d+)\s*%[,;]?\s*C\s*(\d+)\s*%[,;]?\s*D\s*(\d+)\s*%[,;]?\s*E\s*(\d+)\s*%(?:[,;]?\s*F[xX]\s*<\s*(\d+)\s*%)?/);
+  if (!m) return null;
+  const h = m.slice(1, 6).map(Number);
+  if (h[0]! > 100 || h.some((x, i) => i > 0 && x >= h[i - 1]!)) return null;
+  return [...h.map((x, i) => ({ znamka: "ABCDE"[i]!, rozsah: `od ${x} %` })), ...(m[6] && Number(m[6]) === h[4] ? [{ znamka: "FX", rozsah: `menej ako ${m[6]} %` }] : [])];
+}
+
+const FORMY: [RegExp, "P" | "C" | "L" | "S"][] = [[/^predn/i, "P"], [/^lab/i, "L"], [/^semin/i, "S"], [/^cvi/i, "C"]];
+export type ListUk = { kod: string; rok: string | null; nazov: string; kredity: number; semestre: number[]; hodiny: VsPredmet["hodiny"] | null;
+  zmenene: string | null; ucia: VsOsoba[] } & Pick<VsPredmet, "podmienky" | "vahy" | "stupnica">;
+
+/** Jeden informačný list z AiS2; bez kódu, názvu alebo kreditov null. */
+export function listUk(cely: string): ListUk | null {
+  const list = cely.replace(/^\s*Strana: \d+\s*$/gm, "").replace(/\f/g, "\n");
+  const hlava = medzi(list, /Kód predmetu:\s+Názov predmetu:[^\n]*\n/, /\n\s*(?:Druh, rozsah|Počet kreditov)/);
+  const m = hlava?.match(/^\s*(\S+)\s+([\s\S]+)$/);
+  const kredity = list.match(/Počet kreditov:\s*(\d+(?:[.,]\d+)?)/)?.[1];
+  if (!m || !kredity) return null;
+  const kod = m[1]!.split("/").slice(1).join("/") || m[1]!;
+  const formy = (list.match(/Forma výučby:\s*([^\n]+)/)?.[1] ?? "").split("/").map((x) => x.trim()).filter(Boolean);
+  const tyzdenne = (list.match(/Týždenný:\s*([\d.,/ ]+?)\s*(?:Za obdobie|\n)/)?.[1] ?? "").split("/").map((x) => cislo(x.trim()));
+  // Forma, ktorú nepoznáme (kurz, prax, projekt), alebo iný počet foriem a hodín: rozsah sa neuvedie, nehádame.
+  const druhy = formy.map((f) => FORMY.find(([r]) => r.test(f))?.[1]);
+  const hodiny = formy.length && druhy.every(Boolean) && formy.length === tyzdenne.length ? { P: 0, C: 0, L: 0 } as VsPredmet["hodiny"] : null;
+  if (hodiny) druhy.forEach((d, i) => { hodiny[d!] = (hodiny[d!] ?? 0) + tyzdenne[i]!; });
+  const podm = medzi(list, /Podmienky na absolvovanie predmetu:/, /\n\s*Výsledky vzdelávania:/) ?? "";
+  const cisto = podm.replace(/^\s*Orientačná stupnica hodnotenia:[^\n]*(?:\n\s*[A-F][xX]?\s*<?\s*\d[^\n]*)*/gm, "").replace(/^\s*Váha priebežného \/ záverečného hodnotenia:\s*\d+\s*\/\s*\d+\s*$/gm, "")
+    .replace(/\S+@\S+/g, "").replace(/(https?:\/\/\S*[-/])\n\s*(?=[a-z\d])/g, "$1");
+  const v = podm.match(/Váha priebežného \/ záverečného hodnotenia:\s*(\d+)\s*\/\s*(\d+)\s*$/m);
+  const s = stupnicaHranic(podm) ?? stupnicaVs(podm);
+  const d = list.match(/Dátum poslednej zmeny:\s*(\d{2})\.(\d{2})\.(\d{4})/);
+  return {
+    kod, rok: list.match(/Akademický rok:\s*(\d{4}\/\d{4})/)?.[1] ?? null, nazov: jeden(m[2]!), kredity: cislo(kredity),
+    semestre: [...(list.match(/Odporúčaný semester\/trimester štúdia:([^\n]*)/)?.[1] ?? "").matchAll(/(\d{1,2})\./g)].map((x) => Number(x[1])),
+    hodiny, zmenene: d ? `${d[3]}-${d[2]}-${d[1]}` : null,
+    ucia: mena(medzi(list, /\n\s*Vyučujúci:/, /\n\s*Dátum poslednej zmeny/) ?? ""),
+    podmienky: odsek(cisto.replace(/^\s*(Priebežné hodnotenie|Záverečné hodnotenie|Skúška|Záverečná skúška)\s*:/gm, "\n$1:")),
+    ...(v && Number(v[1]) + Number(v[2]) === 100 ? { vahy: [{ co: "priebežné hodnotenie", percent: Number(v[1]) }, { co: "záverečné hodnotenie", percent: Number(v[2]) }].filter((x) => x.percent) } : {}),
+    ...(s ? { stupnica: s } : {}),
+  };
+}
