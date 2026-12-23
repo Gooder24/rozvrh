@@ -49,7 +49,7 @@ function over(z: Riadok[], text: string): Stupnica | null {
   const j = new Set(z.map((x) => x.r.jednotka).filter(Boolean));
   if (j.size > 1) return null;
   const max = z[0]!.r.do;
-  const jedn = [...j][0] ?? (max === 100 && /%|percent/i.test(text) ? "%" : /bod/i.test(text) ? "body" : null);
+  const jedn = [...j][0] ?? (max === 100 && /%|percent/i.test(bez(text)) ? "%" : /bod/i.test(text) ? "body" : null);
   if (!jedn || (jedn === "%" && max !== 100) || max < 10) return null;
   const riadky = z.map((x) => ({ znamka: x.znamka, od: x.r.od, do: x.r.do, ...(x.r.menej ? { menejAko: true as const } : {}) }));
   for (let i = 1; i < 5; i++) {
@@ -84,7 +84,7 @@ function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
     if (b - a > 14 || [...neciste].some((n) => n > a && n < b)) continue;
     // Stupnica zoradená od 5 po 1 je tá istá stupnica.
     const zoradene = z[0]!.znamka === 5 ? [...z].reverse() : z;
-    const s = over(zoradene, riadky.slice(Math.max(0, a - 4), b + 2).join("\n"));
+    const s = over(zoradene, riadky.slice(Math.max(0, a - 8), b + 2).join("\n"));
     if (s) { out.push({ stupnica: s, riadok: a }); i += 4; }
   }
   // b) Tabuľka naležato: riadok so známkami 1 2 3 4 5 a do troch riadkov pod ním (alebo nad ním) päť rozsahov.
@@ -112,13 +112,25 @@ const POPISY: [RegExp, string][] = [
   [/informatik/, "informatika"], [/fyzik/, "fyzika"], [/chemi/, "chémia"], [/biologi/, "biológia"], [/dejepis/, "dejepis"], [/geografi/, "geografia"],
   [/prirodoved/, "prírodoveda"], [/vlastived/, "vlastiveda"], [/obcianska nauka/, "občianska náuka"], [/telesn\S* a sport/, "telesná a športová výchova"],
   [/hudobn\S* vychov/, "hudobná výchova"], [/vytvarn\S* vychov/, "výtvarná výchova"], [/ekonomik/, "ekonomika"], [/uctovnictv/, "účtovníctvo"], [/odborn\S* predmet/, "odborné predmety"],
-  [/diktat/, "diktáty"], [/pravopisn/, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast|vyuc)/, "praktická časť"],
+  [/diktat/, "diktáty"], [/pravopisn/, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast)/, "praktická časť"], [/komisional/, "komisionálne skúšky"],
 ];
+const predmety = (t: string) => POPISY.filter(([r]) => r.test(bez(t))).map(([, p]) => p);
 function popis(riadky: string[], i: number): string | null {
-  // Len blízky nadpis: najbližších päť neprázdnych riadkov nad stupnicou, nie dlhá veta.
-  const nad = riadky.slice(0, i).filter((l) => l.trim()).slice(-5).filter((l) => l.trim().length < 140).map(bez).join(" \n ");
-  const najdene = POPISY.filter(([r]) => r.test(nad)).map(([, p]) => p);
-  return najdene.length ? najdene.slice(0, 4).join(", ") : null;
+  // Len skutočný nadpis v troch najbližších riadkoch: krátky, bez stĺpcov tabuľky, nie veta. „Všetky predmety“ či
+  // „diktáty, previerky a kontrolné práce“ znamená, že stupnica nie je len pre jeden z nich.
+  const nad = riadky.slice(0, i).map((l) => l.trim()).filter(Boolean).slice(-3);
+  if (nad.some((l) => /vsetk|vseobecno|previerok|previerk|kontroln\S* prac|pisomn\S* prac/.test(bez(l)))) return null;
+  const najdene = nad.filter((l) => l.length < 80 && !/[.;,]$|\S\s{3,}\S/.test(l)).flatMap(predmety);
+  return najdene.length ? [...new Set(najdene)].slice(0, 4).join(", ") : null;
+}
+/** Na čo je celý dokument podľa názvu odkazu („ruský jazyk“, „Kritériá hodnotenia ANJ“, „2. stupeň“). */
+export function pouzitieDokumentu(nazov: string): string[] {
+  const t = nazov.replace(/[_+-]/g, " "), n = bez(t);
+  const skratky: [RegExp, string][] = [[/\bMAT\b/, "matematika"], [/\bSJL\b/, "slovenský jazyk"], [/\b(?:ANJ|CUJ|NEJ|CJ|PKCJ)\b/, "cudzie jazyky"], [/\bINF\b/, "informatika"]];
+  const stupen = n.match(/(?<!\d)([12])\. ?stup[ne]/)?.[1], cyklus = n.match(/(?<![a-z\d.])(iii|ii|i|[123])\. ?cyklus/)?.[1];
+  const roc = n.match(/(?<![\d.])([1-9])\.? ?(?:(-|–| |az?) ?([1-9])\.? ?)?(?:r\.|roc)/);
+  return [...new Set([...predmety(t), ...skratky.filter(([r]) => r.test(t)).map(([, p]) => p), ...(/rusk\S* jazy|spanielsk\S* jazy|francuzsk\S* jazy/.test(n) ? ["cudzie jazyky"] : []),
+    ...(stupen ? [`${stupen}. stupeň`] : []), ...(roc ? [roc[3] ? `${roc[1]}. ${roc[2] === "a" ? "a" : "–"} ${roc[3]}. ročník` : `${roc[1]}. ročník`] : []), ...(cyklus ? [`${{ i: 1, ii: 2, iii: 3 }[cyklus] ?? cyklus}. cyklus`] : [])])];
 }
 
 const kluc = (s: Stupnica) => `${s.jednotka}|${s.max}|${s.riadky.map((r) => `${r.od}-${r.do}`).join(",")}`;
@@ -138,6 +150,11 @@ export function stupniceZTextu(text: string): Stupnica[] {
   });
 }
 
+/** Citát musí sám dávať zmysel: nie zlepený nadpis s vetou, definícia, minulý rok ani výpočet možností. */
+export const zrozumitelnaVeta = (veta: string) =>
+  !/^\p{Lu}{4}|^Základná škola|\p{Ll} \d{1,2}\. \p{Lu}|formou: a\)|\p{Ll} (?:V|Na|Hodnotenie|Žiaci|Žiak) |\d\) |\d\) ?\p{Lu}|- V /u.test(veta)
+  && !/nehodnoteny|nehodnoti(?! klasif)|(?<![a-z])bol[aoi]?(?![a-z])|atribut|formami|forma hodnotenia|^zasady/.test(bez(veta));
+
 /** Veta z dokumentu o tom, v ktorých ročníkoch sa hodnotí slovne (doslovná citácia), alebo null. */
 export function slovneZTextu(text: string): string | null {
   const vety = text.replace(/-\n\s*/g, "").replace(/\s+/g, " ").split(/(?<=[a-zľščťžýáíéúäôňďŕĺ)]{2}[.;])\s+(?=\p{Lu}|\d|[a-z]\))/u);
@@ -150,7 +167,7 @@ export function slovneZTextu(text: string): string | null {
     if (!/(?<![a-z])(?:sa|su|je|prebieha|hodnotime|klasifikujeme|hodnoti)(?![a-z])/.test(t)) continue;
     if (!/(hodnot|klasifik)\S*(?: \S+){0,4} (?:len |iba |vylucne )?slovne|slovn\S+ hodnoten/.test(t)) continue;
     // Podmienečné a všeobecné vety („môže“, „ak“, „zákonný zástupca požiada“) o škole nič nehovoria.
-    if (/(?<![a-z])(?:alebo|moze|mozu|mozno|ak|pripade|poziada|ziadost|rozhodne|rozhodnut|znevyhodnen|specialn|vyvinov|postihnut)/.test(t)) continue;
+    if (/(?<![a-z])(?:alebo|moze|mozu|mozno|ak|pripade|poziada|ziadost|rozhodne|rozhodnut|znevyhodnen|specialn|vyvinov|postihnut)/.test(t) || !zrozumitelnaVeta(veta)) continue;
     return veta;
   }
   return null;
@@ -162,8 +179,9 @@ export function rokDokumentu(text: string, terajsi: number): { rok: number; od: 
   const t = bez(text).replace(/\s+/g, " ");
   const roky = [...t.matchAll(/(?<!\d)(20[12]\d)\s*[/–-]\s*(?:20)?([12]\d)(?!\d)/g)].filter((m) => Number(m[2]) === (Number(m[1]) + 1) % 100).map((m) => Number(m[1]));
   const datumy: string[] = [];
-  for (const m of t.matchAll(/(?:platnost|ucinnost|plati|platny|platna|platne|ucinny|nadobuda|vstupuje)[^.]{0,80}?(?<!\d)(\d{1,2})\s?\.\s?(\d{1,2}|[a-z]{3,10})\.?\s?(20[12]\d)/g)) {
+  for (const m of t.matchAll(/(?:platnost|ucinnost|plati|platny|platna|platne|ucinny|nadobuda|vstupuje|aktualizaci)[^.]{0,80}?(?<!\d)(\d{1,2})\s?\.\s?(\d{1,2}|[a-z]{3,10})\.?\s?(20[12]\d)/g)) {
     const mes = /^\d/.test(m[2]!) ? Number(m[2]) : MESIACE.findIndex((x) => m[2]!.startsWith(x)) + 1;
+    if (/(?<![a-z])do(?![a-z])/.test(m[0])) continue; // „platí do 30. 6.“ nie je začiatok platnosti
     if (mes >= 1 && mes <= 12 && Number(m[1]) >= 1 && Number(m[1]) <= 31) datumy.push(`${m[3]}-${String(mes).padStart(2, "0")}-${m[1]!.padStart(2, "0")}`);
   }
   // Školský rok dátumu: od augusta nový.
@@ -172,3 +190,16 @@ export function rokDokumentu(text: string, terajsi: number): { rok: number; od: 
   const rok = Math.max(...roky.filter((r) => r <= terajsi), od ? zDatumu(od) : 0);
   return rok >= 2010 ? { rok, od: od && zDatumu(od) === rok ? od : null } : null;
 }
+
+/** Rok z názvu dokumentu, kde škola píše aj „2026 2027“, „26_27“ alebo „od 1.9.2026“; inak null. */
+export function rokNazvu(nazov: string, terajsi: number): { rok: number; od: string | null } | null {
+  const t = bez(nazov).replace(/[_\s]+/g, " ");
+  const roky = [...t.matchAll(/(?<!\d)(?:20)?([12]\d) ?[/–. -] ?(?:20)?([12]\d)(?![\d.])/g)].filter((m) => Number(m[2]) === Number(m[1]) + 1).map((m) => 2000 + Number(m[1]));
+  // „1. 9. 2026“ je začiatok školského roka; iný dátum v názve môže byť hocičo.
+  for (const m of t.matchAll(/(?<!\d)0?1[. ]+0?9[. ]+(?:20)?([12]\d)(?!\d)/g)) roky.push(2000 + Number(m[1]));
+  const rok = Math.max(0, ...roky.filter((r) => r <= terajsi));
+  return rok ? { rok, od: null } : null;
+}
+
+/** Text stránky, z ktorého sa smie čítať rok: bez odkazov, menu a päty, kde bývajú roky iných dokumentov. */
+export const bezMenu = (html: string) => html.replace(/<(nav|header|footer|aside|a|title|select)\b[\s\S]*?<\/\1>/gi, " ");

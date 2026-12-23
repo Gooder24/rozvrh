@@ -1,8 +1,9 @@
 // Známkovanie školy pre web a API zo zberu (data/znamkovanie.json, prieskum/znamkovanie.ts).
 // Či je poriadok aktuálny, sa počíta pri každom zostavení: po auguste sa vlaňajší sám zmení na „neoverené“.
 import type { Zaznam } from "../prieskum/znamkovanie";
+import { pouzitieDokumentu, zrozumitelnaVeta } from "../prieskum/stupnica";
 import { cisty, meno } from "./sukromie";
-import type { Znamkovanie } from "./typy";
+import type { Stupnica, Znamkovanie } from "./typy";
 
 /** Staršie poriadky sa nezobrazujú vôbec: rok pred troma a viac rokmi už o dnešku nič nehovorí. */
 const NAJVIAC_ROKOV = 2;
@@ -12,13 +13,21 @@ const rokSlovom = (r: number) => `${r}/${r + 1}`;
 export function znamkovanieSkoly(z: Zaznam | undefined, terajsi: number, bezpecnaUrl: (u: string) => string | null): Znamkovanie | null {
   if (!z?.rok || !z.url || z.rok > terajsi || terajsi - z.rok > NAJVIAC_ROKOV) return null;
   const url = bezpecnaUrl(z.url);
-  const stupnice = z.stupnice ?? [];
+  // Názov dokumentu povie, že je len pre predmet či ročník; stupnice, ktoré sa líšia len zápisom (89 a 89,99), sú jedna.
+  const pre = pouzitieDokumentu(z.dokument ?? "");
+  const podla = new Map<string, Stupnica>();
+  for (const x of z.stupnice ?? []) {
+    const k = `${x.jednotka}|${x.max}|${x.riadky.map((r) => r.od)}`, skor = podla.get(k);
+    if (!skor) podla.set(k, x.pre || !pre.length ? x : { ...x, pre });
+    else if (skor.pre && !x.pre) podla.set(k, x);
+  }
+  const stupnice = [...podla.values()];
   // Veta z dokumentu ani jeho názov nesmú niesť meno.
-  const slovne = z.slovne && !meno(z.slovne, BEZ_POCTOV, false) ? cisty(z.slovne, 260) : null;
+  const slovne = z.slovne && zrozumitelnaVeta(z.slovne) && !meno(z.slovne, BEZ_POCTOV, false) ? cisty(z.slovne, 260) : null;
   if (!url || (!stupnice.length && !slovne)) return null;
-  const dokument = z.dokument && !meno(z.dokument, BEZ_POCTOV, false) ? cisty(z.dokument, 90) : "";
+  const dokument = z.dokument && !meno(z.dokument, BEZ_POCTOV, false) ? cisty(z.dokument.replace(/&[a-z]+;?|[→►]/gi, " ").replace(/%28/g, "(").replace(/%29/g, ")").replace(/\(\d\)/g, "").replace(/_/g, " ").replace(/\s*\((?:(?:PDF|DOCX?)[;,] )?[\d.,]+ [KM]B\)|\.(?:pdf|docx?)\b/gi, ""), 90) : "";
   return {
-    aktualne: z.rok === terajsi, skolskyRok: rokSlovom(z.rok), platiOd: z.od ?? null, stupnice, slovne,
+    aktualne: z.rok === terajsi, skolskyRok: rokSlovom(z.rok), platiOd: z.od && !z.od.endsWith("-06-30") ? z.od : null, stupnice, slovne,
     dokument: /\p{L}{4}/u.test(dokument) ? dokument : "Dokument školy o hodnotení", url, skontrolovane: z.skusane,
   };
 }

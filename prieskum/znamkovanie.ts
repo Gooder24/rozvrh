@@ -9,7 +9,7 @@ import { meno } from "../web/sukromie";
 import type { Stupnica } from "../web/typy";
 import { cezDen } from "./historia";
 import { bezDiakritiky, dekoduj, nastavUA, poziadavky, skolskyRok, stiahni, UA_DOKUMENTY, vlastnyWeb, zablokovane, zamkni, zhodaAdresy, type Skola } from "./sonda";
-import { rokDokumentu, slovneZTextu, stupniceZTextu } from "./stupnica";
+import { bezMenu, pouzitieDokumentu, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
 
 const SUBOR = "data/znamkovanie.json";
 /** rok: začiatok školského roka dokumentu; aktuálny je, len keď sedí s dnešným (počíta sa až pri zostavení webu). */
@@ -21,7 +21,7 @@ export type Zaznam = {
 type Odkaz = { url: string; text: string; vaha: number };
 // Poradie: klasifikačný poriadok, hodnotenie žiakov, školský poriadok, stránky s dokumentmi.
 function vaha(ciel: string): number | null {
-  if (/maturit|prijimac|kriteria prijat|hodnotiaca sprav|sprava o (?:vysledk|cinnost)|samohodnot|hodnotenie skoly|stravn|jedaln|klub|materska|ms[ -]poriadok|poriadok ms|sutaz|gdpr|ihrisk|telocvic|poriadok ucebn|verejne obstar/.test(ciel)) return null;
+  if (/maturit|komision|zaverecn|cudzinc|prijimac|kriteria prijat|hodnotiaca sprav|sprava o (?:vysledk|cinnost)|samohodnot|hodnotenie skoly|stravn|jedaln|klub|materska|ms[ -]poriadok|poriadok ms|sutaz|gdpr|ihrisk|telocvic|poriadok ucebn|verejne obstar/.test(ciel)) return null;
   if (/klasifik/.test(ciel)) return 0;
   if (/hodnoten|kriteri|stupnic/.test(ciel)) return 1;
   if (/skolsky[ _-]*poriadok|vnutorny[ _-]*poriadok|poriadok[ _-]*skoly/.test(ciel)) return 2;
@@ -47,8 +47,11 @@ export function odkazy(html: string, base: string, rok: number): Odkaz[] {
   return [...out.values()].sort((a, b) => a.vaha - b.vaha);
 }
 
-const textStranky = (html: string) => dekoduj(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ")
-  .replace(/<\/(?:p|div|tr|li|h\d|table)>|<br\s*\/?>/gi, "\n").replace(/<\/t[dh]>/gi, "   ").replace(/<[^>]+>/g, " ").replace(/[ \t]+/g, " "));
+// Bunka tabuľky ostane na jednom riadku, aj keď má v sebe odseky (tabuľky vložené z Wordu).
+export const textStranky = (html: string) => dekoduj(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ")
+  .replace(/<t[dh]\b(?:(?!<t[dhr]\b)[\s\S])*?<\/t[dh]>/gi, (b) => b.replace(/<\/?(?:p|div|li|ul|h\d)\b[^>]*>|<br\s*\/?>|\s+/gi, " "))
+  .replace(/(<\/t[dh]>)\s+(?=<t[dh]\b)/gi, "$1").replace(/<\/(?:p|div|tr|li|h\d|table)>|<br\s*\/?>/gi, "\n").replace(/<\/t[dh]>/gi, "   ").replace(/<[^>]+>/g, " ")
+  .replace(/[ \t]{2,}/g, "  ").replace(/^\s+/gm, ""));
 
 type Nalez = Pick<Zaznam, "rok" | "od" | "stupnice" | "slovne" | "dokument" | "url">;
 
@@ -83,8 +86,12 @@ async function preskumaj(s: Skola, webUrl: string | null, rok: number, kontrola:
     const p = await stiahni(o.url);
     if (!p.ok) continue;
     const text = p.pdf ? p.text : textStranky(p.text);
-    const r = rokDokumentu(`${o.text}\n${text}`, rok);
-    const stupnice = stupniceZTextu(text);
+    // Školský rok z webovej stránky platí, len keď stojí pri „platný od“; „2026/2027“ tam býva aj pri celkom inej správe.
+    const zTextu = p.pdf ? rokDokumentu(text, rok) : rokDokumentu(textStranky(bezMenu(p.text)), rok);
+    const zNazvu = rokNazvu(o.text, rok) ?? rokDokumentu(o.text, rok);
+    const r = [zNazvu, p.pdf || zTextu?.od ? zTextu : null].filter((x) => x !== null).sort((a, b) => b.rok - a.rok || Number(!!b.od) - Number(!!a.od))[0];
+    const pre = pouzitieDokumentu(o.text.trim() || new URL(o.url).pathname.split("/").at(-1)!);
+    const stupnice = stupniceZTextu(text).map((x) => (x.pre || !pre.length ? x : { ...x, pre }));
     const veta = slovneZTextu(text), slovne = veta && bezMena(veta);
     if (o.vaha < 3 && (p.pdf || stupnice.length)) videne.push(`${o.text.slice(0, 80)} | ${o.url}`);
     if (stupnice.length || (slovne && o.vaha < 3)) nalezy.push({ ...(r ? { rok: r.rok, od: r.od } : {}), stupnice, slovne, dokument: bezMena(o.text.slice(0, 120)) ?? "", url: o.url });

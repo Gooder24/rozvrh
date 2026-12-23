@@ -169,9 +169,10 @@ export const skola = (d: StrankaSkoly) => {
   }).join("")}</ol>
 <dl class="udaje"><dt>Zdroj zvonenia</dt><dd>${s.zvonenie.url ? `<a href="${esc(s.zvonenie.url)}" rel="nofollow noopener ugc">${esc(s.zvonenie.zdroj)}</a>` : esc(s.zvonenie.zdroj)}</dd><dt>Skontrolované</dt><dd>${datum(s.skontrolovane)}</dd>${s.stav === "len_zvonenie" ? `<dt>Rozvrh tried</dt><dd>škola ho verejne neukazuje</dd>` : ""}</dl></div></section>` : "";
   const zn = s.znamkovanie;
+  const vidno = zn && zn.stupnice.length > 4 ? 3 : 4;
   const znamkovanie = zn ? `<section id="znamkovanie"><h2>Známkovanie</h2>
 ${zn.aktualne ? "" : `<p class="neoverene"><b>Neoverené, zo školského roka ${esc(zn.skolskyRok)}.</b> Z dokumentu nevyplýva, že platí aj teraz. Opýtajte sa školy.</p>`}
-<div class="dvoje"><div>${zn.stupnice.map((x) => stupnica(x, zn.stupnice.length)).join("")}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
+<div class="dvoje"><div>${zn.stupnice.slice(0, vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}${zn.stupnice.length > vidno ? `<details class="dalsie"><summary>Ďalšie stupnice z dokumentu (${zn.stupnice.length - vidno})</summary>${zn.stupnice.slice(vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}</details>` : ""}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
 <dl class="udaje"><dt>Zdroj</dt><dd><a href="${esc(zn.url)}" rel="nofollow noopener ugc">${esc(zn.dokument)}</a></dd><dt>Školský rok</dt><dd>${esc(zn.skolskyRok)}</dd>${zn.platiOd ? `<dt>Platí od</dt><dd>${datum(zn.platiOd)}</dd>` : ""}<dt>Skontrolované</dt><dd>${datum(zn.skontrolovane)}</dd></dl></div></section>` : "";
   const rz = s.rozvrh;
   const fakt = (co: string, kolko: string | number) => `<div><dt>${co}</dt><dd>${kolko}</dd></div>`;

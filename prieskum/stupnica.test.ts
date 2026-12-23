@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
-import { rokDokumentu, slovneZTextu, stupniceZTextu } from "./stupnica";
+import { bezMenu, pouzitieDokumentu, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
+import { textStranky } from "./znamkovanie";
 
 const hranice = (t: string) => stupniceZTextu(t).map((s) => `${s.jednotka} ${s.riadky.map((r) => `${r.od}-${r.do}`).join(" ")}${s.pre ? ` (${s.pre})` : ""}`);
 const BEZNA = ["% 90-100 75-89 50-74 30-49 0-29"];
@@ -50,4 +51,42 @@ test("slovné hodnotenie: len veta, ktorá o škole niečo hovorí", () => {
   expect(slovneZTextu("Žiaci prvého ročníka sú hodnotení slovne vo všetkých predmetoch.")).toBe("Žiaci prvého ročníka sú hodnotení slovne vo všetkých predmetoch.");
   expect(slovneZTextu("12 3. Súhrnné hodnotenie v prvom až piatom ročníku sa vykonáva formou klasifikácie, slovného hodnotenia alebo ich kombinácie.")).toBeNull();
   expect(slovneZTextu("Predmet: Etická výchova cyklus ročník ročník ročník Priebežné hodnotenie slovné slovné slovné sa.")).toBeNull();
+});
+
+test("popis predmetu len z nadpisu, nie z vety ani z tabuľky", () => {
+  const st = "\n1 90-100 %\n2 75-89 %\n3 50-74 %\n4 30-49 %\n5 0-29 %\n";
+  expect(hranice(`Ročník sa ukončí účasťou na praktickom vyučovaní.${st}`)).toEqual(BEZNA);
+  expect(hranice(`HODNOTIACA STUPNICA DIKTÁTOV, PREVIEROK A KONTROLNÝCH PRÁC${st}`)).toEqual(BEZNA);
+  expect(hranice(`Matematika a práca    MAT, INF, STEM    SEN${st}`)).toEqual(BEZNA);
+  expect(pouzitieDokumentu("Kritériá hodnotenia ANJ")).toEqual(["cudzie jazyky"]);
+  expect(pouzitieDokumentu("Hodnotenie jednotlivých predmetov 1.stupeň")).toEqual(["1. stupeň"]);
+  expect(pouzitieDokumentu("Hodnotenie sk. rok 25-26 - I. cyklus.docx")).toEqual(["1. cyklus"]);
+  expect(pouzitieDokumentu("Klasifikačný poriadok 2026/2027.pdf")).toEqual([]);
+});
+
+test("rok z názvu a stránka bez menu", () => {
+  expect(rokNazvu("Smernica o hodnoteni 2026 2027 (PDF; 2 MB)", 2026)?.rok).toBe(2026);
+  expect(rokNazvu("Skolsky poriadok 26 27", 2026)?.rok).toBe(2026);
+  expect(rokNazvu("Školský poriadok EZŠ od 01. 09. 2026", 2026)?.rok).toBe(2026);
+  expect(rokNazvu("Smernica č. 3/2023 (PDF; 12 MB)", 2026)).toBeNull();
+  expect(rokNazvu("Školský poriadok 2027/2028", 2026)).toBeNull();
+  const html = '<nav>Erasmus 2026/2027</nav><ul><li><a href="/x">Zápis 2026/2027</a></li></ul><p>platný od 1. septembra 2025</p>';
+  expect(rokDokumentu(bezMenu(html).replace(/<[^>]+>/g, " "), 2026)).toEqual({ rok: 2025, od: "2025-09-01" });
+});
+
+test("ročník z názvu, platnosť do a citáty, ktoré nedávajú zmysel", () => {
+  expect(pouzitieDokumentu("Systém hodnotenia a klasifikácie v 2.-4.r., platný od 01.9.2025")).toEqual(["2. – 4. ročník"]);
+  expect(pouzitieDokumentu("System hodnotenia 1. - 2. rocnik 2026 27 (PDF; 203 KB)")).toEqual(["1. – 2. ročník"]);
+  expect(pouzitieDokumentu("Hodnotenie a klasifikacia 2 a 4. rocnik.pdf")).toEqual(["2. a 4. ročník"]);
+  expect(pouzitieDokumentu("Hodnotenie žiakov na 1. stupni ZŠ 2025-2026")).toEqual(["1. stupeň"]);
+  expect(pouzitieDokumentu("Hodnotenie-ziakov 5.rocnik.pdf")).toEqual(["5. ročník"]);
+  expect(rokDokumentu("Platný od 1. 9. 2026. Platnosť do 30. 6. 2027.", 2026)).toEqual({ rok: 2026, od: "2026-09-01" });
+  expect(slovneZTextu("Úvod. Náboženská výchova Na hodine žiakov 1. až 4. ročníka sa hodnotí slovne.")).toBeNull();
+  expect(slovneZTextu("V prvom ročníku je na 1. mieste slovné hodnotenie s atribútmi pozitívnosti.")).toBeNull();
+});
+
+test("tabuľka z webovej stránky, kde má každá bunka vlastný odsek", () => {
+  const r = (z: number, x: string) => `<tr>\n<td><p>${z}</p>\n</td>\n<td>\n<p>${x}</p></td></tr>`;
+  const html = `<table>${r(1, "100 – 90 %")}${r(2, "89 – 75 %")}${r(3, "74 – 50 %")}${r(4, "49 – 30 %")}${r(5, "29 – 0 %")}</table>`;
+  expect(hranice(textStranky(html))).toEqual(BEZNA);
 });

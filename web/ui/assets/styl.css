@@ -215,6 +215,12 @@ main{padding-block:1.5rem 4rem}
 .stupnica th b{display:inline-block;min-width:1.4rem;font-weight:800;color:var(--atrament);font-size:1.0625rem}
 .stupnica td{font-weight:600}
 .stupnica .pas{width:38%;padding-right:0}
+.dalsie{margin-top:1.25rem}
+.dalsie summary{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-weight:600;color:var(--atrament)}
+.dalsie summary::-webkit-details-marker{display:none}
+.dalsie summary::before{content:"";width:7px;height:7px;border:solid var(--ceruzka);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.dalsie[open] summary::before{transform:rotate(45deg)}
+.dalsie summary:hover{text-decoration:underline;text-underline-offset:.18em}
 .pas i{display:block;position:relative;height:14px;border-radius:var(--r-blok);background:var(--stvorcek);overflow:hidden}
 .pas i::after{content:"";position:absolute;inset-block:0;left:calc(var(--l)*100%);width:max(calc(var(--w)*100%),3px);background:var(--hodina);border-radius:var(--r-blok)}
 .neoverene{max-width:46rem;padding:10px 14px;background:var(--list);border-radius:var(--r-pole);box-shadow:0 0 0 1.5px var(--pero)}
