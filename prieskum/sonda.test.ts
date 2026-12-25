@@ -23,7 +23,7 @@ test("predvolené zvonenie EduPage aj s nultou hodinou", () => {
 });
 
 test("zberač nečíta súbory ani adresy tohto stroja a siete Tailscale", async () => {
-  for (const url of ["file:///etc/hostname", "data:text/html,1. 8:00-8:45", "http://127.0.0.1:3773/", "http://asus/", "http://[::1]/", "http://169.254.169.254/latest/", "http://localhost/", "https://skola.sk:8443/"]) {
+  for (const url of ["file:///etc/hostname", "data:text/html,1. 8:00-8:45", "http://127.0.0.1:3773/", "http://100.64.0.1/", "http://[::1]/", "http://169.254.169.254/latest/", "http://localhost/", "https://skola.sk:8443/"]) {
     const r = await stiahni(url);
     expect(r.ok, url).toBe(false);
     expect(r.text, url).toBe("");
