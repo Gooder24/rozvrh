@@ -28,11 +28,38 @@ test("viac stupníc podľa predmetov", () => {
   expect(hranice(`Matematika\n${s(90)}\nSlovenský jazyk a literatúra\n${s(92)}`)).toEqual(["% 90-100 75-89 50-74 30-49 0-29 (matematika)", "% 92-100 75-91 50-74 30-49 0-29 (slovenský jazyk)"]);
 });
 
+test("bunky tabuľky pod sebou, veta, viac stĺpcov", () => {
+  const S25 = ["% 90-100 75-89 50-74 25-49 0-24"];
+  expect(hranice("výborný\n1\n100% -90%\nchválitebný\n2\n89% - 75%\ndobrý\n3\n74% - 50%\ndostatočný\n4\n49% - 25%\nnedostatočný\n5\n24% - 0%")).toEqual(S25);
+  expect(hranice("Známka\n100% - 90%\n1 ( výborný )\n  89% - 75%\n2 ( chválitebný )\n  74% - 50%\n3 ( dobrý )\n49% - 30%\n4 ( dostatočný )\n29% - 0%\n5 ( nedostatočný )")).toEqual(BEZNA);
+  expect(hranice("Práce sú hodnotené: 100% - 90% = 1, 89% - 75% = 2, 74% - 50% = 3 ,\n49% - 25% = 4, 24% - 0% = 5")).toEqual(S25);
+  expect(hranice("1 – výborný,100-85%\n2 – chválitebný,84-75%\n3 – dobrý,74-55%\n4 – dostatočný,54-45%\n5 – nedostatočný.44-0%")).toEqual(["% 85-100 75-84 55-74 45-54 0-44"]);
+  expect(hranice("100 – 90 %   1\n89 – 75 %   2\n74 – 50 %   3\n49 – 25 %   4\n24 a menej %   5")).toEqual(S25);
+  expect(hranice("100% - 90% - výborný\n89% - 75% - chválitebný\n74% - 50% - dobrý\n49% - 30%- dostatočný\n29% - nedostatočný")).toEqual(BEZNA);
+  expect(hranice("0 – 1 chyba  = 1   100  – 90 % =  1\n2 – 4 chyby  = 2   89 – 75 % =  2\n5 – 7 chyby  = 3   74 – 50 % =  3\n8 – 10 chýb  = 4   49 – 25 % =  4\n11 a viac chýb = 5   24 – 0 %  = 5")).toEqual(S25);
+  expect(hranice("1 – 100% – 90%   1 – 100% – 90%\n2 – 89% – 75%   2 – 89% – 75%\n3 – 74% – 50%   3 – 74% – 50%\n4 – 49% – 25%   4 – 49% – 30%\n5 – 24% – 0%   5 – 29% – 0%").sort()).toEqual([...S25, ...BEZNA].sort());
+  expect(hranice("%   100-90%   89-75%   74-50%   49-30%   29-0%   body\nbody   1   2   3   4   5   55   55-50   49-41")).toEqual(BEZNA);
+});
+
+test("bodky medzi rozsahom a známkou, veta z poriadku", () => {
+  expect(hranice("100% - 90%....................1\n0 chýb – 2 chyby ........... 1\n89% - 75% ......2\n74% - 50% ......3\n49% - 25% ......4\n24% - 0%.......5")).toEqual(["% 90-100 75-89 50-74 25-49 0-24"]);
+  expect(hranice("100 – 90 %  -  1\n89 –  75 %  = 2\n74  –  50 %  = 3\n49  –  30 %  = 4\n29  – a menej %  -  5")).toEqual(BEZNA);
+  expect(hranice("Hodnotenie z biológie a chémie: 100% - 90% výborný,\n89% - 75% chválitebný, 74% - 50% dobrý, 49% - 30% dostatočný, 29% - 0 % nedostatočný\n2. Ústne odpovede:")).toEqual(BEZNA);
+});
+
+test("cudzie tabuľky s percentami nie sú známky", () => {
+  expect(hranice("Vynikajúca úroveň 91 % – 100 %\nVeľmi dobrá úroveň 61 % – 90 %\nŠtandardná úroveň 31 % – 60 %\nUspokojivá úroveň 11 % – 30 %\nNeuspokojivá úroveň 0 % – 10 %")).toEqual([]);
+  expect(hranice("100% - 90%  1\n89,9% - 75%  2\n74,9% - 50%  3\n49,9% - 25%  4\n29,9% - 0%  5")).toEqual([]); // 25 až 29,9 patrí dvom známkam
+  expect(hranice("100 % - 90 % = 20 b\n89 % - 75 % = 15 b\n74 % - 50 % = 12 b\n49 % - 30 % = 10 b\n29 % - 20 % = 5 b")).toEqual([]);
+  expect(hranice("1\n100% - 90%\n2\n89% - 75%\n4\n74% - 50%\n3\n49% - 25%\n5\n24% - 0%")).toEqual([]);
+});
+
 test("rok dokumentu", () => {
   expect(rokDokumentu("Klasifikačný poriadok, školský rok 2026/2027", 2026)).toEqual({ rok: 2026, od: null });
   expect(rokDokumentu("Poriadok nadobúda účinnosť dňa 1. septembra 2023. Podľa zákona 245/2008.", 2026)).toEqual({ rok: 2023, od: "2023-09-01" });
   expect(rokDokumentu("Platnosť od: 1.2.2025", 2026)).toEqual({ rok: 2024, od: "2025-02-01" });
   expect(rokDokumentu("Metodický pokyn č. 21/2011", 2026)).toBeNull();
+  expect(rokDokumentu("Metodický pokyn č. 22/2011 schválený MŠ SR s platnosťou od 1.5.2011.", 2026)).toBeNull();
   expect(rokDokumentu("na školský rok 2027/2028", 2026)).toBeNull();
 });
 
@@ -80,6 +107,11 @@ test("ročník z názvu, platnosť do a citáty, ktoré nedávajú zmysel", () =
   expect(pouzitieDokumentu("Hodnotenie a klasifikacia 2 a 4. rocnik.pdf")).toEqual(["2. a 4. ročník"]);
   expect(pouzitieDokumentu("Hodnotenie žiakov na 1. stupni ZŠ 2025-2026")).toEqual(["1. stupeň"]);
   expect(pouzitieDokumentu("Hodnotenie-ziakov 5.rocnik.pdf")).toEqual(["5. ročník"]);
+  expect(pouzitieDokumentu("Evanjelické náboženstvo 1 9 2026 (PDF; 91 KB)")).toEqual(["náboženská výchova"]);
+  expect(pouzitieDokumentu("Jazyk a komunikácia (PDF; 303 KB)")).toEqual(["jazyk a komunikácia"]);
+  expect(pouzitieDokumentu("Hodnotenie žiakov II. stupňa (PDF; 2 MB)")).toEqual(["2. stupeň"]);
+  expect(pouzitieDokumentu("Hodnotenie žiakov v 1. cykle")).toEqual(["1. cyklus"]);
+  expect(pouzitieDokumentu("System_hodnotenia_1._a_2._stupen_SPOLU-3.pdf")).toEqual([]);
   expect(rokDokumentu("Platný od 1. 9. 2026. Platnosť do 30. 6. 2027.", 2026)).toEqual({ rok: 2026, od: "2026-09-01" });
   expect(slovneZTextu("Úvod. Náboženská výchova Na hodine žiakov 1. až 4. ročníka sa hodnotí slovne.")).toBeNull();
   expect(slovneZTextu("V prvom ročníku je na 1. mieste slovné hodnotenie s atribútmi pozitívnosti.")).toBeNull();

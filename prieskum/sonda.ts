@@ -217,9 +217,11 @@ async function vystup(prikaz: string[], subor: string, data: Uint8Array) {
     await Bun.file(subor).delete().catch(() => {});
   }
 }
+let strany = 30;
+export const nastavStrany = (n: number) => { strany = n; };
 async function textPdf(data: Uint8Array) {
   const subor = `data/tmp/${crypto.randomUUID()}.pdf`;
-  return vystup(["pdftotext", "-q", "-layout", "-l", "30", subor, "-"], subor, data);
+  return vystup(["pdftotext", "-q", "-layout", "-l", String(strany), subor, "-"], subor, data);
 }
 async function textDocx(data: Uint8Array) {
   const subor = `data/tmp/${crypto.randomUUID()}.docx`;

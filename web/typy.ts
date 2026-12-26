@@ -18,7 +18,8 @@ export type Stupnica = {
 };
 /** Ako škola známkuje, z jej zverejneného poriadku. `aktualne`: z dokumentu vyplýva, že platí v tomto školskom roku. */
 export type Znamkovanie = {
-  aktualne: boolean; skolskyRok: string; platiOd: string | null;
+  /** podlaSuboru: rok nie je v dokumente, je z dátumu vzniku súboru. */
+  aktualne: boolean; skolskyRok: string; podlaSuboru: boolean; platiOd: string | null;
   stupnice: Stupnica[]; slovne: string | null;
   dokument: string; url: string; skontrolovane: string;
 };

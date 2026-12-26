@@ -6,7 +6,9 @@ import type { Stupnica } from "../web/typy";
 const bez = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const cislo = (s: string) => Number(s.replace(",", "."));
 
-const SLOVA: [RegExp, number][] = [[/(?<![a-z])nedostatocn/, 5], [/(?<![a-z])dostatocn/, 4], [/(?<![a-z])dobr[yaeo]/, 3], [/(?<![a-z])chvalitebn/, 2], [/(?<![a-z])vyborn/, 1]];
+const SLOVA: [RegExp, number][] = [[/(?<![a-z])nedostatocn/, 5], [/(?<![a-z])dostatocn/, 4], [/(?<![a-z])dobr[yaeo]/, 3], [/(?<![a-z])chvalitebn/, 2], [/(?<![a-z])vyborn/, 1],
+  // Školy s vyučovacím jazykom maďarským.
+  [/elegtelen/, 5], [/elegseges/, 4], [/(?<![a-z])jo(?![a-z])/, 3], [/dicseretes/, 2], [/kituno|jeles/, 1]];
 const C = String.raw`(\d{1,3}(?:[.,]\d{1,2})?)`;
 const POMLCKA = String.raw`\s*(?:-|–|—|−|a[žz]|do)\s*`;
 const ROZSAH = new RegExp(String.raw`(?<![\d.,/])(?:od\s+)?${C}\s*(%|bod\p{L}*|b\.)?${POMLCKA}${C}\s*(%|bod\p{L}*|b\.)?(?![\d/])`, "giu");
@@ -65,8 +67,71 @@ function over(z: Riadok[], text: string): Stupnica | null {
   return { jednotka: jedn, max, riadky };
 }
 
+const PERCENTA = new RegExp(String.raw`(?<!\d|\d[.,])${C}\s*%?\s*(?:-|–|—|−|do|az)\s*${C}\s*%`, "g");
+const percenta = (l: string): Rozsah[] => [...l.matchAll(PERCENTA)].map((m) => {
+  const a = cislo(m[1]!), b = cislo(m[2]!);
+  return { od: Math.min(a, b), do: Math.max(a, b), jednotka: "%" as const, menej: false, i: m.index, dlzka: m[0].length };
+});
+const CELE = /(?<![\d.,%/-])([1-5])(?![\d%/]|[.,]\d)/g;
+
+/** c) Viac stĺpcov vedľa seba: rovnaká stupnica pre dva stupne, percentá vedľa počtu chýb, percentá nad číslami známok. */
+function vStlpcoch(povodne: string[]): { stupnica: Stupnica; riadok: number }[] {
+  // „1 – 100% – 90%“: prvá pomlčka oddeľuje známku, nie rozsah.
+  const riadky = povodne.map((l) => bez(l).replace(/(^|\s{2,})([1-5])\s*[-–—]\s*(?=\d+(?:[.,]\d+)?\s*%\s*[-–—]\s*\d)/g, "$1$2   ")), out: { stupnica: Stupnica; riadok: number }[] = [];
+  const pridaj = (z: Riadok[], riadok: number) => { const s = over(z, "%"); if (s) out.push({ stupnica: s, riadok }); return !!s; };
+  const kandidati: { znamka: number; r: Rozsah[]; riadok: number }[] = [];
+  riadky.forEach((l, i) => {
+    const r = percenta(l);
+    if (!r.length) return;
+    // Naležato: päť rozsahov na riadku a na niektorom z dvoch ďalších čísla 1 2 3 4 5 v tom istom poradí.
+    if (r.length === 5 || r.length === 10) for (const k of [i + 1, i + 2]) {
+      const cisla = [...(riadky[k] ?? "").matchAll(CELE)].slice(0, 5).map((m) => Number(m[1]));
+      if (cisla.join() === "1,2,3,4,5" && pridaj(r.slice(0, 5).map((x, n) => ({ znamka: n + 1, r: x, riadok: i })), i)) return;
+    }
+    // Známka je číslo v prvom stĺpci, inak jediná známka, ktorá na riadku ostane po vynechaní všetkých rozsahov.
+    const prva = l.match(/^\s*([1-5])(?:\s{2,}|\s*[-–]\s*(?=\d+\s*%))/)?.[1];
+    const vsetky = rozsahy(l);
+    const zvysok = vsetky.reduceRight((t, x) => `${t.slice(0, x.i)} ; ${t.slice(x.i + x.dlzka)}`, l).replace(/\d+ a viac chyb/g, " ");
+    const z = prva ? Number(prva) : znamka(zvysok);
+    if (z && r.length <= 3) kandidati.push({ znamka: z, r, riadok: i });
+  });
+  for (let i = 0; i + 5 <= kandidati.length; i++) {
+    const z = kandidati.slice(i, i + 5), n = z[0]!.r.length;
+    if (z[4]!.riadok - z[0]!.riadok > 18 || z.some((x) => x.r.length !== n)) continue;
+    let ok = false;
+    for (let k = 0; k < n; k++) ok = pridaj(z.map((x) => ({ znamka: x.znamka, r: x.r[k]!, riadok: x.riadok })), z[0]!.riadok) || ok;
+    if (ok) i += 4;
+  }
+  return out;
+}
+
+// d) Známka a rozsah tesne za sebou, aj cez konce riadkov: bunky tabuľky z Wordu pod sebou alebo stupnica vo vete.
+const SLOVO = String.raw`(?:nedostatocn\p{L}*|dostatocn\p{L}*|dobr[yaeo]|chvalitebn\p{L}*|vyborn\p{L}*)`;
+const MEDZI = String.raw`[\s\-–—=:;,.|()…→•·]{0,60}`;
+const ZN = String.raw`((?:${SLOVO}|(?<![\d.,%])[1-5](?![\d%.,]\d|\d|\s*%))(?:${MEDZI}(?:${SLOVO}|(?<!\d)[1-5](?!\s*[-–—]\s*\d|[\d%]|\.|,\d|\s*%)))?)`;
+const RZ = String.raw`((?<![\d.,])\d{1,3}(?:[.,]\d{1,2})?\s*%?\s*(?:-|–|—|−|do|az)\s*\d{1,3}(?:[.,]\d{1,2})?\s*%)`;
+// Najnižšia známka býva „24 % a menej“, „24 a menej %“, „menej ako 25 %“ alebo len „24 %“.
+const KONIEC = String.raw`(${RZ.slice(1, -1)}|(?:menej\s+(?:ako|nez)\s*)?(?<![\d.,])\d{1,2}(?:[.,]\d{1,2})?\s*(?:%\s*(?:[-–—]\s*)?(?:a\s+menej)?|(?:[-–—]\s*)?a\s+menej\s*%)\s*>?)`;
+const NAJPRV_ROZSAH = new RegExp(`${`${RZ}${MEDZI}${ZN}${MEDZI}`.repeat(4)}${KONIEC}${MEDZI}${ZN}`, "gu");
+const NAJPRV_ZNAMKA = new RegExp(`${`${ZN}${MEDZI}${RZ}${MEDZI}`.repeat(4)}${ZN}${MEDZI}${KONIEC}`, "gu");
+function zaSebou(povodny: string): { stupnica: Stupnica; riadok: number }[] {
+  const text = bez(povodny), out: { stupnica: Stupnica; riadok: number }[] = [];
+  for (const [vzor, posun] of [[NAJPRV_ROZSAH, 0], [NAJPRV_ZNAMKA, 1]] as const) for (const m of text.matchAll(vzor)) {
+    const z = [0, 1, 2, 3, 4].map((n) => {
+      const kus = m[1 + 2 * n + posun]!, cisla = [...kus.matchAll(/\d+(?:[.,]\d+)?/g)].map((x) => cislo(x[0]));
+      const r: Rozsah = { od: cisla.length > 1 ? Math.min(...cisla) : 0, do: Math.max(...cisla), jednotka: "%", menej: /menej\s+(?:ako|nez)/.test(kus), i: 0, dlzka: 0 };
+      return { znamka: znamka(m[1 + 2 * n + (1 - posun)]!) ?? 0, r, riadok: 0 };
+    });
+    const s = over(z, "%");
+    if (s) out.push({ stupnica: s, riadok: text.slice(0, m.index).split("\n").length - 1 });
+  }
+  return out;
+}
+
 /** Všetky platné stupnice v texte, v poradí výskytu, s číslom riadka, kde začínajú (na popis z nadpisu). */
 function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
+  // Bodkované vodiace čiary („100% - 90% .....1“) sú len medzera.
+  text = text.replace(/\.{2,}|…/g, (x) => " ".repeat(x.length));
   const riadky = text.split(/\r?\n/);
   const out: { stupnica: Stupnica; riadok: number }[] = [];
   // a) Známka na riadok („90 – 100 %   výborný (1)“).
@@ -103,6 +168,7 @@ function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
       if (s) { out.push({ stupnica: s, riadok: Math.min(i, k) }); return; }
     }
   });
+  out.push(...vStlpcoch(riadky), ...zaSebou(text));
   return out.sort((a, b) => a.riadok - b.riadok);
 }
 
@@ -111,7 +177,7 @@ const POPISY: [RegExp, string][] = [
   [/slovensk\S* jazyk|(?<![a-z])sjl(?![a-z])/, "slovenský jazyk"], [/cudz\S* jazy|anglick\S* jazy|nemeck\S* jazy/, "cudzie jazyky"], [/matemati/, "matematika"],
   [/informatik/, "informatika"], [/fyzik/, "fyzika"], [/chemi/, "chémia"], [/biologi/, "biológia"], [/dejepis/, "dejepis"], [/geografi/, "geografia"],
   [/prirodoved/, "prírodoveda"], [/vlastived/, "vlastiveda"], [/obcianska nauka/, "občianska náuka"], [/telesn\S* a sport/, "telesná a športová výchova"],
-  [/hudobn\S* vychov/, "hudobná výchova"], [/vytvarn\S* vychov/, "výtvarná výchova"], [/ekonomik/, "ekonomika"], [/uctovnictv/, "účtovníctvo"], [/odborn\S* predmet/, "odborné predmety"],
+  [/hudobn\S* vychov/, "hudobná výchova"], [/vytvarn\S* vychov/, "výtvarná výchova"], [/ekonomik/, "ekonomika"], [/uctovnictv/, "účtovníctvo"], [/odborn\S* (?:vyucovac\S* )?predmet/, "odborné predmety"], [/nabozen/, "náboženská výchova"],
   [/diktat/, "diktáty"], [/pravopisn/, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast)/, "praktická časť"], [/komisional/, "komisionálne skúšky"],
 ];
 const predmety = (t: string) => POPISY.filter(([r]) => r.test(bez(t))).map(([, p]) => p);
@@ -127,10 +193,11 @@ function popis(riadky: string[], i: number): string | null {
 export function pouzitieDokumentu(nazov: string): string[] {
   const t = nazov.replace(/[_+-]/g, " "), n = bez(t);
   const skratky: [RegExp, string][] = [[/\bMAT\b/, "matematika"], [/\bSJL\b/, "slovenský jazyk"], [/\b(?:ANJ|CUJ|NEJ|CJ|PKCJ)\b/, "cudzie jazyky"], [/\bINF\b/, "informatika"]];
-  const stupen = n.match(/(?<!\d)([12])\. ?stup[ne]/)?.[1], cyklus = n.match(/(?<![a-z\d.])(iii|ii|i|[123])\. ?cyklus/)?.[1];
+  // „1. a 2. stupeň“ je celá škola, nie jeden stupeň.
+  const stupen = n.match(/(?<![a-z\d])(?<!\d\.? ?(?:a|,|–) ?)(ii|i|[12])(?:\. ?| )stup[ne]/)?.[1], cyklus = n.match(/(?<![a-z\d.])(?<!\d\.? ?(?:a|,|–) ?)(iii|ii|i|[123])(?:\. ?| )cykl/)?.[1];
   const roc = n.match(/(?<![\d.])([1-9])\.? ?(?:(-|–| |az?) ?([1-9])\.? ?)?(?:r\.|roc)/);
   return [...new Set([...predmety(t), ...skratky.filter(([r]) => r.test(t)).map(([, p]) => p), ...(/rusk\S* jazy|spanielsk\S* jazy|francuzsk\S* jazy/.test(n) ? ["cudzie jazyky"] : []),
-    ...(stupen ? [`${stupen}. stupeň`] : []), ...(roc ? [roc[3] ? `${roc[1]}. ${roc[2] === "a" ? "a" : "–"} ${roc[3]}. ročník` : `${roc[1]}. ročník`] : []), ...(cyklus ? [`${{ i: 1, ii: 2, iii: 3 }[cyklus] ?? cyklus}. cyklus`] : [])])];
+    ...(stupen ? [`${{ i: 1, ii: 2 }[stupen] ?? stupen}. stupeň`] : []), ...(/jazyk a komunikacia/.test(n) && !predmety(t).length ? ["jazyk a komunikácia"] : []), ...(roc ? [roc[3] ? `${roc[1]}. ${roc[2] === "a" ? "a" : "–"} ${roc[3]}. ročník` : `${roc[1]}. ročník`] : []), ...(cyklus ? [`${{ i: 1, ii: 2, iii: 3 }[cyklus] ?? cyklus}. cyklus`] : [])])];
 }
 
 const kluc = (s: Stupnica) => `${s.jednotka}|${s.max}|${s.riadky.map((r) => `${r.od}-${r.do}`).join(",")}`;
@@ -182,6 +249,7 @@ export function rokDokumentu(text: string, terajsi: number): { rok: number; od: 
   for (const m of t.matchAll(/(?:platnost|ucinnost|plati|platny|platna|platne|ucinny|nadobuda|vstupuje|aktualizaci)[^.]{0,80}?(?<!\d)(\d{1,2})\s?\.\s?(\d{1,2}|[a-z]{3,10})\.?\s?(20[12]\d)/g)) {
     const mes = /^\d/.test(m[2]!) ? Number(m[2]) : MESIACE.findIndex((x) => m[2]!.startsWith(x)) + 1;
     if (/(?<![a-z])do(?![a-z])/.test(m[0])) continue; // „platí do 30. 6.“ nie je začiatok platnosti
+    if (m[3] === "2011" && mes === 5 && Number(m[1]) === 1) continue; // od 1. 5. 2011 platí pokyn ministerstva č. 22/2011, nie poriadok školy
     if (mes >= 1 && mes <= 12 && Number(m[1]) >= 1 && Number(m[1]) <= 31) datumy.push(`${m[3]}-${String(mes).padStart(2, "0")}-${m[1]!.padStart(2, "0")}`);
   }
   // Školský rok dátumu: od augusta nový.

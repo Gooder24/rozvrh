@@ -27,7 +27,7 @@ export function znamkovanieSkoly(z: Zaznam | undefined, terajsi: number, bezpecn
   if (!url || (!stupnice.length && !slovne)) return null;
   const dokument = z.dokument && !meno(z.dokument, BEZ_POCTOV, false) ? cisty(z.dokument.replace(/&[a-z]+;?|[→►]/gi, " ").replace(/%28/g, "(").replace(/%29/g, ")").replace(/\(\d\)/g, "").replace(/_/g, " ").replace(/\s*\((?:(?:PDF|DOCX?)[;,] )?[\d.,]+ [KM]B\)|\.(?:pdf|docx?)\b/gi, ""), 90) : "";
   return {
-    aktualne: z.rok === terajsi, skolskyRok: rokSlovom(z.rok), platiOd: z.od && !z.od.endsWith("-06-30") ? z.od : null, stupnice, slovne,
+    aktualne: z.rok === terajsi, skolskyRok: rokSlovom(z.rok), podlaSuboru: !!z.podlaSuboru, platiOd: z.od && !z.od.endsWith("-06-30") ? z.od : null, stupnice, slovne,
     dokument: /\p{L}{4}/u.test(dokument) ? dokument : "Dokument školy o hodnotení", url, skontrolovane: z.skusane,
   };
 }
