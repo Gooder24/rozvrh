@@ -1,6 +1,7 @@
 // Ochrana pred Workerom (na okraji Cloudflare, nemíňa denný limit 100 000 behov Workera):
-//   1. obmedzenie rýchlosti pre /api/v1/ a /mcp: 10 požiadaviek za 10 s z jednej IP, potom 10 s blok (Free plán nedovolí
-//      dlhšie okno; jedna IP tak spustí Worker najviac asi 86 000-krát za deň),
+//   1. obmedzenie rýchlosti pre /api/v1/, /mcp a /hladat/: 20 požiadaviek za 10 s z jednej IP, potom 10 s blok (Free plán nedovolí
+//      dlhšie okno). Jeden agent cez MCP pošle asi 6 požiadaviek a agenti veľkých služieb zdieľajú IP: pri pôvodných 10 už
+//      druhý agent naraz dostal 429 (26. 12. 2026). Jedna IP by tak pri útoku vedela minúť denný limit behov asi za 14 hodín,
 //   2. blok metód: mimo /mcp len GET, HEAD a OPTIONS (POST na ľubovoľnú cestu by inak spúšťal Worker), na /mcp len GET
 //      (klienti MCP ním skúšajú SSE a čakajú 405 od Workera), POST a OPTIONS; PUT či DELETE by spustili Worker zbytočne.
 // Pravidlá pridá do zóny dvoriste.xyz, ak tam ešte nie sú (podľa ref), iné pravidlá zóny nemení.
@@ -16,10 +17,10 @@ const HOST = new URL(ADRESA).host;
 type Pravidlo = { id?: string; ref: string; description: string; expression: string; action: string; ratelimit?: Record<string, unknown> };
 const PRAVIDLA: Record<string, Pravidlo> = {
   http_ratelimit: {
-    ref: "rozvrh-api-limit", description: "rozvrh: API a MCP najviac 10 požiadaviek za 10 s z jednej IP",
-    expression: `(http.host eq "${HOST}" and (starts_with(http.request.uri.path, "/api/v1/") or http.request.uri.path eq "/mcp"))`,
+    ref: "rozvrh-api-limit", description: "rozvrh: API, MCP a hľadanie najviac 20 požiadaviek za 10 s z jednej IP",
+    expression: `(http.host eq "${HOST}" and (starts_with(http.request.uri.path, "/api/v1/") or http.request.uri.path eq "/mcp" or starts_with(http.request.uri.path, "/hladat")))`,
     action: "block",
-    ratelimit: { characteristics: ["ip.src", "cf.colo.id"], period: 10, requests_per_period: 10, mitigation_timeout: 10 },
+    ratelimit: { characteristics: ["ip.src", "cf.colo.id"], period: 10, requests_per_period: 20, mitigation_timeout: 10 },
   },
   http_request_firewall_custom: {
     ref: "rozvrh-len-citanie", description: "rozvrh: mimo /mcp len GET, HEAD a OPTIONS, na /mcp len GET, POST a OPTIONS",

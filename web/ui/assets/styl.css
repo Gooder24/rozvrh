@@ -215,12 +215,15 @@ main{padding-block:1.5rem 4rem}
 .stupnica th,.stupnica td{border-top:1px solid var(--stvorcek);padding:6px 12px 6px 0;text-align:left;font-weight:400;white-space:nowrap}
 .stupnica th b{display:inline-block;min-width:1.4rem;font-weight:800;color:var(--atrament);font-size:1.0625rem}
 .stupnica td{width:100%;padding-right:0}
-.dalsie{margin-top:1.25rem}
-.dalsie summary{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-weight:600;color:var(--atrament)}
-.dalsie summary::-webkit-details-marker{display:none}
-.dalsie summary::before{content:"";width:7px;height:7px;border:solid var(--ceruzka);border-width:0 2px 2px 0;transform:rotate(-45deg)}
-.dalsie[open] summary::before{transform:rotate(45deg)}
-.dalsie summary:hover{text-decoration:underline;text-underline-offset:.18em}
+.dalsie,.rozvrh-text{margin-top:1.25rem}
+.dalsie summary,.rozvrh-text summary{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-weight:600;color:var(--atrament)}
+.dalsie summary::-webkit-details-marker,.rozvrh-text summary::-webkit-details-marker{display:none}
+.dalsie summary::before,.rozvrh-text summary::before{content:"";width:7px;height:7px;border:solid var(--ceruzka);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.dalsie[open] summary::before,.rozvrh-text[open] summary::before{transform:rotate(45deg)}
+.dalsie summary:hover,.rozvrh-text summary:hover{text-decoration:underline;text-underline-offset:.18em}
+.rozvrh-text h3{margin:1.25rem 0 .25rem}
+.rozvrh-text ul{margin:0;padding:0;list-style:none}
+.rozvrh-text li{padding:.15rem 0;overflow-wrap:anywhere}
 .pas{position:relative;height:1.75rem;border-radius:var(--r-blok);background:var(--stvorcek);overflow:hidden}
 .pas::before{content:"";position:absolute;inset-block:0;left:calc(var(--l)*100%);width:max(calc(var(--w)*100%),3px);background:var(--hodina);border-radius:var(--r-blok)}
 .pas span{position:absolute;inset-block:0;display:flex;align-items:center;padding-inline:8px;font-weight:600}

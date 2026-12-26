@@ -4,7 +4,9 @@
 //   historiaSkoly(skoly, kontext) → Map<id školy, Historia>   (volá web/build.ts, zapíše /data/historia/<id>.json)
 // Názvy verzií, ktoré si dala škola („Rozvrh počas PN …“), sa nepreberajú: verziu určujú len dátumy.
 import { gunzipSync, gzipSync } from "node:zlib";
-import { mkdir, rename } from "node:fs/promises";
+import { mkdir, mkdtemp, rename, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { deserialize, serialize } from "node:v8";
 import { bezMien, triedyZRaw, type KontextSkol } from "./data";
 import type { Blok, Hodina, Skola, Trieda } from "./typy";
 import type { Historia, KratkyBlok } from "./ui/verzie";
@@ -50,7 +52,27 @@ async function surove(sub: string, verzie: Verzia[]): Promise<Map<string, Surova
   return new Map(Object.entries(ulozene));
 }
 
-export async function historiaSkoly(skoly: Skola[], kontext: KontextSkol, dnes = new Date().toISOString().slice(0, 10)) {
+/** Archív má vyše 1,5 GB a čistenie mien beží asi dve minúty na jednom jadre: školy sa rozdelia medzi procesy. Každá
+ *  škola sa počíta sama (kontext sa len číta), výsledok je v poradí `skoly`, teda rovnaký ako z jedného procesu. */
+export async function historiaSkoly(skoly: Skola[], kontext: KontextSkol, dnes = new Date().toISOString().slice(0, 10), procesov = Math.min(5, Math.ceil(navigator.hardwareConcurrency / 2))) {
+  // Proces nepotrebuje dnešné rozvrhy tried ani školy bez verejného rozvrhu.
+  const treba = skoly.filter((s) => s.stav === "verejny_rozvrh" && s.edupage).map((s) => ({ ...s, triedy: [] }));
+  if (procesov < 2 || treba.length < 50) return historiaCasti(treba, kontext, dnes);
+  const dir = await mkdtemp(`${tmpdir()}/rozvrh-historia-`);
+  try {
+    const casti = await Promise.all(Array.from({ length: procesov }, async (_, k) => {
+      const vstup = `${dir}/${k}`;
+      await Bun.write(vstup, serialize({ skoly: treba.filter((_s, i) => i % procesov === k), kontext, dnes }));
+      const kod = await Bun.spawn([process.execPath, import.meta.path, vstup], { stdout: "inherit", stderr: "inherit" }).exited;
+      if (kod !== 0) throw new Error(`história rozvrhov: proces ${k} skončil s kódom ${kod}`);
+      return deserialize(await Bun.file(`${vstup}.von`).bytes()) as Map<string, Historia>;
+    }));
+    const vsetky = new Map(casti.flatMap((c) => [...c]));
+    return new Map(treba.flatMap((s) => (vsetky.has(s.id) ? [[s.id, vsetky.get(s.id)!] as const] : [])));
+  } finally { await rm(dir, { recursive: true, force: true }); }
+}
+
+export async function historiaCasti(skoly: Skola[], kontext: KontextSkol, dnes: string) {
   const zoznam = (await Bun.file(`${DIR}/verzie.json`).json().catch(() => ({}))) as Record<string, Verzia[]>;
   const von = new Map<string, Historia>();
   for (const s of skoly) {
@@ -109,4 +131,11 @@ export async function historiaSkoly(skoly: Skola[], kontext: KontextSkol, dnes =
     von.set(s.id, h);
   }
   return von;
+}
+
+// Pomocný proces historiaSkoly: prečíta svoju časť škôl a výsledok zapíše vedľa vstupu.
+if (import.meta.main) {
+  const vstup = process.argv[2]!;
+  const { skoly, kontext, dnes } = deserialize(await Bun.file(vstup).bytes()) as { skoly: Skola[]; kontext: KontextSkol; dnes: string };
+  await Bun.write(`${vstup}.von`, serialize(await historiaCasti(skoly, kontext, dnes)));
 }

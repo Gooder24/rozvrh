@@ -34,6 +34,8 @@ export type Mesto = {
 };
 export type StrankaSkoly = {
   hlava: Hlava; omrvinky: Omrvinka[]; skola: Skola;
+  /** Názov, ktorý školu určí aj medzi rovnomennými: „Gymnázium, Veľká okružná 22, Žilina“. */
+  celyNazov: string;
   /** Cesta k JSON so všetkými triedami (pre klienta): /data/skoly/<id>.json */
   dataCesta: string;
   /** Iné školy v tom istom meste. */
@@ -61,5 +63,6 @@ export type Render = {
   vysokeSkoly(d: VysokeSkoly): string;
   vsSkola(d: VsSkolaStranka): string;
   vsProgram(d: VsStranka): string;
+  hladat(d: { hlava: Hlava }): string;
   chyba404(d: { hlava: Hlava }): string;
 };
