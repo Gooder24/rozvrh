@@ -310,7 +310,8 @@ ${kod(`{
     "rozvrh": { "url": "${WEB}/mcp" }
   }
 }`)}
-<p>V aplikáciách Claude a ChatGPT pridajte vlastný konektor a zadajte doň adresu servera <code>${WEB}/mcp</code>. Prihlásenie netreba.</p></div>`);
+<p>V aplikáciách Claude a ChatGPT pridajte vlastný konektor a zadajte doň adresu servera <code>${WEB}/mcp</code>. Prihlásenie netreba.</p>
+<p>Server je aj v katalógu <a href="https://glama.ai/mcp/connectors/xyz.dvoriste/rozvrh">Glama</a>, kde si jeho nástroje vyskúšate v prehliadači.</p></div>`);
 
 export const oProjekte = (d: OProjekte) => {
   const c = d.celkom.spolu;
