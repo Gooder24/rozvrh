@@ -1,5 +1,7 @@
 # Rozvrhy škôl
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gooder24-rozvrh-ec398504/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gooder24-rozvrh-ec398504)
+
 Zvonenie a rozvrhy hodín základných a stredných škôl na Slovensku: https://rozvrh.dvoriste.xyz
 (webová stránka, [API](https://rozvrh.dvoriste.xyz/api/) a MCP server).
 
