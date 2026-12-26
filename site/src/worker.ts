@@ -1,6 +1,6 @@
 // Worker pre rozvrh.dvoriste.xyz: API /api/v1/…, MCP /mcp, hľadanie bez JavaScriptu /hladat/?q=… a stránky programov vysokých škôl /vysoke-skoly/<id>/ (hotové HTML
 // v dieloch, lebo každá zvlášť by prekročila limit počtu súborov). Všetko ostatné sú statické súbory (site/public).
-// Limit: 120 požiadaviek za minútu na IP (IPv6 na celú /64) pre API aj MCP (väzba LIMIT, počíta sa v každom mieste
+// Limit: 300 požiadaviek za minútu na IP (IPv6 na celú /64) pre API aj MCP (väzba LIMIT, počíta sa v každom mieste
 // Cloudflare zvlášť). Pred Workerom stojí ešte pravidlo WAF (web/cloudflare.ts), ktoré záplavu zastaví bez behu Workera.
 import { Hono } from "hono";
 import { createMcpHandler, McpServer } from "@modelcontextprotocol/server";

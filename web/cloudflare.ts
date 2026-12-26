@@ -1,7 +1,8 @@
 // Ochrana pred Workerom (na okraji Cloudflare, nemíňa denný limit 100 000 behov Workera):
-//   1. obmedzenie rýchlosti pre /api/v1/, /mcp a /hladat/: 20 požiadaviek za 10 s z jednej IP, potom 10 s blok (Free plán nedovolí
-//      dlhšie okno). Jeden agent cez MCP pošle asi 6 požiadaviek a agenti veľkých služieb zdieľajú IP: pri pôvodných 10 už
-//      druhý agent naraz dostal 429 (26. 12. 2026). Jedna IP by tak pri útoku vedela minúť denný limit behov asi za 14 hodín,
+//   1. obmedzenie rýchlosti pre /api/v1/, /mcp a /hladat/: 50 požiadaviek za 10 s z jednej IP, potom 10 s blok (Free plán nedovolí
+//      dlhšie okno). Jeden agent cez MCP pošle za pár sekúnd 7 požiadaviek a agenti veľkých služieb zdieľajú IP: pri 20 už
+//      dvaja naraz dostávali 429 (namerané 26. 12. 2026). Cena: jedna IP by pri útoku minula denný limit behov asi za 6 hodín;
+//      statické stránky vtedy idú ďalej, API, MCP a hľadanie bez JavaScriptu až po polnoci UTC,
 //   2. blok metód: mimo /mcp len GET, HEAD a OPTIONS (POST na ľubovoľnú cestu by inak spúšťal Worker), na /mcp len GET
 //      (klienti MCP ním skúšajú SSE a čakajú 405 od Workera), POST a OPTIONS; PUT či DELETE by spustili Worker zbytočne,
 //   3. kto si úvod alebo /vysoke-skoly/ vypýta ako text/markdown (Claude a ďalší agenti, prehliadače nie), dostane /llms.txt:
@@ -19,10 +20,10 @@ const HOST = new URL(ADRESA).host;
 type Pravidlo = { id?: string; ref: string; description: string; expression: string; action: string; action_parameters?: Record<string, unknown>; ratelimit?: Record<string, unknown> };
 const PRAVIDLA: Record<string, Pravidlo> = {
   http_ratelimit: {
-    ref: "rozvrh-api-limit", description: "rozvrh: API, MCP a hľadanie najviac 20 požiadaviek za 10 s z jednej IP",
+    ref: "rozvrh-api-limit", description: "rozvrh: API, MCP a hľadanie najviac 50 požiadaviek za 10 s z jednej IP",
     expression: `(http.host eq "${HOST}" and (starts_with(http.request.uri.path, "/api/v1/") or http.request.uri.path eq "/mcp" or starts_with(http.request.uri.path, "/hladat")))`,
     action: "block",
-    ratelimit: { characteristics: ["ip.src", "cf.colo.id"], period: 10, requests_per_period: 20, mitigation_timeout: 10 },
+    ratelimit: { characteristics: ["ip.src", "cf.colo.id"], period: 10, requests_per_period: 50, mitigation_timeout: 10 },
   },
   http_request_firewall_custom: {
     ref: "rozvrh-len-citanie", description: "rozvrh: mimo /mcp len GET, HEAD a OPTIONS, na /mcp len GET, POST a OPTIONS",
