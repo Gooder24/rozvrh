@@ -17,7 +17,8 @@ import { bezDiakritiky, dielVs, HLAVICKY_STRANKY, textyHladania } from "../site/
 const render: Render = ui;
 const VON = "site/public";
 const vytvorene = new Date().toISOString();
-const INDEXNOW_KLUC = "3f6c1e0b9a7d4c2e8b5a1f0d6e9c7b24";
+// Bing si pamätá neúspešnú kontrolu kľúča (403 „UserForbiddedToAccessSite“) aj po oprave; pomôže len nový kľúč.
+const INDEXNOW_KLUC = "78adce9000f2e79dbeea3648bd1d68fd";
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const jsonLd = (o: unknown) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
@@ -296,7 +297,17 @@ if (await Bun.file("web/ui/klient.ts").exists()) {
 
 // Vyhľadávače.
 const dnes = vytvorene.slice(0, 10);
-await zapis("/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((c) => `<url><loc>${ADRESA}${c}</loc><lastmod>${zmeny[c]?.datum ?? dnes}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+// Mapa stránok po častiach: Search Console a Bing potom ukážu, koľko stránok ktorého druhu zaindexovali.
+const sitemapXml = (obal: string, polozka: string, riadky: { cesta: string; datum: string }[]) =>
+  `<?xml version="1.0" encoding="UTF-8"?>\n<${obal} xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${riadky.map((r) => `<${polozka}><loc>${ADRESA}${r.cesta}</loc><lastmod>${r.datum}</lastmod></${polozka}>`).join("\n")}\n</${obal}>\n`;
+const castiMapy = skupiny(sitemap, (c) => c.startsWith("/skola/") ? "skoly" : c.startsWith("/vysoke-skoly/") ? "vysoke-skoly" : "obce");
+const mapy: { cesta: string; datum: string }[] = [];
+for (const [cast, cesty] of castiMapy) {
+  const riadky = cesty.map((c) => ({ cesta: c, datum: zmeny[c]?.datum ?? dnes }));
+  mapy.push({ cesta: `/sitemap-${cast}.xml`, datum: riadky.map((r) => r.datum).sort().at(-1)! });
+  await zapis(`/sitemap-${cast}.xml`, sitemapXml("urlset", "url", riadky));
+}
+await zapis("/sitemap.xml", sitemapXml("sitemapindex", "sitemap", mapy));
 // Vyhľadávače a hromadné zbery indexujú stránky; API, výsledky hľadania a surové JSON nie (míňali by denný limit Workera
 // a nemajú čo hľadať). Všetci ostatní smú všetko: robots.txt číta aj agent, ktorý ide po odpoveď na jednu otázku, a jeho meno
 // dopredu nepoznáme. Zoznam menuje len zbery, nie agentov konajúcich na pokyn človeka (ChatGPT-User, Claude-User…).
