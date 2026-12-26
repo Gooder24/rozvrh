@@ -283,7 +283,7 @@ Mená učiteľov a žiakov základných a stredných škôl tu nie sú. Pri pred
 - [OpenAPI](${ADRESA}/openapi.json): popis JSON API, bez kľúča, CORS povolený, najviac 60 požiadaviek za minútu z jednej IP.
 - Hľadanie školy: ${ADRESA}/api/v1/schools?q=<názov alebo obec>&stupen=SŠ|ZŠ&kraj=<kraj>
 - Zvonenie školy: ${ADRESA}/api/v1/schools/<id>/zvonenie (id z hľadania)
-- Známkovanie školy (stupnica, školský rok poriadku, odkaz): ${ADRESA}/api/v1/schools/<id>/znamkovanie
+- Známkovanie školy (stupnica, školský rok poriadku, odkaz; pole "odhad" nie je údaj školy, len najčastejšia stupnica podobných škôl): ${ADRESA}/api/v1/schools/<id>/znamkovanie
 - Vysoké školy: programy ${ADRESA}/api/v1/programs?q=<slová>, predmety programu ${ADRESA}/api/v1/programs/<id> (kto učí, ako predmet prebieha, stupnica, zdroj); všetky akreditované programy SR a ČR vrátane tých bez predmetov: ${ADRESA}/data/vs/skoly.json
 - Triedy a rozvrh triedy: ${ADRESA}/api/v1/schools/<id>/triedy, ${ADRESA}/api/v1/schools/<id>/triedy/<trieda>/rozvrh
 

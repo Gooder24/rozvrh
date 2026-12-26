@@ -3,7 +3,7 @@
 import type { Zaznam } from "../prieskum/znamkovanie";
 import { pouzitieDokumentu, zrozumitelnaVeta } from "../prieskum/stupnica";
 import { cisty, meno } from "./sukromie";
-import type { Stupnica, Znamkovanie } from "./typy";
+import type { OdhadZnamkovania, Skola, Stupnica, Znamkovanie } from "./typy";
 
 /** Staršie poriadky sa nezobrazujú vôbec: rok pred troma a viac rokmi už o dnešku nič nehovorí. */
 const NAJVIAC_ROKOV = 2;
@@ -30,4 +30,39 @@ export function znamkovanieSkoly(z: Zaznam | undefined, terajsi: number, bezpecn
     aktualne: z.rok === terajsi, skolskyRok: rokSlovom(z.rok), podlaSuboru: !!z.podlaSuboru, platiOd: z.od && !z.od.endsWith("-06-30") ? z.od : null, stupnice, slovne,
     dokument: /\p{L}{4}/u.test(dokument) ? dokument : "Dokument školy o hodnotení", url, skontrolovane: z.skusane,
   };
+}
+
+/** Školy, kde sa percentami bežne neznámkuje alebo o tom nemáme údaje: špeciálne, praktické, učilištia, konzervatóriá, pre nadaných. */
+const BEZ_ODHADU = /špeciáln|špec\.|internátn|praktick|učilišt|^OU |postihn|nadan|konzervat|reedukač|pre žiakov s|pre deti s/i;
+
+/** Najčastejšie hranice medzi školami jedného stupňa; každá škola sa ráta raz, hlavnou percentuálnou stupnicou. */
+export function odhadStupnice(skoly: Pick<Skola, "znamkovanie">[]): OdhadZnamkovania | null {
+  const podla = new Map<string, number[]>();
+  let zo = 0;
+  for (const s of skoly) {
+    const z = s.znamkovanie?.stupnice.filter((x) => x.jednotka === "%") ?? [];
+    const hranice = (z.find((x) => !x.pre) ?? z[0])?.riadky.map((r) => Math.round(r.od));
+    if (hranice?.length !== 5) continue;
+    zo++;
+    const k = hranice.slice(0, 3).join("/");
+    podla.set(k, [...(podla.get(k) ?? []), hranice[3]!]);
+  }
+  const naj = [...podla].sort((a, b) => b[1].length - a[1].length)[0];
+  if (!naj || zo < 30) return null;
+  // Najužšie rozmedzie hranice 4 a 5, do ktorého sa zmestí aspoň 90 % týchto škôl.
+  const stvorky = naj[1].sort((a, b) => a - b), kolko = Math.ceil(stvorky.length * 0.9);
+  const patkaPod = stvorky.slice(0, stvorky.length - kolko + 1).map((od, i): [number, number] => [od, stvorky[i + kolko - 1]!])
+    .sort((a, b) => a[1] - a[0] - (b[1] - b[0]))[0]!;
+  return { hranice: naj[0].split("/").map(Number), patkaPod, ma: naj[1].length, zo };
+}
+
+/** Odhad dostane len škola, o ktorej známkovaní nemáme žiadny vlastný údaj, ani starý. */
+export function doplnOdhady(skoly: Skola[], zaznamy: Record<string, Zaznam>) {
+  for (const stupen of ["SŠ", "ZŠ"] as const) {
+    const zoStupna = skoly.filter((s) => s.stupen === stupen), odhad = odhadStupnice(zoStupna);
+    if (odhad) for (const s of zoStupna) {
+      const z = zaznamy[s.id];
+      if (!s.znamkovanie && !z?.stupnice?.length && !z?.slovne && ![s.nazov, s.druh, s.typ].some((x) => BEZ_ODHADU.test(x))) s.znamkovanieOdhad = odhad;
+    }
+  }
 }

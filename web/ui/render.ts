@@ -4,7 +4,7 @@
 import { volnyDen } from "../volno";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
-import type { SkolaKratko, Stupnica } from "../data";
+import type { OdhadZnamkovania, SkolaKratko, Stupen, Stupnica } from "../data";
 import { vDruhu, vObci } from "../obce";
 import type { Api, Domov, Hlava, Kraj, Mesto, Omrvinka, OProjekte, Pocty, StrankaSkoly, VsPredmet, VsSkolaStranka, VsStranka, VysokeSkoly } from "../stranky";
 
@@ -143,12 +143,25 @@ ${os ? `<p class="teraz" id="teraz" role="status" data-kraj="${esc(d.skoly[0]?.k
 const ZNAMKY = ["výborný", "chválitebný", "dobrý", "dostatočný", "nedostatočný"];
 const desatinne = (n: number) => String(n).replace(".", ",");
 /** Rozsah známky priamo v pruhu: vedľa farebnej časti na tej strane, kde je viac miesta; keď ho nie je nikde dosť, v nej. */
-const pasZnamky = (l: number, w: number, text: string) =>
-  `<div class="pas" style="--l:${+l.toFixed(4)};--w:${+w.toFixed(4)}"><span class="${Math.max(l, 1 - l - w) < 0.4 ? "vnutri" : l >= 1 - l - w ? "vlavo" : "vpravo"}">${text}</span></div>`;
+const pasZnamky = (l: number, w: number, text: string, navyse = "") =>
+  `<div class="pas" style="--l:${+l.toFixed(4)};--w:${+w.toFixed(4)}"><span class="${Math.max(l, 1 - l - w) < 0.4 ? "vnutri" : l >= 1 - l - w ? "vlavo" : "vpravo"}">${text}</span>${navyse}</div>`;
 /** Stupnica známok: pruh ukazuje, akú časť celku známka zaberá, a nesie aj jej rozsah. */
 const stupnica = (s: Stupnica, spolu: number) => `<table class="stupnica"><caption>${s.pre ? `Pre: ${esc(s.pre.join(", "))}` : spolu > 1 ? "Bez určenia predmetu" : `<span class="vh">Stupnica známok</span>`}</caption>
 <thead class="vh"><tr><th scope="col">Známka</th><th scope="col">Rozsah</th></tr></thead><tbody>${s.riadky.map((r) =>
   `<tr><th scope="row"><b>${r.znamka}</b> ${ZNAMKY[r.znamka - 1]}</th><td>${pasZnamky(r.od / s.max, (r.do - r.od) / s.max, `${r.menejAko ? `menej ako ${desatinne(r.do)}` : `${desatinne(r.do)} – ${desatinne(r.od)}`} ${s.jednotka === "%" ? "%" : "b."}`)}</td></tr>`).join("")}</tbody></table>`;
+
+/** Odhad: svetlé pruhy s obrysom namiesto plných a šrafované miesto, kde sa hranica medzi 4 a 5 líši. */
+const odhadStupnice = (o: OdhadZnamkovania, stupen: Stupen) => {
+  const [a = 0, b = 0, c = 0] = o.hranice, [p, q] = o.patkaPod, patka = p === q ? `${p}` : `${p} – ${q}`;
+  const riadky: [number, number, string][] = [[a, 100, `100 – ${a} %`], [b, a - 1, `${a - 1} – ${b} %`], [c, b - 1, `${b - 1} – ${c} %`], [p, c - 1, `pod ${c} %`], [0, q, `pod ${patka} %`]];
+  const skoly = stupen === "ZŠ" ? "základných" : "stredných";
+  return `<section id="znamkovanie"><h2>Známkovanie <span class="beta-znak">odhad</span></h2>
+<p class="neoverene"><b>Toto je odhad, nie údaj školy.</b> Stupnicu tejto školy sme nenašli. Takéto hranice má ${o.ma / o.zo < 0.7 ? "len " : ""}${o.ma} z ${o.zo} ${skoly} škôl, ktorých percentá poznáme. Učiteľ môže mať pri svojom predmete iné.</p>
+<div class="dvoje"><div><table class="stupnica odhad"><caption><span class="vh">Odhad stupnice známok</span></caption>
+<thead class="vh"><tr><th scope="col">Známka</th><th scope="col">Rozsah</th></tr></thead><tbody>${riadky.map(([od, d, text], i) =>
+    `<tr><th scope="row"><b>${i + 1}</b> ${ZNAMKY[i]}</th><td>${pasZnamky(od / 100, (d - od) / 100, text, i > 2 && q > p ? `<i style="--l:${p / 100};--w:${(q - p) / 100}"></i>` : "")}</td></tr>`).join("")}</tbody></table></div>
+<dl class="udaje">${q > p ? `<dt>Medzi 4 a 5</dt><dd>hranica sa líši, býva od ${p} do ${q}&nbsp;%</dd>` : ""}<dt>Poznáte ju?</dt><dd><a href="${GITHUB}/issues">Napíšte nám, kde ju škola zverejnila</a></dd></dl></div></section>`;
+};
 
 export const skola = (d: StrankaSkoly) => {
   const s = d.skola;
@@ -188,7 +201,7 @@ export const skola = (d: StrankaSkoly) => {
   const znamkovanie = zn ? `<section id="znamkovanie"><h2>Známkovanie <span class="beta-znak">beta</span></h2>
 ${zn.aktualne ? "" : `<p class="neoverene"><b>Neoverené, zo školského roka ${esc(zn.skolskyRok)}.</b> Z dokumentu nevyplýva, že platí aj teraz. Opýtajte sa školy.</p>`}
 <div class="dvoje"><div>${zn.stupnice.slice(0, vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}${zn.stupnice.length > vidno ? `<details class="dalsie"><summary>Ďalšie stupnice z dokumentu (${zn.stupnice.length - vidno})</summary>${zn.stupnice.slice(vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}</details>` : ""}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
-<dl class="udaje"><dt>Zdroj</dt><dd><a href="${esc(zn.url)}" rel="nofollow noopener ugc">${esc(zn.dokument)}</a></dd><dt>Školský rok</dt><dd>${esc(zn.skolskyRok)}${zn.podlaSuboru ? " <small>podľa dátumu súboru</small>" : ""}</dd>${zn.platiOd ? `<dt>Platí od</dt><dd>${datum(zn.platiOd)}</dd>` : ""}<dt>Skontrolované</dt><dd>${datum(zn.skontrolovane)}</dd></dl></div></section>` : "";
+<dl class="udaje"><dt>Zdroj</dt><dd><a href="${esc(zn.url)}" rel="nofollow noopener ugc">${esc(zn.dokument)}</a></dd><dt>Školský rok</dt><dd>${esc(zn.skolskyRok)}${zn.podlaSuboru ? " <small>podľa dátumu súboru</small>" : ""}</dd>${zn.platiOd ? `<dt>Platí od</dt><dd>${datum(zn.platiOd)}</dd>` : ""}<dt>Skontrolované</dt><dd>${datum(zn.skontrolovane)}</dd></dl></div></section>` : s.znamkovanieOdhad ? odhadStupnice(s.znamkovanieOdhad, s.stupen) : "";
   const rz = s.rozvrh;
   const fakt = (co: string, kolko: string | number) => `<div><dt>${co}</dt><dd>${kolko}</dd></div>`;
   const rozvrh = rz && s.triedy.length ? `<section id="rozvrh" data-src="${esc(d.dataCesta)}"${d.historia ? ` data-historia="${esc(d.historia.cesta)}" data-verzii="${d.historia.pocet}"${rz.od ? ` data-od="${esc(rz.od)}"` : ""}` : ""}><h2>Rozvrh tried</h2>
@@ -222,7 +235,7 @@ export const api = (d: Api) => obal(d.hlava, `<div class="text siroke"><h1>API a
 <tr><td><code>GET /api/v1/schools</code></td><td>Zoznam škôl: <code>{ pocet, skoly }</code>. Filtre: <code>q</code> (názov alebo obec), <code>mesto</code>, <code>kraj</code>, <code>stupen</code> (<code>SŠ</code>, <code>ZŠ</code>), <code>stav</code> (<code>verejny_rozvrh</code>, <code>len_zvonenie</code>, <code>nenajdene</code>), <code>limit</code>.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}</code></td><td>Celý záznam školy. <code>id</code> je EDUID z registra (<code>100009276</code>) alebo subdoména EduPage (<code>gvoza</code>).</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/zvonenie</code></td><td>Časy hodín, obedná prestávka, ak ju škola menuje, a zdroj, z ktorého sú.</td></tr>
-<tr><td><code>GET /api/v1/schools/{id}/znamkovanie</code></td><td>Stupnica známok zo zverejneného poriadku školy, školský rok dokumentu a odkaz. <code>aktualne: false</code> je starší poriadok, pri ktorom nevieme, či ešte platí; <code>null</code> znamená, že sme ho nenašli.</td></tr>
+<tr><td><code>GET /api/v1/schools/{id}/znamkovanie</code></td><td>Stupnica známok zo zverejneného poriadku školy, školský rok dokumentu a odkaz. <code>aktualne: false</code> je starší poriadok, pri ktorom nevieme, či ešte platí; <code>null</code> znamená, že sme ho nenašli. Vtedy môže byť vyplnené pole <code>odhad</code>: najčastejšia stupnica medzi školami rovnakého stupňa, nie údaj školy.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy</code></td><td>Triedy školy s verejným rozvrhom.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy/{trieda}/rozvrh</code></td><td>Týždenný rozvrh triedy: deň, hodina, predmet, učebňa, skupina, týždeň.</td></tr>
 </tbody></table>
@@ -254,7 +267,7 @@ curl "${WEB}/api/v1/schools/gvoza/triedy/IV.A/rozvrh"`)}
 <table class="api"><thead><tr><th scope="col">Nástroj</th><th scope="col">Na čo je</th></tr></thead><tbody>
 <tr><td><code>hladaj_skoly</code></td><td>Nájde školy podľa názvu, obce, kraja, stupňa alebo stavu.</td></tr>
 <tr><td><code>zvonenie</code></td><td>Časy hodín a prestávok jednej školy.</td></tr>
-<tr><td><code>znamkovanie</code></td><td>Ako škola známkuje: stupnica, slovné hodnotenie, zdroj a školský rok.</td></tr>
+<tr><td><code>znamkovanie</code></td><td>Ako škola známkuje: stupnica, slovné hodnotenie, zdroj a školský rok; odhad zvlášť.</td></tr>
 <tr><td><code>rozvrh_triedy</code></td><td>Týždenný rozvrh jednej triedy.</td></tr>
 <tr><td><code>vs_programy</code>, <code>vs_predmety</code></td><td>Študijné programy vysokých škôl a ich predmety: kto ich učí a ako prebiehajú.</td></tr>
 <tr><td><code>porovnaj_skoly</code></td><td>Porovná začiatok, koniec a prestávky viacerých škôl.</td></tr>
@@ -279,7 +292,7 @@ export const oProjekte = (d: OProjekte) => {
 <li><b>Rozvrhy tried a zvonenie</b> čítame z verejného rozhrania EduPage (<code>/timetable/server/</code>), teda z toho, čo škola sama ukazuje na svojej stránke bez prihlásenia.</li>
 <li><b>Zvonenie</b> škôl, ktoré rozvrh nezverejňujú, hľadáme na ich EduPage a na webe školy. Pri každej škole je uvedený zdroj a deň poslednej kontroly.</li>
 <li><b>Voľné dni</b>: prázdniny sú podľa termínov ministerstva školstva. Riaditeľské voľno poznáme, len keď ho škola zapísala do verejného kalendára alebo oznámila na úvodnej stránke EduPage; inak to pri škole píšeme.</li>
-<li><b>Známkovanie</b> čítame z klasifikačného alebo školského poriadku, ktorý škola zverejnila na svojom webe. Ukazujeme len stupnicu, ktorá sa z dokumentu dá prečítať celá. Poriadok, z ktorého nevyplýva, že platí v tomto školskom roku, označujeme ako neoverený, staršie než dva roky vynechávame.</li></ul>
+<li><b>Známkovanie</b> čítame z klasifikačného alebo školského poriadku, ktorý škola zverejnila na svojom webe. Ukazujeme len stupnicu, ktorá sa z dokumentu dá prečítať celá. Poriadok, z ktorého nevyplýva, že platí v tomto školskom roku, označujeme ako neoverený, staršie než dva roky vynechávame. Pri škole, ktorej stupnicu sme nenašli, ukazujeme najčastejšiu stupnicu ostatných škôl rovnakého stupňa a označujeme ju ako odhad. Špeciálnym školám, učilištiam a konzervatóriám ju nedávame.</li></ul>
 
 <h2>Ako často sa obnovujú</h2>
 <p>Každý druhý týždeň v stredu sa znova prečítajú rozvrhy, ich zvonenia a voľné dni. Zvonenie škôl bez verejného rozvrhu sa číta raz za mesiac v deň, keď sa učí. Štyrikrát do roka prebehne plná obnova vrátane zoznamu škôl z registra. Posledné zostavenie stránky: ${datum(d.vytvorene)}.</p>

@@ -116,7 +116,7 @@ function mcpServer(env: Env) {
     return s ? text(zvonenie(s)) : { ...text({ chyba: "Škola sa nenašla." }), isError: true };
   });
   server.registerTool("znamkovanie", {
-    description: "Ako škola známkuje podľa svojho zverejneného poriadku: stupnica (percentá alebo body na známku), slovné hodnotenie, školský rok dokumentu a odkaz. aktualne=false znamená, že z dokumentu nevyplýva platnosť v tomto školskom roku; null, že sme poriadok nenašli.",
+    description: "Ako škola známkuje podľa svojho zverejneného poriadku: stupnica (percentá alebo body na známku), slovné hodnotenie, školský rok dokumentu a odkaz. aktualne=false znamená, že z dokumentu nevyplýva platnosť v tomto školskom roku; null, že sme poriadok nenašli. Pole odhad nie je údaj školy: je to najčastejšia stupnica medzi školami rovnakého stupňa a tak ho treba aj povedať.",
     inputSchema: z.object({ skola: idSchema }), annotations: { readOnlyHint: true },
   }, async ({ skola }) => {
     const s = await najdi(env, skola, false);

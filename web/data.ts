@@ -9,7 +9,7 @@ import { celaObec } from "./obce";
 import { cisty, meno, nazovTriedy, SPECIALNE, zlozene, type Kontext } from "./sukromie";
 import { skolskyRok } from "../prieskum/sonda";
 import type { Zaznam } from "../prieskum/znamkovanie";
-import { znamkovanieSkoly } from "./znamkovanie";
+import { doplnOdhady, znamkovanieSkoly } from "./znamkovanie";
 import type { Blok, Hodina, Skola, Volno, SkolaKratko, Stav, Trieda } from "./typy";
 export type * from "./typy";
 
@@ -216,6 +216,7 @@ export async function nacitajSkolyAKontext(): Promise<{ skoly: Skola[]; kontext:
       ucitelia.set(r.eduid, uc);
     }
   }
+  doplnOdhady(skoly, znamkovanie);
   // V koľkých školách sa slovo objaví v názve skupiny, učebne, triedy alebo predmetu: priezvisko býva len v jednej-dvoch.
   const vyskyt = new Map<string, number>();
   for (const s of skoly) {

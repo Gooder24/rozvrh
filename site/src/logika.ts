@@ -80,7 +80,15 @@ export const zvonenie = (s: Skola) => ({
   skontrolovane: s.skontrolovane,
 });
 
-export const znamkovanie = (s: Skola) => ({ id: s.id, nazov: s.nazov, miesto: s.miesto, znamkovanie: s.znamkovanie ?? null });
+export const znamkovanie = (s: Skola) => ({ id: s.id, nazov: s.nazov, miesto: s.miesto, znamkovanie: s.znamkovanie ?? null,
+  // Zvlášť, aby si odhad nikto nepomýlil so stupnicou školy.
+  odhad: s.znamkovanieOdhad ? {
+    upozornenie: "Odhad, nie údaj školy: najčastejšia stupnica medzi školami rovnakého stupňa, ktorých percentá poznáme.",
+    percentaOd: Object.fromEntries(s.znamkovanieOdhad.hranice.map((h, i) => [i + 1, h])),
+    hranicaMedzi4a5: { od: s.znamkovanieOdhad.patkaPod[0], do: s.znamkovanieOdhad.patkaPod[1] },
+    podlaSkol: { zname: s.znamkovanieOdhad.zo, rovnake: s.znamkovanieOdhad.ma },
+  } : null,
+});
 
 export function rozvrhTriedy(s: Skola, trieda: string) {
   const t = s.triedy.find((x) => x.nazov === trieda) ?? s.triedy.find((x) => bezDiakritiky(x.nazov).replace(/[\s.]/g, "") === bezDiakritiky(trieda).replace(/[\s.]/g, ""));

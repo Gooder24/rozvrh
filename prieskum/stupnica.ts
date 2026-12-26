@@ -207,6 +207,8 @@ export function stupniceZTextu(text: string): Stupnica[] {
   const riadky = text.split(/\r?\n/);
   const podla = new Map<string, { s: Stupnica; popisy: (string | null)[] }>();
   for (const { stupnica, riadok } of najdi(text)) {
+    // Bodovanie maturitnej, záverečnej či prijímacej skúšky nehovorí nič o známkach počas roka.
+    if (stupnica.jednotka === "body" && /maturit|zaverecn\S* skus|prijimac/.test(bez(riadky.slice(Math.max(0, riadok - 40), riadok).join(" ").replace(/\s+/g, " ").slice(-700)))) continue;
     const k = kluc(stupnica);
     if (!podla.has(k)) podla.set(k, { s: stupnica, popisy: [] });
     podla.get(k)!.popisy.push(popis(riadky, riadok));

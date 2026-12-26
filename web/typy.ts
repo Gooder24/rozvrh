@@ -26,6 +26,16 @@ export type Znamkovanie = {
   dokument: string; url: string; skontrolovane: string;
 };
 
+/** Odhad stupnice pre školu, ktorej vlastnú nepoznáme: najčastejšia medzi školami toho istého stupňa. Nie je to údaj školy. */
+export type OdhadZnamkovania = {
+  /** Od koľkých percent je 1, 2 a 3. */
+  hranice: number[];
+  /** Hranica medzi 4 a 5 sa medzi školami líši: rozmedzie, v ktorom býva. */
+  patkaPod: [number, number];
+  /** Koľko škôl toho istého stupňa so známou percentuálnou stupnicou má tieto hranice (ma zo zo). */
+  ma: number; zo: number;
+};
+
 /** Riadok indexu: všetko, čo treba na zoznamy, hľadanie a mapu. */
 export type SkolaKratko = {
   id: string; slug: string; nazov: string; stupen: Stupen; typ: string; druh: string;
@@ -48,6 +58,8 @@ export type Skola = SkolaKratko & {
   triedy: Trieda[];
   /** Klasifikačný poriadok; null = nenašli sme ho alebo sa nedal spoľahlivo prečítať. */
   znamkovanie: Znamkovanie | null;
+  /** Len keď znamkovanie je null. */
+  znamkovanieOdhad?: OdhadZnamkovania;
   /** Podľa textu predmetu z rozvrhu: názov doplnený podľa iných škôl (odhad, beta) a farba predmetu (odtieň h 0–359, tón t 0/1). */
   predmety?: Record<string, { nazov: string; odhad: true }>;
   skontrolovane: string;

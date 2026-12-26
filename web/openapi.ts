@@ -27,7 +27,7 @@ export const openapi = {
       ], responses: { 200: ok("{ pocet, vytvorene, skoly[] }"), 400: chyba, 429: limit } } },
     "/api/v1/schools/{id}": { get: { summary: "Celý záznam školy vrátane rozvrhov tried", parameters: [id], responses: { 200: ok("Škola"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/zvonenie": { get: { summary: "Zvonenie školy", parameters: [id], responses: { 200: ok("Zvonenie a jeho zdroj"), 404: chyba, 429: limit } } },
-    "/api/v1/schools/{id}/znamkovanie": { get: { summary: "Ako škola známkuje: stupnica zo zverejneného klasifikačného poriadku, školský rok dokumentu a odkaz; aktualne=false je neoverený starší poriadok", parameters: [id], responses: { 200: ok("{ id, nazov, miesto, znamkovanie | null }"), 404: chyba, 429: limit } } },
+    "/api/v1/schools/{id}/znamkovanie": { get: { summary: "Ako škola známkuje: stupnica zo zverejneného klasifikačného poriadku, školský rok dokumentu a odkaz; aktualne=false je neoverený starší poriadok. Pole odhad nie je údaj školy, ale najčastejšia stupnica medzi školami rovnakého stupňa", parameters: [id], responses: { 200: ok("{ id, nazov, miesto, znamkovanie | null, odhad | null }"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/triedy": { get: { summary: "Zoznam tried s verejným rozvrhom", parameters: [id], responses: { 200: ok("Triedy"), 404: chyba, 429: limit } } },
     "/api/v1/schools/{id}/triedy/{trieda}/rozvrh": { get: {
       summary: "Týždenný rozvrh triedy", parameters: [id, { name: "trieda", in: "path", required: true, schema: { type: "string", maxLength: 50 }, description: "Názov triedy, napr. I.A" }],

@@ -122,3 +122,10 @@ test("tabuľka z webovej stránky, kde má každá bunka vlastný odsek", () => 
   const html = `<table>${r(1, "100 – 90 %")}${r(2, "89 – 75 %")}${r(3, "74 – 50 %")}${r(4, "49 – 30 %")}${r(5, "29 – 0 %")}</table>`;
   expect(hranice(textStranky(html))).toEqual(BEZNA);
 });
+
+test("bodovanie maturitnej skúšky nie je stupnica školy, percentá za ňou áno", () => {
+  const body = "Stupnica hodnotenia úspešnosti:\n1   25 – 23 bodov\n2   22 – 19 bodov\n3   18 – 12 bodov\n4   11 – 7 bodov\n5   6 – 0 bodov\n";
+  expect(stupniceZTextu(body)).toHaveLength(1);
+  expect(stupniceZTextu(`Maturitná komisia hodnotí praktickú časť.\n${body}`)).toEqual([]);
+  expect(hranice(`Maturitná komisia hodnotí praktickú časť.\nTesty:\n1   100 – 90 %\n2   89 – 75 %\n3   74 – 50 %\n4   49 – 30 %\n5   29 – 0 %\n`)).toEqual(BEZNA);
+});
