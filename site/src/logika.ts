@@ -76,7 +76,7 @@ export async function hladaj(env: Env, f: Filter) {
 
 export const zvonenie = (s: Skola) => ({
   id: s.id, nazov: s.nazov, miesto: s.miesto, stav: s.stav,
-  zvonenie: s.zvonenie?.hodiny ?? null, zdroj: s.zvonenie ? { popis: s.zvonenie.zdroj, url: s.zvonenie.url } : null,
+  zvonenie: s.zvonenie?.hodiny ?? null, obed: s.zvonenie?.obed ?? null, zdroj: s.zvonenie ? { popis: s.zvonenie.zdroj, url: s.zvonenie.url } : null,
   skontrolovane: s.skontrolovane,
 });
 

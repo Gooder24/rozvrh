@@ -8,7 +8,8 @@ Zapnúť:
 Vypnúť: `systemctl --user disable --now rozvrh-obnova.timer`
 
 Stav a posledný beh: `systemctl --user list-timers rozvrh-obnova.timer`, `journalctl --user -u rozvrh-obnova`,
-`data/obnova/posledny-beh.json`. Beh hneď mimo časovača: `bun prieskum/obnova.ts --teraz` (alebo `--plna`).
+`data/obnova/posledny-beh.json`. Beh hneď mimo časovača: `bun prieskum/obnova.ts --teraz` (alebo `--mesacna`, `--plna`).
+Raz za mesiac (každý druhý beh, v deň, keď sa učí) sa preskúmajú aj školy bez verejného rozvrhu, `data/obnova/mesacna.json`.
 Keď poistka nenahradí dáta, zapíše riadok do inboxu na asuse a beh skončí s chybou.
 Beh, ktorý dáta nenahradil, sa zopakuje už o týždeň (aj v nepárnom týždni). Výpadok zoznamu škôl CVTI dáta nezahodí:
 ostane doterajší register, rozvrhy a zvonenia sa nahradia a problém sa ohlási. Len zoznamy CVTI: `bun prieskum/cvti.ts` (`--skus` nič nezapíše).

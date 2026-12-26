@@ -24,13 +24,15 @@ export type Zaznam = {
 };
 
 type Odkaz = { url: string; text: string; vaha: number };
-// Poradie: klasifikačný poriadok, hodnotenie žiakov, školský poriadok, stránky s dokumentmi.
+// Poradie: klasifikačný poriadok, hodnotenie žiakov, školský poriadok, stránky s dokumentmi, vzdelávací program a osnovy.
 function vaha(ciel: string): number | null {
-  if (/maturit|komision|zaverecn|cudzinc|prijimac|kriteria prijat|hodnotiaca sprav|sprava o (?:vysledk|cinnost)|samohodnot|hodnotenie skoly|stravn|jedaln|klub|materska|ms[ -]poriadok|poriadok ms|sutaz|gdpr|ihrisk|telocvic|poriadok ucebn|verejne obstar|zapisnic|porad[ayu](?![a-z])|aktual\S* vzdelavan|(?<![a-z])av(?![a-z])|vyrocn|pomock|prevadzkov\S* poriadok|skolsky vzdelavaci/.test(ciel)) return null;
+  if (/maturit|komision|zaverecn|cudzinc|prijimac|kriteria prijat|hodnotiaca sprav|sprava o (?:vysledk|cinnost)|samohodnot|hodnotenie skoly|stravn|jedaln|klub|materska|ms[ -]poriadok|poriadok ms|sutaz|gdpr|ihrisk|telocvic|poriadok ucebn|verejne obstar|zapisnic|porad[ayu](?![a-z])|aktual\S* vzdelavan|(?<![a-z])av(?![a-z])|vyrocn|pomock|prevadzkov\S* poriadok/.test(ciel)) return null;
   if (/klasifik|osztalyoz/.test(ciel)) return 0;
   if (/hodnoten|kriteri|stupnic|znamkovan|ertekel/.test(ciel)) return 1;
   if (/skolsky[ _-]*poriadok|vnutorny[ _-]*poriadok|poriadok[ _-]*skoly|hazirend|rendtartas/.test(ciel)) return 2;
   if (/dokument|poriadky|interne|legislativ|na stiahnutie|smernic|predpisy|pre rodicov|pre ziakov/.test(ciel)) return 3;
+  // Percentá bývajú aj v školskom vzdelávacom programe, osnovách a na stránkach predmetových komisií; skúšajú sa až nakoniec.
+  if (/skolsky[ _-]*vzdelavaci|i?skvp|osnov[ya]|predmetov\S* komis|metodick\S* zdruz|tematick\S* plan/.test(ciel)) return 4;
   return null;
 }
 export function odkazy(html: string, base: string, rok: number): Odkaz[] {
@@ -86,7 +88,7 @@ async function preskumaj(s: Skola, webUrl: string | null, rok: number, kontrola:
   if (start.length === 1 && !fronta.some((o) => o.vaha <= 2) && /edupage/i.test(hp.text)) fronta.push({ url: `${new URL(hp.url).origin}/a/skolsky-poriadok`, text: "Školský poriadok", vaha: 2 });
   const nalezy: Nalez[] = [];
   const videne: string[] = [];
-  const LIMIT = 14;
+  const LIMIT = 24;
   let precitane = 0;
   let n = 0;
   while (fronta.length && n < LIMIT) {
@@ -134,7 +136,7 @@ if (import.meta.main) {
   if (!zKopie && !cezDen()) { console.log("zber beží len od 7:00 do 21:00"); process.exit(0); }
   zamkni();
   nastavUA(UA_DOKUMENTY);
-  nastavStrany(120);
+  nastavStrany(300);
   const rok = skolskyRok();
   const vyradene = (await Bun.file("data/vyradene.json").json().catch(() => ({}))) as Record<string, string>;
   const skoly: (Skola & { dir: string })[] = [];

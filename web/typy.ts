@@ -1,5 +1,7 @@
 // Typy údajov webu, API a MCP (bez kódu, aby ich mohol použiť aj Worker).
 export type Hodina = { n: string; od: string; do: string; pouzita?: boolean };
+/** Voľné dni vrátane oboch krajných (RRRR-MM-DD). */
+export type Volno = { od: string; do: string; nazov: string };
 export type Stav = "verejny_rozvrh" | "len_zvonenie" | "nenajdene";
 export type Stupen = "SŠ" | "ZŠ";
 
@@ -35,7 +37,10 @@ export type SkolaKratko = {
 /** Celý záznam školy (stránka školy a /api/v1/schools/{id}). */
 export type Skola = SkolaKratko & {
   psc: string; web: string | null;
-  zvonenie: { hodiny: Hodina[]; zdroj: string; url: string; predvolene: boolean } | null;
+  /** obed: obedná prestávka, keď ju dokument školy menuje. */
+  zvonenie: { hodiny: Hodina[]; zdroj: string; url: string; predvolene: boolean; obed?: { od: string; do: string } } | null;
+  /** Voľno, ktoré si škola zapísala do EduPage (riaditeľské voľno, prázdniny); bez poľa ho neukazuje. */
+  volno?: Volno[];
   rozvrh: {
     nazov: string | null; od: string | null; dni: string[]; triedy: number; ucebne: number;
     lekcie: number; karty: number; dvojhodiny: number;

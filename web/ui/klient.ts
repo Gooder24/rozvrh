@@ -4,6 +4,8 @@
 import type { Blok, Skola } from "../data";
 import type { VsPredmet, VsProgram } from "../stranky";
 import { druhObce } from "../obce";
+import { volnyDen } from "../volno";
+import type { Volno } from "../typy";
 import { farbyPredmetov } from "./farby";
 import { jeSkupina, tyzdne } from "./tyzdne";
 import { miestoBloku, porovnaj } from "./zmeny";
@@ -202,8 +204,11 @@ if (os) {
 const osi = [...document.querySelectorAll<HTMLElement>(".os")];
 const zvon = [...document.querySelectorAll<HTMLElement>(".zvon li")];
 if (osi.length || zvon.length) {
-  const hodiny = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Bratislava", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  const hodiny = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Bratislava", year: "numeric", month: "2-digit", day: "2-digit", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
   const veta = document.querySelector<HTMLElement>("#teraz");
+  const kraj = veta?.dataset.kraj ?? "";
+  const skolske = JSON.parse(veta?.dataset.volno ?? "[]") as Volno[];
+  const [obedOd = 0, obedDo = 0] = (veta?.dataset.obed ?? "").split("-").map(Number);
   const cislo = (n: string) => (n.length <= 2 ? n.replace(/\.$/, "") : "");
   const bloky = veta ? zvon.filter((li) => li.matches(".hod:not(.n)")).map((li) => ({
     n: cislo(li.dataset.n ?? ""), od: Number(li.dataset.od), do: Number(li.dataset.do),
@@ -212,7 +217,9 @@ if (osi.length || zvon.length) {
   const obnov = () => {
     const casti = Object.fromEntries(hodiny.formatToParts(new Date()).map((p) => [p.type, p.value]));
     const teraz = Number(casti.hour) * 60 + Number(casti.minute);
-    const pracovnyDen = casti.weekday !== "Sat" && casti.weekday !== "Sun";
+    // Cez sviatky, prázdniny a voľno školy nezvoní: bez čiary aj bez zvýraznenej hodiny, len veta prečo.
+    const volno = volnyDen(`${casti.year}-${casti.month}-${casti.day}`, kraj, skolske);
+    const pracovnyDen = casti.weekday !== "Sat" && casti.weekday !== "Sun" && !volno;
     for (const o of osi) {
       const t0 = Number(o.style.getPropertyValue("--t0"));
       const t1 = t0 + Number(o.style.getPropertyValue("--tr"));
@@ -236,14 +243,15 @@ if (osi.length || zvon.length) {
     const prva = bloky[0];
     const posledna = bloky.at(-1);
     let text = "";
-    if (pracovnyDen && prva && posledna && teraz >= prva.od - 60 && teraz < posledna.do) {
+    if (volno) text = volno === "sviatok" ? "Dnes je sviatok, nevyučuje sa." : / prázdniny$/.test(volno) ? `Dnes sú ${volno}, nevyučuje sa.` : `Škola má dnes podľa svojho kalendára ${volno}.`;
+    else if (pracovnyDen && prva && posledna && teraz >= prva.od - 60 && teraz < posledna.do) {
       const bezi = bloky.find((b) => teraz >= b.od && teraz < b.do);
       const dalsia = bloky.find((b) => b.od > teraz);
       const oznac = (b: { n: string }) => (b.n ? `${b.n}. hodina` : "hodina");
       const predosla = bloky.findLast((b) => b.do <= teraz);
       const pauza = !!(dalsia && predosla && dalsia.od - predosla.do >= 60); // rovnako ako „pauza“ v zozname zvonenia
       if (bezi) text = `Podľa zvonenia je teraz ${oznac(bezi)}. Zvoní o ${hm(bezi.do)}, teda o ${bezi.do - teraz} min.`;
-      else if (dalsia) text = `${teraz < prva.od ? "Vyučovanie sa ešte nezačalo" : `Podľa zvonenia je teraz ${pauza ? "pauza" : "prestávka"}`}. ${oznac(dalsia)[0]?.toUpperCase()}${oznac(dalsia).slice(1)} sa začína o ${hm(dalsia.od)}, teda o ${dalsia.od - teraz} min.`;
+      else if (dalsia) text = `${teraz < prva.od ? "Vyučovanie sa ešte nezačalo" : `Podľa zvonenia je teraz ${teraz >= obedOd && teraz < obedDo ? "obedná prestávka" : pauza ? "pauza" : "prestávka"}`}. ${oznac(dalsia)[0]?.toUpperCase()}${oznac(dalsia).slice(1)} sa začína o ${hm(dalsia.od)}, teda o ${dalsia.od - teraz} min.`;
     }
     if (veta.textContent !== text) veta.textContent = text;
   };

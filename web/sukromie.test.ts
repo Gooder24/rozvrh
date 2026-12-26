@@ -28,6 +28,12 @@ test("trieda s menom triedneho sa skráti, inak dostane náhradný názov", () =
   expect(nazovTriedy("PA.IB", k, "Trieda 5")).toBe("Trieda 5");
   expect(nazovTriedy("NG.PA", k, "Trieda 6")).toBe("Trieda 6");
   expect(nazovTriedy("II.SZ", k, "Trieda 7")).toBe("II.SZ");
+  // Overené slová v názve triedy prejdú, meno vedľa nich nie.
+  for (const n of ["I.D MELT", "5. Netopiere", "1. oddelenie", "MŠ 1", "PŠ.A", "MŠ Ježkovia", "I.Akč"]) expect(nazovTriedy(n, k, "Trieda 8")).toBe(n);
+  expect(nazovTriedy("3.ročník Mgr. Vzorná J", k, "Trieda 8")).toBe("3.ročník");
+  expect(nazovTriedy("Netopiere Vzorová", k, "Trieda 8")).toBe("Trieda 8");
+  expect(nazovTriedy("MŠ.PA", k, "Trieda 8")).toBe("Trieda 8");
+  expect(nazovTriedy("I.A 2413 K mechanik strojov a zariadení, elektrotechnik", k, "Trieda 8").length).toBeLessThanOrEqual(40);
 });
 
 test("predmety a triedy žiakov so špeciálnymi potrebami sa spoznajú", () => {

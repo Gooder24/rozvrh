@@ -8,7 +8,7 @@ import * as ui from "./ui/render";
 import { vObci } from "./obce";
 import { predmetySkoly, slovnik } from "./predmety";
 import { openapi } from "./openapi";
-import { meno } from "./sukromie";
+import { bezTriednych, meno } from "./sukromie";
 import { dovodVs, kratkoVs, nacitajProgramy, riadkySkoly } from "./vs";
 import { slovaSkoly } from "./vs-skratky";
 import type { VsSkola } from "./typy";
@@ -49,10 +49,10 @@ const historia = await historiaSkoly(skoly, kontext);
 // Poistka: žiadny text z rozvrhu nesmie mať titul ani „Krstné Priezvisko“ (filter je v web/sukromie.ts).
 {
   const prazdny = { ucitelia: new Set<string>(), vyskyt: new Map<string, number>() };
-  const texty = (triedy: Skola["triedy"]) => triedy.flatMap((t) => [t.nazov, ...t.bloky.flatMap((b) => [b.predmet, b.skratka, b.ucebna ?? "", b.skupina ?? ""])]);
+  const texty = (triedy: Skola["triedy"]) => triedy.flatMap((t) => [bezTriednych(t.nazov), ...t.bloky.flatMap((b) => [b.predmet, b.skratka, b.ucebna ?? "", b.skupina ?? ""])]);
   const nalezy = skoly.flatMap((s) => {
     const h = historia.get(s.id);
-    const stare = h ? [...h.verzie.flatMap((v) => v.triedy.map(([n]) => n)), ...h.dni.flat(), ...h.hodiny.flat().map((x) => x.n), ...h.texty] : [];
+    const stare = h ? [...h.verzie.flatMap((v) => v.triedy.map(([n]) => bezTriednych(n))), ...h.dni.flat(), ...h.hodiny.flat().map((x) => x.n), ...h.texty] : [];
     return [s.rozvrh?.nazov ?? "", ...(s.rozvrh?.dni ?? []), ...(s.zvonenie?.hodiny ?? []).map((x) => x.n), ...texty(s.triedy), ...s.triedy.flatMap((t) => t.bloky.map((b) => b.tyzden ?? "")), ...stare].filter((x) => x && meno(x, prazdny, false)).map((x) => `${s.id}: ${x}`);
   });
   if (nalezy.length) throw new Error(`mená v údajoch (${nalezy.length}):\n${[...new Set(nalezy)].slice(0, 30).join("\n")}`);

@@ -2,15 +2,20 @@
 //   bun prieskum/obnova.ts            beh z časovača: v nepárny týždeň skončí hneď (okrem behu po neúspešnej obnove)
 //   bun prieskum/obnova.ts --teraz    beh hneď (lacný, alebo plný podľa dátumu)
 //   bun prieskum/obnova.ts --plna     plná obnova hneď
+//   bun prieskum/obnova.ts --mesacna  lacná a k tomu zvonenie škôl bez verejného rozvrhu
 //   --stupen=SŠ alebo --stupen=ZŠ      len jeden stupeň (bez neho oba)
 // Lacný beh: pri každej škole na EduPage jedna požiadavka (zoznam rozvrhov); školu, kde sa zmenil rozvrh
 // alebo jeho verejnosť, preskúma celú. Plný beh (ten najbližší k 15. 9., 15. 11., 15. 2. a 15. 4.) preskúma
-// všetky školy vrátane zvonenia zo školských poriadkov. Nové školy z registra CVTI preskúma vždy celé.
+// všetky školy vrátane zvonenia zo školských poriadkov. Raz za mesiac (každý druhý beh, len v deň, keď sa učí: na sviatok
+// EduPage zvonenie na titulke neukáže) lacný beh preskúma celé aj školy bez verejného rozvrhu. Voľné dni škôl číta každý beh. Nové školy z registra CVTI preskúma vždy celé.
 // Poistka: beh zapisuje do data/obnova/<stupeň> a data/obnova/raw; živé dáta oboch stupňov nahradí naraz, len keď
 // výsledok nevyzerá pokazene. Škola, pri ktorej požiadavka zlyhala, si nechá starý záznam. Keď EduPage začne
 // odpovedať 403/429, beh skončí. Inak dáta nechá, zapíše dôvod do data/obnova/posledny-beh.json a riadok do inboxu.
 import { mkdir, readdir, rename, rm } from "node:fs/promises";
 import { obnovRegistre } from "./cvti";
+import { jeSviatok, PRAZDNINY_DO, volnyDen } from "../web/volno";
+import type { Volno } from "../web/typy";
+import { volnoSkoly } from "./volno";
 import { nastavRaw, preskumaj, ttviewer, poziadavky, zablokovane, zamkni, type Skola } from "./sonda";
 
 const ARGY = process.argv.slice(2);
@@ -23,7 +28,7 @@ const tyzdne = Math.round((Date.UTC(dnes.getFullYear(), dnes.getMonth(), dnes.ge
 // Keď minulý beh dáta nenahradil, obnova to skúsi znova už o týždeň, nie až o dva.
 const minuly = (await Bun.file("data/obnova/posledny-beh.json").json().catch(() => null)) as { nahradene?: boolean; problemy?: string[] } | null;
 const opakovat = minuly !== null && !(minuly.nahradene ?? !minuly.problemy?.length);
-if (!ARGY.includes("--teraz") && !ARGY.includes("--plna") && tyzdne % 2 !== 0 && !opakovat) {
+if (!["--teraz", "--plna", "--mesacna"].some((a) => ARGY.includes(a)) && tyzdne % 2 !== 0 && !opakovat) {
   console.log(`nepárny týždeň (${tyzdne} od kotvy), obnova nebeží`);
   process.exit(0);
 }
@@ -34,10 +39,16 @@ const plna = ARGY.includes("--plna") || PLNE.some(([m, d]) => [-1, 0, 1].some((p
   return rozdiel >= -7 && rozdiel <= 6;
 }));
 
+// Mesačný beh: od posledného aspoň 25 dní a dnes sa učí vo všetkých krajoch.
+const MESACNA = "data/obnova/mesacna.json";
+const poslednaMesacna = ((await Bun.file(MESACNA).json().catch(() => null)) as { cas: string } | null)?.cas ?? "1970-01-01";
+const uciSa = dnes.getDay() % 6 !== 0 && !jeSviatok(den(dnes)) && ["Bratislavský", "Žilinský", "Košický"].every((k) => !volnyDen(den(dnes), k));
+const mesacna = plna || ARGY.includes("--mesacna") || (uciSa && Date.now() - Date.parse(poslednaMesacna) >= 25 * 864e5);
+
 const zaciatok = Date.now();
 const log: string[] = [];
 const zapis = (s: string) => { log.push(s); console.log(s); };
-zapis(`obnova ${dnes.toISOString()} ${plna ? "plná" : "lacná"}`);
+zapis(`obnova ${dnes.toISOString()} ${plna ? "plná" : mesacna ? "mesačná" : "lacná"}`);
 await mkdir("data/obnova", { recursive: true });
 zamkni();
 await mkdir("data/raw", { recursive: true });
@@ -55,7 +66,7 @@ const problemy: string[] = [];
 
 // 2. Školy: lacná kontrola alebo plná obnova, do pracovnej kópie.
 type Vysledok = {
-  eduid: string; rozvrh_stav: string; edupage?: { sub: string }; rozvrh?: { tt_num: string; od: string | null }; zvonenie?: unknown;
+  eduid: string; rozvrh_stav: string; edupage?: { sub: string }; rozvrh?: { tt_num: string; od: string | null; triedy: number }; zvonenie?: unknown; volno?: Volno[];
   odtlacok?: string; // stav zoznamu rozvrhov z poslednej kontroly
 };
 const ZIVE = { "SŠ": "data/prieskum", "ZŠ": "data/zs/prieskum" } as const;
@@ -91,27 +102,32 @@ for (const stupen of stupne) {
   const pracovne = PRACOVNE[stupen];
   await rm(pracovne, { recursive: true, force: true });
   await mkdir(pracovne, { recursive: true });
-  let zmenene = 0, nove = 0, chyby = 0, kontrolovane = 0, ponechane = 0;
+  let zmenene = 0, nove = 0, chyby = 0, kontrolovane = 0, ponechane = 0, mesacne = 0;
   const zmeneneSkoly: string[] = [];
   for (const s of register) {
     if (zablokovane) break;
     const stary = zive.get(s.eduid);
-    let celu = plna || !stary;
+    let celu = plna || !stary || (mesacna && stary.rozvrh_stav !== "verejny");
+    if (celu && stary && !plna) mesacne++;
     let odtl: string | null = null;
-    if (!celu && stary?.edupage) {
+    if ((!celu || mesacna) && !plna && stary?.edupage) {
       kontrolovane++;
       odtl = await odtlacok(stary.edupage.sub);
       if (odtl === null) chyby++;
-      // Bez predošlého odtlačku (nie verejný rozvrh pri prvej obnove) sa len zapamätá, škola sa nepreskúma.
-      celu = odtl !== null && predosly(stary) !== null && odtl !== predosly(stary);
+      // Bez predošlého odtlačku sa len zapamätá, okrem školy, ktorá verejný rozvrh nemala a teraz ho má (číslo a dátum).
+      const pred = predosly(stary);
+      celu ||= odtl !== null && (pred === null ? /^\d+\|/.test(odtl) : odtl !== pred);
     }
     let v: Vysledok = celu ? (await preskumaj(s)) as Vysledok : { ...stary! };
     if (celu && zChyby(v, stary)) { chyby++; ponechane++; v = { ...stary! }; }
     // Skutočné zvonenie, ktoré tentoraz nevyšlo (web školy neodpovedal, PDF nešlo stiahnuť), ostane z minula.
     else if (celu && stary && sZvonenim(stary) && !sZvonenim(v)) { ponechane++; v = { ...v, zvonenie: stary.zvonenie }; }
     if (odtl !== null) v.odtlacok = odtl;
+    // Voľné dni sa menia častejšie ako rozvrh; keď sa neprečítajú, ostanú známe z minula.
+    const volno = zablokovane ? undefined : await volnoSkoly(v) ?? stary?.volno;
+    if (volno) v.volno = volno;
     if (!stary) nove++;
-    else if (celu && !plna) { zmenene++; zmeneneSkoly.push(s.eduid); }
+    else if (celu && !plna && (stary.rozvrh_stav !== v.rozvrh_stav || predosly(stary) !== predosly(v))) { zmenene++; zmeneneSkoly.push(s.eduid); }
     await Bun.write(`${pracovne}/${s.eduid}.json`, JSON.stringify(v, null, 1));
   }
   // Poistka: porovnanie s živými dátami.
@@ -119,15 +135,15 @@ for (const stupen of stupne) {
   const pocet = (m: Map<string, Vysledok>, f: (v: Vysledok) => boolean) => [...m.values()].filter(f).length;
   const [vPred, vPo] = [pocet(zive, (v) => v.rozvrh_stav === "verejny"), pocet(nove_, (v) => v.rozvrh_stav === "verejny")];
   const [zPred, zPo] = [pocet(zive, sZvonenim), pocet(nove_, sZvonenim)];
-  const pokusy = plna ? register.length : kontrolovane;
+  const pokusy = plna ? register.length : kontrolovane + mesacne;
   const dovody: string[] = [];
   if (zablokovane) dovody.push("EduPage odpovedá 403/429 (blokuje), beh zastavený");
   if (zive.size && vPo < vPred * 0.8) dovody.push(`verejných rozvrhov ${vPred} → ${vPo}`);
   if (zive.size && zPo < zPred * 0.9) dovody.push(`škôl so zvonením ${zPred} → ${zPo}`);
   if (pokusy && chyby > pokusy * 0.2) dovody.push(`zlyhalo ${chyby} z ${pokusy} požiadaviek (EduPage blokuje alebo zmenil rozhranie)`);
   if (nove_.size < register.length * 0.95) dovody.push(`výsledkov ${nove_.size} z ${register.length} škôl v registri`);
-  vysledky[stupen] = { skol: register.length, kontrolovane, zmenene, nove, chyby, ponechane, verejne: [vPred, vPo], zvonenie: [zPred, zPo], zmeneneSkoly, dovody };
-  zapis(`${stupen}: ${register.length} škôl, kontrol ${kontrolovane}, zmenených ${zmenene}, nových ${nove}, chýb ${chyby} (starý záznam ${ponechane}), verejné ${vPred}→${vPo}, zvonenie ${zPred}→${zPo}`);
+  vysledky[stupen] = { skol: register.length, kontrolovane, zmenene, nove, chyby, ponechane, mesacne, verejne: [vPred, vPo], zvonenie: [zPred, zPo], zmeneneSkoly, dovody };
+  zapis(`${stupen}: ${register.length} škôl, kontrol ${kontrolovane}, zmenených ${zmenene}, nových ${nove}, chýb ${chyby} (starý záznam ${ponechane}), mesačne preskúmaných ${mesacne}, verejné ${vPred}→${vPo}, zvonenie ${zPred}→${zPo}`);
   problemy.push(...dovody.map((d) => `${stupen}: ${d}`));
 }
 
@@ -142,6 +158,7 @@ if (nahradene) {
     await rename(PRACOVNE[stupen], ZIVE[stupen]);
   }
   for (const f of await readdir(RAW)) await rename(`${RAW}/${f}`, `data/raw/${f}`);
+  if (mesacna && !len) await Bun.write(MESACNA, JSON.stringify({ cas: dnes.toISOString() }));
 }
 
 // Web: po obnove sa zostaví a nasadí (keď je na stroji token Cloudflare).
@@ -151,8 +168,9 @@ if (nahradene && (await Bun.file(`${process.env.HOME}/.config/rozvrh/cloudflare.
   else zapis("web nasadený");
 }
 
-const vsetkyProblemy = () => [...problemyRegistra, ...problemy];
-const beh = { cas: dnes.toISOString(), plna, trvanieMin: Math.round((Date.now() - zaciatok) / 6e4), poziadavky, nahradene, vysledky, problemy: vsetkyProblemy(), log };
+const bezPrazdnin = PRAZDNINY_DO < den(new Date(dnes.getTime() + 30 * 864e5)) ? ["v web/volno.ts chýbajú prázdniny na ďalší školský rok (minedu.sk/terminy-prazdnin)"] : [];
+const vsetkyProblemy = () => [...problemyRegistra, ...bezPrazdnin, ...problemy];
+const beh = { cas: dnes.toISOString(), plna, mesacna, trvanieMin: Math.round((Date.now() - zaciatok) / 6e4), poziadavky, nahradene, vysledky, problemy: vsetkyProblemy(), log };
 const ulozBeh = async () => {
   beh.problemy = vsetkyProblemy();
   await Bun.write("data/obnova/posledny-beh.json", JSON.stringify(beh, null, 1));
@@ -164,7 +182,7 @@ Bun.spawnSync(["bun", "prieskum/suhrn.ts"]);
 // Commit len týchto ciest (--only); push len keď commit vznikol, bez autostash (cudziu rozrobenú prácu nepushne).
 const DATA = ["data/register", "data/skoly-register.json", "data/zs/skoly-register.json", "data/PRIESKUM.md", "data/prieskum-suhrn.json", "data/znamkovanie.json"];
 Bun.spawnSync(["git", "add", "--", ...DATA]);
-const commit = Bun.spawnSync(["git", "commit", "-q", "--only", "-m", `chore(data): obnova ${den(dnes)} (${plna ? "plná" : "lacná"}${!nahradene ? ", poistka nenahradila dáta" : problemyRegistra.length ? ", register CVTI ostal starý" : ""})`, "--", ...DATA]);
+const commit = Bun.spawnSync(["git", "commit", "-q", "--only", "-m", `chore(data): obnova ${den(dnes)} (${plna ? "plná" : mesacna ? "mesačná" : "lacná"}${!nahradene ? ", poistka nenahradila dáta" : problemyRegistra.length ? ", register CVTI ostal starý" : ""})`, "--", ...DATA]);
 // Pull a push aj keď nový commit nevznikol, ale skorší ostal nepushnutý. Keď nevyjdú (napr. rozrobená práca
 // v checkoute), poistka sa ozve a rozbehnutý rebase sa vráti späť; inak by commit ostal potichu lokálny.
 const napred = Number(Bun.spawnSync(["git", "rev-list", "--count", "@{u}..HEAD"]).stdout.toString().trim()) || 0;

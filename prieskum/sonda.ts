@@ -269,21 +269,39 @@ export const dekoduj = (s: string) => s
     (p + { acute: "\u0301", caron: "\u030C", uml: "\u0308", circ: "\u0302", grave: "\u0300", ring: "\u030A" }[z]).normalize("NFC"))
   .replace(/&([a-z]+);/gi, (m, n: string) => ENTITY[n.toLowerCase()] ?? m);
 
+const NIE_HODINA = /prestavk|obed|rann|kruh|skd|klub|druzin|dozor|prichod|odchod|otvor/;
 // Časy hodín v texte stránky alebo PDF („1. 7:50 – 8:35“, aj bunky tabuľky „7:50 | 8:35“).
+const CASY = /(?<![\d:.,])(\d{1,2})\s?[:.,]\s?(\d{2})\s*(?:-|–|—|do|\s)\s*(\d{1,2})\s?[:.,]\s?(\d{2})(?![\d:])/g;
+const cistyText = (t: string) => dekoduj(t.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
+/** Obedná prestávka, ktorú dokument menuje a ktorá leží medzi dvoma hodinami za sebou; inak null. */
+export function obedZTextu(htmlAleboText: string, hodiny: Hodina[]) {
+  const text = cistyText(htmlAleboText);
+  for (const m of text.matchAll(CASY)) {
+    const popis = bezDiakritiky(text.slice(Math.max(0, m.index - 45), m.index)).replace(/^.*\d/, "");
+    const od = `${m[1]!.padStart(2, "0")}:${m[2]}`, d = `${m[3]!.padStart(2, "0")}:${m[4]}`;
+    if (/obed/.test(popis) && !/dozor|vydaj|jedal/.test(popis) && hodiny.some((h, i) => i > 0 && hodiny[i - 1]!.do <= od && od < d && d <= h.od)) return { od, do: d };
+  }
+  return null;
+}
 // Zo všetkých rastúcich radov berie ten, ktorý najviac vyzerá ako bežné vyučovanie (hodiny 40 až 50 min),
 // takže „zvonenie pri skrátenom vyučovaní“ vedľa riadneho neprebije riadne.
 export function zvonenieZTextu(htmlAleboText: string): Hodina[] {
-  const text = dekoduj(htmlAleboText.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
-  const zhody = [...text.matchAll(/(?<![\d:.,])(\d{1,2})\s?[:.,]\s?(\d{2})\s*(?:-|–|—|do|\s)\s*(\d{1,2})\s?[:.,]\s?(\d{2})(?![\d:])/g)];
+  const text = cistyText(htmlAleboText);
+  const zhody = [...text.matchAll(CASY)];
   const casy = zhody
     .map((m, i) => {
-      // Popis riadku: text pred časom, najviac 30 znakov a nie cez predošlý čas.
+      // Popis riadku: text pred časom, najviac 45 znakov a nie cez predošlý čas.
       const predosly = i ? zhody[i - 1]!.index! + zhody[i - 1]![0].length : 0;
-      const popis = text.slice(Math.max(predosly, m.index! - 30), m.index!);
+      const popis = text.slice(Math.max(predosly, m.index! - 45), m.index!);
+      const n = popis.match(/(?:^|\s)(\d{1,2})\s*\.\s*(?:vyu\S*\s*)?(?:hod\S*)?\s*[-–:|]?\s*$/i)?.[1];
+      // „10 minútová prestávka“, „prestávka 5 minút“ či hlavička „Prestávka“ pred číslom riadku hovoria o medzere, nie o tomto čase.
+      const nazov = bezDiakritiky(popis).toLowerCase().replace(/\d+\s*-?\s*min\S*\s*(?:velka\s*)?prestavk\S*|prestavk\S*\s*[-–:(]?\s*\d+\s*min\S*|hodin\S*\s+a\s+prestav\S*/g, " ")
+        .replace(/^.*\d{1,2}[:.]\d{2}(?!\s*[-–]).*$/, "") // text za samotným časom patrí jemu („7:45 príchod do školy“)
+        .replace(/^.*(?:^|\s)\d{1,2}\s*\.(?=\s)/, ""); // aj všetko pred číslom riadku
       return {
-        od: `${m[1]!.padStart(2, "0")}:${m[2]}`, do: `${m[3]!.padStart(2, "0")}:${m[4]}`,
-        n: popis.match(/(?:^|\s)(\d{1,2})\s*\.\s*(?:vyu\S*\s*)?(?:hod\S*)?\s*[-–:|]?\s*$/)?.[1],
-        ine: /prestavk|obed|rann|kruh|skd|klub|druzin|dozor|prichod|odchod|otvor/.test(bezDiakritiky(popis)),
+        od: `${m[1]!.padStart(2, "0")}:${m[2]}`, do: `${m[3]!.padStart(2, "0")}:${m[4]}`, n,
+        // „Prestávka 1. hodina 8:00“ je hlavička tabuľky a hodina: slovo pred číslom hodiny k času nepatrí.
+        ine: n === undefined && !/\s\d{1,2}\s*$/.test(popis) && NIE_HODINA.test(nazov),
       };
     })
     .filter((c) => !c.ine && c.od >= "06:00" && c.do <= "21:00" && c.od < c.do && Number(c.od.slice(3)) < 60 && Number(c.do.slice(3)) < 60);
@@ -300,7 +318,9 @@ export function zvonenieZTextu(htmlAleboText: string): Hodina[] {
   // Čísla hodín z textu, ak sú všetky a rastú; inak poradie od 1.
   const cisla = najlepsi.map((c) => c.n);
   const zTextu = cisla.every((n, i) => n !== undefined && (i === 0 || Number(n) > Number(cisla[i - 1])));
-  return orez(najlepsi.map((c, i) => ({ n: zTextu ? c.n! : String(i + 1), od: c.od, do: c.do })));
+  // Bez čísel v texte sa čísluje až to, čo po vynechaní obeda a ranného klubu ostalo.
+  const hodiny = orez(najlepsi.map((c, i) => ({ n: zTextu ? c.n! : String(i + 1), od: c.od, do: c.do })), !zTextu);
+  return zTextu ? hodiny : hodiny.map((h, i) => ({ ...h, n: String(i + 1) }));
 }
 
 const VZOR_ODKAZU = /zvonen|organizacia vyuc|organizacia skolskeho|casovy harmonogram|rozvrh hodin|skolsky poriadok|skolsky-poriadok|vnutorny poriadok|vnutorny-poriadok|vnutorny rezim|poriadok skoly|organizacny poriadok|dokument/;
@@ -345,10 +365,15 @@ function inySystem(html: string) {
 export const predvolene = (h: Hodina[]) => { const z = h.filter((x) => x.n !== "0"); return z.length > 0 && z.every((x) => x.od.endsWith(":00")); };
 
 // Krajné riadky, ktoré nie sú vyučovacia hodina (ranný kruh, ranná družina, ŠKD po vyučovaní), a prekryvy zahodí.
-function orez(h: Hodina[]) {
+function orez(h: Hodina[], bezCisel = false) {
   const dlzka = (x: Hodina) => minuty(x.do) - minuty(x.od);
   let z = [...h];
   // Na kraji: neobvyklá dĺžka, alebo odstup od ďalšej hodiny viac ako 90 min (družina popoludní).
+  // Obed, desiata či ŠKD medzi hodinami: riadok s takým názvom, alebo do 30 min tam, kde hodiny trvajú aspoň 40.
+  const bezna = z.map(dlzka).sort((a, b) => a - b)[z.length >> 1] ?? 0;
+  const nazov = (n: string) => bezDiakritiky(n.replace(/\\u([0-9a-f]{4})/gi, (_, h: string) => String.fromCharCode(parseInt(h, 16))));
+  // „I. stupeň OBED / II. stupeň 5.“ je pre časť školy hodina: riadok s číslom ostáva.
+  z = z.filter((x) => !(NIE_HODINA.test(nazov(x.n)) && !/\d/.test(nazov(x.n))) && !(bezCisel && bezna >= 40 && dlzka(x) <= 30));
   while (z.length > 1 && (dlzka(z[0]!) < 30 || dlzka(z[0]!) > 60 || minuty(z[1]!.od) - minuty(z[0]!.do) > 90)) z = z.slice(1);
   while (z.length > 1 && (dlzka(z.at(-1)!) < 30 || dlzka(z.at(-1)!) > 60 || minuty(z.at(-1)!.od) - minuty(z.at(-2)!.do) > 90)) z = z.slice(0, -1);
   return z.filter((x, i) => i === 0 || minuty(x.od) >= minuty(z[i - 1]!.do));
@@ -425,6 +450,7 @@ function kontrolaZvonenia(h: Hodina[]) {
   return dlzky.filter((d) => d >= 40 && d <= 50).length >= 0.8 * h.length && dlhe <= 2;
 }
 
+const sObedom = (text: string, h: Hodina[]) => { const obed = obedZTextu(text, h); return obed ? { obed } : {}; };
 // Prejde odkazy na zvonenie / školský poriadok / dokumenty do hĺbky 2, najviac 8 stránok alebo PDF.
 // Na EduPage skúsi aj /a/skolsky-poriadok, aj keď naň titulka neodkazuje.
 async function hladajZvonenie(html: string, base: string, zdroj: string) {
@@ -440,7 +466,7 @@ async function hladajZvonenie(html: string, base: string, zdroj: string) {
       const p = await stiahni(odkaz);
       if (!p.ok) continue;
       const z = platne(zvonenieZTextu(p.text));
-      if (z) return { hodiny: z, zdroj: p.pdf ? `${zdroj} (súbor)` : zdroj, url: odkaz };
+      if (z) return { hodiny: z, zdroj: p.pdf ? `${zdroj} (súbor)` : zdroj, url: odkaz, ...sObedom(p.text, z) };
       if (!p.pdf) dalsie.push(...odkazyNaZvonenie(p.text, p.url));
     }
     fronta = dalsie;
@@ -472,7 +498,7 @@ export async function preskumaj(s: Skola) {
       vysledok.iny_system = inySystem(w.text);
       const zvWeb = platne(zvonenieZWidgetu(w.text));
       const zvText = zvWeb ?? platne(zvonenieZTextu(w.text));
-      if (zvText) vysledok.zvonenie = { hodiny: zvText, zdroj: zvWeb ? "widget na webe školy" : "text webu školy", url: w.url };
+      if (zvText) vysledok.zvonenie = { hodiny: zvText, zdroj: zvWeb ? "widget na webe školy" : "text webu školy", url: w.url, ...(zvWeb ? {} : sObedom(w.text, zvText)) };
       vysledok.web_html = w.text;
     }
   }
@@ -501,7 +527,7 @@ export async function preskumaj(s: Skola) {
       const widget = platne(zvonenieZWidgetu(hp.text));
       const titulka = widget ? null : platne(zvonenieZTextu(hp.text));
       if (widget) vysledok.zvonenie = { hodiny: widget, zdroj: "EduPage widget na titulke", url: hp.url };
-      else if (titulka) vysledok.zvonenie = { hodiny: titulka, zdroj: "text titulky na EduPage", url: hp.url };
+      else if (titulka) vysledok.zvonenie = { hodiny: titulka, zdroj: "text titulky na EduPage", url: hp.url, ...sObedom(hp.text, titulka) };
       else {
         const z = await hladajZvonenie(hp.text, hp.url, "text stránky na EduPage");
         if (z) vysledok.zvonenie = z;

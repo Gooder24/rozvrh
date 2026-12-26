@@ -10,12 +10,12 @@ import { cisty, meno, nazovTriedy, SPECIALNE, zlozene, type Kontext } from "./su
 import { skolskyRok } from "../prieskum/sonda";
 import type { Zaznam } from "../prieskum/znamkovanie";
 import { znamkovanieSkoly } from "./znamkovanie";
-import type { Blok, Hodina, Skola, SkolaKratko, Stav, Trieda } from "./typy";
+import type { Blok, Hodina, Skola, Volno, SkolaKratko, Stav, Trieda } from "./typy";
 export type * from "./typy";
 
 type Vysledok = {
   eduid: string; web: string | null; skontrolovane: string; rozvrh_stav: string;
-  edupage?: { sub: string }; zvonenie?: { hodiny: Hodina[]; zdroj: string; url: string; predvolene?: boolean };
+  edupage?: { sub: string }; zvonenie?: { hodiny: Hodina[]; zdroj: string; url: string; predvolene?: boolean; obed?: { od: string; do: string } }; volno?: Volno[];
   rozvrh?: { nazov: string | null; od: string | null; dni: number; triedy: number; ucebne: number; lekcie: number; karty: number; dvojhodiny: number };
 };
 type Reg = { eduid: string; nazov: string; typ: string; druh: string; kraj: string; okres: string; miesto: string; ulica: string; psc: string; web: string | null; zriadovatel: string; ziaci: number };
@@ -181,6 +181,13 @@ export async function nacitajSkolyAKontext(): Promise<{ skoly: Skola[]; kontext:
       // Chybné riadky zo zdrojov (00:00–00:00, 31:45, koniec pred začiatkom) sa vynechajú, názvy hodín sa dekódujú.
       if (zv) zv.hodiny = zv.hodiny.filter((h) => /^([01]\d|2[0-3]):[0-5]\d$/.test(h.od) && /^([01]\d|2[0-3]):[0-5]\d$/.test(h.do) && h.od < h.do)
         .map((h) => ({ ...h, n: cisty(/\\[u\/"\\]/.test(h.n) ? (() => { try { return JSON.parse(`"${h.n}"`) as string; } catch { return h.n; } })() : h.n, 12) }));
+      // Riadok „OBED“ či „Obedňajšia prestávka“, na ktorý žiadna hodina rozvrhu nepripadá, je obed a nie ďalšia hodina.
+      const jeObed = (h: Hodina) => /^\W*obed/i.test(h.n) && (stav !== "verejny_rozvrh" || h.pouzita === false);
+      if (zv?.hodiny.some(jeObed)) {
+        const { od, do: d } = zv.hodiny.find(jeObed)!;
+        zv.obed ??= { od, do: d };
+        zv.hodiny = zv.hodiny.filter((h) => !jeObed(h));
+      }
       const pouzite = zv ? zv.hodiny.filter((h) => h.pouzita !== false) : [];
       let triedy: Trieda[] = [];
       let dni: string[] = [];
@@ -199,12 +206,12 @@ export async function nacitajSkolyAKontext(): Promise<{ skoly: Skola[]; kontext:
         zriadovatel: r.zriadovatel, ziaci: r.ziaci, stav, edupage: sub,
         zaciatok: pouzite[0]?.od ?? null, koniec: pouzite.at(-1)?.do ?? null, pocetHodin: pouzite.length || null,
         ulica: r.ulica, psc: r.psc, web: bezpecnaUrl(r.web),
-        zvonenie: zv ? { hodiny: zv.hodiny, zdroj: zv.zdroj, url: bezpecnaUrl(zv.url) ?? "", predvolene: false } : null,
+        zvonenie: zv ? { hodiny: zv.hodiny, zdroj: zv.zdroj, url: bezpecnaUrl(zv.url) ?? "", predvolene: false, ...(zv.obed ? { obed: zv.obed } : {}) } : null,
         rozvrh: stav === "verejny_rozvrh" && v.rozvrh ? {
           nazov: v.rozvrh.nazov, od: v.rozvrh.od, dni, triedy: v.rozvrh.triedy, ucebne: v.rozvrh.ucebne,
           lekcie: v.rozvrh.lekcie, karty: v.rozvrh.karty, dvojhodiny: v.rozvrh.dvojhodiny,
         } : null,
-        triedy, znamkovanie: znamkovanieSkoly(znamkovanie[r.eduid], skolskyRok(), bezpecnaUrl), skontrolovane: v.skontrolovane,
+        triedy, znamkovanie: znamkovanieSkoly(znamkovanie[r.eduid], skolskyRok(), bezpecnaUrl), ...(v.volno ? { volno: v.volno } : {}), skontrolovane: v.skontrolovane,
       });
       ucitelia.set(r.eduid, uc);
     }

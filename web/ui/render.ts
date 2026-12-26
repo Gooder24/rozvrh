@@ -1,6 +1,7 @@
 // Vzhľad webu: z hotových údajov (web/stranky.ts) skladá celé HTML každej stránky.
 // Štýly sú v assets/styl.css, správanie (hľadanie, triedenie osi, mriežka triedy) v klient.ts.
 // HTML stránok školy a mesta je zámerne úsporné: krátke triedy, časy hodín ako --s a --e v minútach.
+import { volnyDen } from "../volno";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import type { SkolaKratko, Stupnica } from "../data";
@@ -136,15 +137,18 @@ export const mesto = (d: Mesto) => {
 <p class="legenda"><span><i class="st a"></i>vyučovacia hodina</span><span><i class="st pr"></i>prestávka, číslo pod ňou sú minúty</span>${nepouzite ? `<span><i class="st n"></i>hodina v zvonení, ktorú rozvrh nepoužíva</span>` : ""}<span class="vh" id="os-stav" role="status"></span></p></div>` : "";
   return obal(d.hlava, `<h1>Kedy zvoní ${esc(vObci(d.nazov))}</h1>
 <p class="uvod">${skol(d.pocty.spolu)}, okres ${esc(d.okres)}. ${naOsi.length ? `Zvonenie poznáme pri ${naOsi.length === d.pocty.spolu ? (naOsi.length === 1 ? "nej" : "všetkých") : naOsi.length}: každý riadok je jedna škola, každý modrý blok jedna vyučovacia hodina.` : "Zvonenie tu zatiaľ nepoznáme pri žiadnej."}</p>
-${os}${bez.length ? `<section><h2>${naOsi.length ? "Školy bez zvonenia" : "Školy"}</h2><ul class="zoznam">${bez.map((s) => `<li><span><a href="${esc(s.cesta)}">${esc(s.nazov)}</a> <small>${esc(podNazvom(s))}</small></span><span class="stav">${stavBezOsi(s)}</span></li>`).join("")}</ul></section>` : ""}`, { omrvinky: d.omrvinky });
+${os ? `<p class="teraz" id="teraz" role="status" data-kraj="${esc(d.skoly[0]?.kraj ?? "")}"></p>` : ""}${os}${bez.length ? `<section><h2>${naOsi.length ? "Školy bez zvonenia" : "Školy"}</h2><ul class="zoznam">${bez.map((s) => `<li><span><a href="${esc(s.cesta)}">${esc(s.nazov)}</a> <small>${esc(podNazvom(s))}</small></span><span class="stav">${stavBezOsi(s)}</span></li>`).join("")}</ul></section>` : ""}`, { omrvinky: d.omrvinky });
 };
 
 const ZNAMKY = ["výborný", "chválitebný", "dobrý", "dostatočný", "nedostatočný"];
 const desatinne = (n: number) => String(n).replace(".", ",");
-/** Stupnica známok: rozsah číslom a pruh, ktorý ukazuje, akú časť celku známka zaberá. */
+/** Rozsah známky priamo v pruhu: vedľa farebnej časti na tej strane, kde je viac miesta; keď ho nie je nikde dosť, v nej. */
+const pasZnamky = (l: number, w: number, text: string) =>
+  `<div class="pas" style="--l:${+l.toFixed(4)};--w:${+w.toFixed(4)}"><span class="${Math.max(l, 1 - l - w) < 0.4 ? "vnutri" : l >= 1 - l - w ? "vlavo" : "vpravo"}">${text}</span></div>`;
+/** Stupnica známok: pruh ukazuje, akú časť celku známka zaberá, a nesie aj jej rozsah. */
 const stupnica = (s: Stupnica, spolu: number) => `<table class="stupnica"><caption>${s.pre ? `Pre: ${esc(s.pre.join(", "))}` : spolu > 1 ? "Bez určenia predmetu" : `<span class="vh">Stupnica známok</span>`}</caption>
 <thead class="vh"><tr><th scope="col">Známka</th><th scope="col">Rozsah</th></tr></thead><tbody>${s.riadky.map((r) =>
-  `<tr><th scope="row"><b>${r.znamka}</b> ${ZNAMKY[r.znamka - 1]}</th><td>${r.menejAko ? `menej ako ${desatinne(r.do)}` : `${desatinne(r.do)} – ${desatinne(r.od)}`} ${s.jednotka === "%" ? "%" : "b."}</td><td class="pas" aria-hidden="true"><i style="--l:${r.od / s.max};--w:${(r.do - r.od) / s.max}"></i></td></tr>`).join("")}</tbody></table>`;
+  `<tr><th scope="row"><b>${r.znamka}</b> ${ZNAMKY[r.znamka - 1]}</th><td>${pasZnamky(r.od / s.max, (r.do - r.od) / s.max, `${r.menejAko ? `menej ako ${desatinne(r.do)}` : `${desatinne(r.do)} – ${desatinne(r.od)}`} ${s.jednotka === "%" ? "%" : "b."}`)}</td></tr>`).join("")}</tbody></table>`;
 
 export const skola = (d: StrankaSkoly) => {
   const s = d.skola;
@@ -159,15 +163,26 @@ export const skola = (d: StrankaSkoly) => {
     : `Verejný rozvrh ani zvonenie tejto školy sme zatiaľ nenašli.${edupage ? " Škola používa EduPage, rozvrh tam môže byť dostupný po prihlásení." : ""} Ak ich škola zverejňuje, <a href="${GITHUB}/issues">napíšte nám, kde</a>.`;
   // Zvonenie ako deň zhora nadol: každá hodina s presným časom a medzi nimi prestávky, vyššie podľa toho, ako dlho trvajú.
   const trvanie = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`);
-  const zvonenie = s.zvonenie ? `<section><h2>Zvonenie</h2><p class="teraz" id="teraz" role="status"></p>
+  const obed = s.zvonenie?.obed;
+  const popisPrestavky = (od: string, d: string, m: number) => {
+    const zaklad = `${m < 60 ? "prestávka" : "pauza"} ${trvanie(m)}`;
+    if (!obed || obed.od < od || obed.do > d) return zaklad;
+    return obed.od === od && obed.do === d ? `obedná ${zaklad}` : `${zaklad}, obed ${cas(obed.od)} – ${cas(obed.do)}`;
+  };
+  // Voľno, ktoré škola pridala k sviatkom a prázdninám. Bez údaja to povieme: riaditeľské voľno sa inak zistiť nedá.
+  const dnes = new Date().toISOString().slice(0, 10);
+  const vlastne = (s.volno ?? []).filter((v) => v.do >= dnes && !(volnyDen(v.od, s.kraj) && volnyDen(v.do, s.kraj)));
+  const volno = vlastne.length ? vlastne.map((v) => `${esc(v.nazov)} ${v.od === v.do ? "" : `${datum(v.od)} – `}${datum(v.do)}`).join("<br>")
+    : s.volno && s.stav === "verejny_rozvrh" ? "v kalendári školy na najbližšie týždne žiadne nie je" : "nevieme, škola ho na svojom EduPage verejne neukazuje";
+  const zvonenie = s.zvonenie ? `<section><h2>Zvonenie</h2><p class="teraz" id="teraz" role="status" data-kraj="${esc(s.kraj)}"${s.volno?.length ? ` data-volno="${esc(JSON.stringify(s.volno))}"` : ""}${s.zvonenie.obed ? ` data-obed="${minuty(s.zvonenie.obed.od)}-${minuty(s.zvonenie.obed.do)}"` : ""}></p>
 <div class="dvoje"><ol class="zvon">${hodiny.map((h, i) => {
     const dalsia = hodiny[i + 1];
     const prestavka = dalsia ? minuty(dalsia.od) - minuty(h.do) : 0;
     const n = /^\d+$/.test(h.n.trim()) ? `${h.n.trim()}.` : h.n.trim();
     return `<li class="hod${h.pouzita ? "" : " n"}" data-n="${esc(h.n.trim())}" data-od="${minuty(h.od)}" data-do="${minuty(h.do)}"><b>${esc(n)}<span class="vh"> hodina</span></b><span class="cas">${cas(h.od)} – ${cas(h.do)}</span><small>${h.pouzita ? trvanie(minuty(h.do) - minuty(h.od)) : "rozvrh ju nepoužíva"}</small></li>${
-      prestavka > 0 ? `<li class="pres" style="--m:${Math.min(prestavka, 60)}" data-od="${minuty(h.do)}" data-do="${minuty(dalsia!.od)}"><span>${prestavka < 60 ? "prestávka" : "pauza"} ${trvanie(prestavka)}</span></li>` : ""}`;
+      prestavka > 0 ? `<li class="pres" style="--m:${Math.min(prestavka, 60)}" data-od="${minuty(h.do)}" data-do="${minuty(dalsia!.od)}"><span>${popisPrestavky(h.do, dalsia!.od, prestavka)}</span></li>` : ""}`;
   }).join("")}</ol>
-<dl class="udaje"><dt>Zdroj zvonenia</dt><dd>${s.zvonenie.url ? `<a href="${esc(s.zvonenie.url)}" rel="nofollow noopener ugc">${esc(s.zvonenie.zdroj)}</a>` : esc(s.zvonenie.zdroj)}</dd><dt>Skontrolované</dt><dd>${datum(s.skontrolovane)}</dd>${s.stav === "len_zvonenie" ? `<dt>Rozvrh tried</dt><dd>škola ho verejne neukazuje</dd>` : ""}</dl></div></section>` : "";
+<dl class="udaje"><dt>Zdroj zvonenia</dt><dd>${s.zvonenie.url ? `<a href="${esc(s.zvonenie.url)}" rel="nofollow noopener ugc">${esc(s.zvonenie.zdroj)}</a>` : esc(s.zvonenie.zdroj)}</dd><dt>Skontrolované</dt><dd>${datum(s.skontrolovane)}</dd>${s.stav === "len_zvonenie" ? `<dt>Rozvrh tried</dt><dd>škola ho verejne neukazuje</dd>` : ""}<dt>Voľno školy</dt><dd>${volno}</dd></dl></div></section>` : "";
   const zn = s.znamkovanie;
   const vidno = zn && zn.stupnice.length > 4 ? 3 : 4;
   const znamkovanie = zn ? `<section id="znamkovanie"><h2>Známkovanie <span class="beta-znak">beta</span></h2>
@@ -206,7 +221,7 @@ export const api = (d: Api) => obal(d.hlava, `<div class="text siroke"><h1>API a
 <table class="api"><thead><tr><th scope="col">Požiadavka</th><th scope="col">Čo vráti</th></tr></thead><tbody>
 <tr><td><code>GET /api/v1/schools</code></td><td>Zoznam škôl: <code>{ pocet, skoly }</code>. Filtre: <code>q</code> (názov alebo obec), <code>mesto</code>, <code>kraj</code>, <code>stupen</code> (<code>SŠ</code>, <code>ZŠ</code>), <code>stav</code> (<code>verejny_rozvrh</code>, <code>len_zvonenie</code>, <code>nenajdene</code>), <code>limit</code>.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}</code></td><td>Celý záznam školy. <code>id</code> je EDUID z registra (<code>100009276</code>) alebo subdoména EduPage (<code>gvoza</code>).</td></tr>
-<tr><td><code>GET /api/v1/schools/{id}/zvonenie</code></td><td>Časy hodín a zdroj, z ktorého sú.</td></tr>
+<tr><td><code>GET /api/v1/schools/{id}/zvonenie</code></td><td>Časy hodín, obedná prestávka, ak ju škola menuje, a zdroj, z ktorého sú.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/znamkovanie</code></td><td>Stupnica známok zo zverejneného poriadku školy, školský rok dokumentu a odkaz. <code>aktualne: false</code> je starší poriadok, pri ktorom nevieme, či ešte platí; <code>null</code> znamená, že sme ho nenašli.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy</code></td><td>Triedy školy s verejným rozvrhom.</td></tr>
 <tr><td><code>GET /api/v1/schools/{id}/triedy/{trieda}/rozvrh</code></td><td>Týždenný rozvrh triedy: deň, hodina, predmet, učebňa, skupina, týždeň.</td></tr>
@@ -263,10 +278,11 @@ export const oProjekte = (d: OProjekte) => {
 <ul><li><b>Zoznam škôl</b> je z registra škôl a školských zariadení CVTI SR: názov, adresa, druh, zriaďovateľ a počet žiakov.</li>
 <li><b>Rozvrhy tried a zvonenie</b> čítame z verejného rozhrania EduPage (<code>/timetable/server/</code>), teda z toho, čo škola sama ukazuje na svojej stránke bez prihlásenia.</li>
 <li><b>Zvonenie</b> škôl, ktoré rozvrh nezverejňujú, hľadáme na ich EduPage a na webe školy. Pri každej škole je uvedený zdroj a deň poslednej kontroly.</li>
+<li><b>Voľné dni</b>: prázdniny sú podľa termínov ministerstva školstva. Riaditeľské voľno poznáme, len keď ho škola zapísala do verejného kalendára alebo oznámila na úvodnej stránke EduPage; inak to pri škole píšeme.</li>
 <li><b>Známkovanie</b> čítame z klasifikačného alebo školského poriadku, ktorý škola zverejnila na svojom webe. Ukazujeme len stupnicu, ktorá sa z dokumentu dá prečítať celá. Poriadok, z ktorého nevyplýva, že platí v tomto školskom roku, označujeme ako neoverený, staršie než dva roky vynechávame.</li></ul>
 
 <h2>Ako často sa obnovujú</h2>
-<p>Každý druhý týždeň v stredu sa znova prečítajú zvonenia a rozvrhy. Štyrikrát do roka prebehne plná obnova vrátane zoznamu škôl z registra. Posledné zostavenie stránky: ${datum(d.vytvorene)}.</p>
+<p>Každý druhý týždeň v stredu sa znova prečítajú rozvrhy, ich zvonenia a voľné dni. Zvonenie škôl bez verejného rozvrhu sa číta raz za mesiac v deň, keď sa učí. Štyrikrát do roka prebehne plná obnova vrátane zoznamu škôl z registra. Posledné zostavenie stránky: ${datum(d.vytvorene)}.</p>
 
 <h2>Čo znamenajú stavy</h2>
 <div class="tabula"><ul class="prehlad">${riadokPrehladu("Stredné školy", d.celkom["SŠ"])}${riadokPrehladu("Základné školy", d.celkom["ZŠ"])}${riadokPrehladu("Spolu", c)}</ul>${legendaStavov}</div>
