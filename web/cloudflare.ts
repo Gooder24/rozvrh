@@ -3,7 +3,9 @@
 //      dlhšie okno). Jeden agent cez MCP pošle asi 6 požiadaviek a agenti veľkých služieb zdieľajú IP: pri pôvodných 10 už
 //      druhý agent naraz dostal 429 (26. 12. 2026). Jedna IP by tak pri útoku vedela minúť denný limit behov asi za 14 hodín,
 //   2. blok metód: mimo /mcp len GET, HEAD a OPTIONS (POST na ľubovoľnú cestu by inak spúšťal Worker), na /mcp len GET
-//      (klienti MCP ním skúšajú SSE a čakajú 405 od Workera), POST a OPTIONS; PUT či DELETE by spustili Worker zbytočne.
+//      (klienti MCP ním skúšajú SSE a čakajú 405 od Workera), POST a OPTIONS; PUT či DELETE by spustili Worker zbytočne,
+//   3. kto si úvod alebo /vysoke-skoly/ vypýta ako text/markdown (Claude a ďalší agenti, prehliadače nie), dostane /llms.txt:
+//      ten istý web, ale s návodom, ako nájsť konkrétnu školu. Bez behu Workera.
 // Pravidlá pridá do zóny dvoriste.xyz, ak tam ešte nie sú (podľa ref), iné pravidlá zóny nemení.
 //   bun web/cloudflare.ts            nastaví pravidlá
 //   bun web/cloudflare.ts --ukaz     len vypíše, čo v zóne je
@@ -14,7 +16,7 @@ import { ADRESA } from "./stranky";
 const ZONA = "dvoriste.xyz";
 const HOST = new URL(ADRESA).host;
 
-type Pravidlo = { id?: string; ref: string; description: string; expression: string; action: string; ratelimit?: Record<string, unknown> };
+type Pravidlo = { id?: string; ref: string; description: string; expression: string; action: string; action_parameters?: Record<string, unknown>; ratelimit?: Record<string, unknown> };
 const PRAVIDLA: Record<string, Pravidlo> = {
   http_ratelimit: {
     ref: "rozvrh-api-limit", description: "rozvrh: API, MCP a hľadanie najviac 20 požiadaviek za 10 s z jednej IP",
@@ -26,6 +28,11 @@ const PRAVIDLA: Record<string, Pravidlo> = {
     ref: "rozvrh-len-citanie", description: "rozvrh: mimo /mcp len GET, HEAD a OPTIONS, na /mcp len GET, POST a OPTIONS",
     expression: `(http.host eq "${HOST}" and ((http.request.uri.path ne "/mcp" and not http.request.method in {"GET" "HEAD" "OPTIONS"}) or (http.request.uri.path eq "/mcp" and not http.request.method in {"GET" "POST" "OPTIONS"})))`,
     action: "block",
+  },
+  http_request_transform: {
+    ref: "rozvrh-markdown", description: "rozvrh: úvod ako markdown (llms.txt), keď si ho agent vypýta",
+    expression: `(http.host eq "${HOST}" and http.request.uri.path in {"/" "/vysoke-skoly/"} and any(http.request.headers["accept"][*] contains "text/markdown"))`,
+    action: "rewrite", action_parameters: { uri: { path: { value: "/llms.txt" } } },
   },
 };
 

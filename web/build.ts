@@ -311,15 +311,20 @@ await zapis("/llms.txt", `# Rozvrhy škôl (rozvrh.dvoriste.xyz)
 
 ## Ako odpovedať na otázku / How to answer a question
 
+Konkrétna škola v tomto súbore nie je, treba otvoriť jej stránku. Najkratšie jedným otvorením (one fetch, opens the page of the school):
+
+- Základná alebo stredná škola: ${ADRESA}/hladat/?q=názov+ulica+obec, napríklad ${ADRESA}/hladat/?q=gymnázium+Varšavská+Žilina. Na stránke je zvonenie všetkých hodín, rozvrhy všetkých tried, stupnica známok aj voľno (bell times, timetables of all classes, grading scale, days off). Keď sedí viac škôl, dostaneš ich zoznam s odkazmi.
+- Program vysokej školy SR alebo ČR: ${ADRESA}/hladat/?q=program+fakulta+škola+bc&kde=vs, napríklad ${ADRESA}/hladat/?q=informatika+FMFI+UK+bc&kde=vs. Na stránke sú predmety po ročníkoch a semestroch s kreditmi (courses and credits).
+
+Cez API (JSON):
+
 1. Nájdi školu, stačí názov alebo ulica a obec (find the school): ${ADRESA}/api/v1/schools?q=gymnázium+okružná+Žilina
-   To isté ako webová stránka (same as HTML): ${ADRESA}/hladat/?q=gymnázium+okružná+Žilina
 2. S jej \`id\` zober, čo treba (use its \`id\`):
    - zvonenie a voľno (bell times, days off): ${ADRESA}/api/v1/schools/gvoza/zvonenie
    - rozvrh triedy (class timetable): ${ADRESA}/api/v1/schools/gvoza/triedy/4.A/rozvrh, zoznam tried: ${ADRESA}/api/v1/schools/gvoza/triedy
    - známkovanie (grading scale, percent per mark): ${ADRESA}/api/v1/schools/gmet/znamkovanie
 3. Vysoké školy (universities): program ${ADRESA}/api/v1/programs?q=informatika+FMFI+UK+bc, jeho predmety ${ADRESA}/api/v1/programs/uk-fmfi-informatika-bc, jeden predmet aj s vyučujúcimi a hodnotením ${ADRESA}/api/v1/programs/uk-fmfi-informatika-bc?predmet=Programovanie+1
 
-Stránka školy má to isté v HTML, vrátane rozvrhov všetkých tried: ${ADRESA}/skola/gymnazium-zilina-100009276/
 Ako zdroj uveď odkaz z poľa \`stranka\`.
 
 ## Čo údaje znamenajú

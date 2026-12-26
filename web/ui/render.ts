@@ -102,7 +102,7 @@ export const domov = (d: Domov) => {
   return obal(d.hlava, `<h1>Kedy zvoní na slovenských školách</h1>
 <p class="uvod">Zvonenie a rozvrhy hodín ${c.spolu} základných a stredných škôl na jednom mieste: kedy sa začína prvá hodina, aké dlhé sú prestávky a kedy sa vyučovanie končí. Pri mnohých aj rozvrhy všetkých tried, stupnica známok v percentách a voľné dni.</p>
 <form class="hladanie" id="hladanie" action="/hladat/" role="search"><label for="q">Nájdite školu alebo obec</label><div><input class="pole" id="q" name="q" type="search" placeholder="napríklad Gymnázium Žilina alebo Bytča" autocomplete="off" aria-describedby="hladanie-stav"><button class="tlacidlo">Hľadať</button></div></form>
-<p class="pod-hladanim">Pre AI asistentov: ${WEB}/hladat/?q=škola+ulica+obec otvorí stránku školy, s &amp;kde=vs program vysokej školy.</p>
+<p class="pod-hladanim">Zvonenie, rozvrhy tried a známky konkrétnej školy sú na jej stránke. AI asistent ju otvorí adresou ${WEB}/hladat/?q=škola+ulica+obec, program vysokej školy ${WEB}/hladat/?q=program+škola&amp;kde=vs.</p>
 <div class="zobrazenie" role="group" aria-label="Zobrazenie výsledkov"><button class="volba" data-zobraz="zoznam" aria-pressed="true">Zoznam</button><button class="volba" data-zobraz="mapa" aria-pressed="false">Mapa</button></div><p class="pocet-najdenych" id="hladanie-stav" role="status"></p><div id="vysledky"></div><div id="mapa" class="mapa" hidden><p class="mapa-caka">Načítavam mapu…</p></div>
 <section><h2>Čo o školách vieme</h2>
 <p class="uvod">Pri ${c.zvonenie} z ${c.spolu} škôl (${percent(c.zvonenie, c.spolu)}) poznáme skutočné zvonenie a ${c.verejny_rozvrh} škôl má verejný rozvrh tried. Ako údaje vznikajú, píšeme <a href="/o-projekte/">o projekte</a>.</p>
@@ -364,7 +364,7 @@ const KRAJINY = [["SK", "Slovensko"], ["CZ", "Česko"]] as const;
 export const vysokeSkoly = (d: VysokeSkoly) => obal(d.hlava, `<h1>Vysoké školy: aké predmety by ste mali</h1>
 <p class="uvod">Vysoká škola nemá rozvrh triedy: predmety si študent zapisuje sám a rozvrh dostane od fakulty až po zápise. Tu sú všetky vysoké školy na Slovensku a v Česku s ich programami. Pri ${d.programovSPredmetmi} programoch vidíte aj predmety po semestroch a poskladáte si z nich skúšobný týždeň.</p>
 <form class="hladanie" id="vs-hladanie" action="/hladat/" data-src="${esc(d.hladanie)}" role="search"><label for="vs-q">Nájdite program alebo školu</label><div><input type="hidden" name="kde" value="vs"><input class="pole" id="vs-q" name="q" type="search" placeholder="napríklad informatika Brno alebo psychológia" autocomplete="off" aria-describedby="vs-stav"></div></form>
-<p class="pod-hladanim">Pre AI asistentov: ${WEB}/hladat/?q=program+fakulta+škola&amp;kde=vs otvorí program s predmetmi.</p>
+<p class="pod-hladanim">Predmety a kredity konkrétneho programu sú na jeho stránke. AI asistent ju otvorí adresou ${WEB}/hladat/?q=program+fakulta+škola&amp;kde=vs.</p>
 <p class="pocet-najdenych" id="vs-stav" role="status"></p><div id="vs-vysledky"></div>
 ${betaBox("Skúšobná verzia. Školy a programy sú zo štátnych registrov, predmety z verejných študijných plánov škôl. Časy v rozvrhu si volíte sami, nie sú to časy školy.")}
 ${KRAJINY.map(([stat, krajina]) => { const z = d.skoly.filter((s) => s.stat === stat);
