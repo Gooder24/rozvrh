@@ -91,7 +91,12 @@ app.get("/api/v1/programs", async (c) => {
 });
 app.get("/api/v1/programs/:id", async (c) => {
   const p = await program(c.env, c.req.param("id"));
-  return p ? json({ ...p, stranka: `${WEB}/vysoke-skoly/${p.id}/` }) : chyba(404, "Študijný program sa nenašiel. Id nájdete cez /api/v1/programs?q=program a škola.");
+  if (!p) return chyba(404, "Študijný program sa nenašiel. Id nájdete cez /api/v1/programs?q=program a škola.");
+  // Celý program má aj stovky kB: na otázku o jednom predmete stačí ten.
+  const predmet = kratky(c.req.query("predmet"));
+  if (!predmet) return json({ ...p, stranka: `${WEB}/vysoke-skoly/${p.id}/` });
+  const jeden = predmetyProgramu(p, predmet);
+  return jeden ? json(jeden) : chyba(404, "Taký predmet program nemá. Zoznam predmetov je bez parametra predmet.");
 });
 app.all("/api/*", () => chyba(404, "Neznáma cesta API. Popis: /api/ a /openapi.json"));
 
@@ -211,12 +216,13 @@ app.all("/mcp", async (c) => {
 });
 
 app.get("/hladat/", async (c) => {
-  const obal = await c.env.ASSETS.fetch(new Request(`${WEB}/data/obal-hladania.txt`));
-  if (!obal.ok) return c.env.ASSETS.fetch(c.req.raw);
   const q = (c.req.query("q") ?? "").slice(0, 100);
   // Funkcia namiesto textu: „$&“ v hľadaní by sa inak v replace vyložilo ako odkaz na nájdený text.
   const vysledky = await vysledkyHladania(c.env, q, c.req.query("kde"));
-  const html = (await obal.text()).replace(MIESTO_VYSLEDKOV, () => vysledky);
+  if ("presun" in vysledky) return c.redirect(vysledky.presun, 302);
+  const obal = await c.env.ASSETS.fetch(new Request(`${WEB}/data/obal-hladania.txt`));
+  if (!obal.ok) return c.env.ASSETS.fetch(c.req.raw);
+  const html = (await obal.text()).replace(MIESTO_VYSLEDKOV, () => vysledky.html);
   return new Response(html, { headers: { ...HLAVICKY_STRANKY, "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300", "x-robots-tag": "noindex, follow" } });
 });
 app.get("/hladat", (c) => c.redirect(`/hladat/${new URL(c.req.url).search}`, 307));

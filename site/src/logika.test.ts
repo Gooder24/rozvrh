@@ -60,7 +60,8 @@ test("trieda sa nájde rímskym aj arabským číslom a dvojhodina sa končí po
   expect(rozvrhTriedy(s, "5.A")).toBeNull();
 });
 test("stránka hľadania vypíše školy s odkazom a hľadaný text neutralizuje", async () => {
-  const h = await vysledkyHladania(env, "Metodova <img>", undefined);
+  expect(await vysledkyHladania(env, "Gymnázium Varšavská Žilina", undefined)).toEqual({ presun: "/skola/s-2/" });
+  const v = await vysledkyHladania(env, "Metodova <img>", undefined), h = "html" in v ? v.html : "";
   expect(h).toContain('href="/skola/s-4/"');
   expect(h).not.toContain("<img");
 });

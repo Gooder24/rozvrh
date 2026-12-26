@@ -143,6 +143,7 @@ main{padding-block:1.5rem 4rem}
 
 /* Hľadanie na domovskej stránke */
 .hladanie{margin-top:1.5rem;max-width:42rem}
+.pod-hladanim{margin-top:10px;font-size:.8125rem;color:var(--ceruzka);overflow-wrap:anywhere}
 .hladanie label{display:block;font-weight:600;margin-bottom:6px}
 .hladanie div{display:flex;gap:8px}
 .hladanie .pole{font-size:1.125rem;padding:10px 14px;border-width:2px;border-color:var(--atrament)}

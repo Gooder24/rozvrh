@@ -168,7 +168,7 @@ export async function hladajProgramy(env: Env, q?: string, limit = 50) {
   const jsonZ = (r: string) => JSON.parse(r.slice(r.indexOf("\t") + 1)) as VsKratko;
   if (slova.length && z.length <= 150) z = z.map((r) => [zhoda(bezDiakritiky(jsonZ(r).program), slova), r, jsonZ(r).program.length] as const).sort((a, b) => b[0] - a[0] || (a[0] ? a[2] - b[2] : 0)).map(([, r]) => r);
   return {
-    pocet: z.length,
+    pocet: z.length, presne,
     poznamka: `${z.length && !presne ? "Presná zhoda sa nenašla, toto sú najbližšie programy. " : ""}Sú tu programy, ktorých predmety poznáme. Všetky akreditované programy vysokých škôl SR a ČR sú na stránke školy (${WEB}/vysoke-skoly/) a v ${WEB}/data/vs/skoly.json.`,
     programy: z.slice(0, limit).map((r) => { const p = jsonZ(r); return { ...p, stranka: WEB + p.cesta }; }),
   };
@@ -184,6 +184,6 @@ export const strankaProgramu = async (env: Env, id: string) => (await zDielu<{ h
 /** Predmety programu bez dlhých textov; jeden predmet (podľa kódu alebo názvu) celý. */
 export const predmetyProgramu = (p: VsProgram, kod?: string) => {
   const { predmety, ...x } = p, o = { ...x, stranka: `${WEB}/vysoke-skoly/${p.id}/` };
-  if (kod) { const k = bezDiakritiky(kod).trim(), y0 = predmety.find((y) => y.kod.toLowerCase() === k) ?? predmety.find((y) => bezDiakritiky(y.nazov) === k) ?? predmety.find((y) => bezDiakritiky(y.nazov).startsWith(k)); return y0 ? { program: o, predmet: y0 } : null; }
+  if (kod) { const k = bezDiakritiky(kod).trim(), y0 = predmety.find((y) => y.kod.toLowerCase() === k) ?? predmety.find((y) => bezDiakritiky(y.nazov) === k) ?? predmety.find((y) => bezDiakritiky(y.nazov).startsWith(k)) ?? predmety.find((y) => sediVsetko(bezDiakritiky(y.nazov).replace(/[^\p{L}\p{N}]+/gu, " "), slovaDopytu(kod))); return y0 ? { program: o, predmet: y0 } : null; }
   return { program: o, predmety: predmety.map(({ priebezne: _p, zaverecne: _z, podmienky: _o, vahy: _v, stupnica: _s, ...x }) => x) };
 };

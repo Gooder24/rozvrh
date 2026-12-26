@@ -81,13 +81,14 @@ const zapis = async (cesta: string, obsah: string) => {
 // Dáta: celý záznam školy, index a export.
 await mkdir(`${VON}/data/bez-tried`, { recursive: true });
 await mkdir(`${VON}/data/historia`, { recursive: true });
+const verziiHistorie = new Map<string, number>();
 for (const s of skoly) {
   await zapis(`/data/skoly/${s.id}.json`, JSON.stringify(s));
   // Malý záznam bez rozvrhov tried: zvonenie a porovnanie v API a MCP nemusia čítať stovky KB.
   const { triedy: _, ...bez } = s;
   await zapis(`/data/bez-tried/${s.id}.json`, JSON.stringify(bez));
   const h = historia.get(s.id);
-  if (h) await zapis(`/data/historia/${s.id}.json`, JSON.stringify(h));
+  if (h) { await zapis(`/data/historia/${s.id}.json`, JSON.stringify(h)); verziiHistorie.set(s.id, h.verzie.length); historia.delete(s.id); } // zapísanú netreba držať v pamäti
 }
 const index = skoly.map((s) => ({ ...kratko(s), cesta: cestaSkoly(s) }));
 await zapis("/data/skoly.json", JSON.stringify({ vytvorene, zdroj: ADRESA, podmienky: "Voľne na použitie s uvedením zdroja: rozvrh.dvoriste.xyz a EduPage alebo web školy.", skoly: index }));
@@ -167,7 +168,7 @@ for (const s of skoly) {
     hlava: hlava(`${cele.replace(/,? (?:ako )?organizačná zložka [^,]*/i, "")}: ${suhrn || "údaje o škole"}`, desc, cestaSkoly(s), [ld, omrvinkyLd(omrvinky, cele, cestaSkoly(s))]),
     omrvinky, celyNazov: cele,
     skola: s, dataCesta: `/data/skoly/${s.id}.json`,
-    historia: historia.has(s.id) ? { cesta: `/data/historia/${s.id}.json`, pocet: historia.get(s.id)!.verzie.length } : undefined,
+    historia: verziiHistorie.has(s.id) ? { cesta: `/data/historia/${s.id}.json`, pocet: verziiHistorie.get(s.id)! } : undefined,
     susedia: (podlaMesta.get(s.mestoSlug) ?? []).filter((x) => x.id !== s.id).map((x) => ({ ...kratko(x), cesta: cestaSkoly(x) })),
     letecky,
   });
@@ -224,6 +225,7 @@ await stranka("/o-projekte/", render.oProjekte, { hlava: hlava("O projekte: odki
 // Vysoké školy (beta): všetky školy SR a ČR zo štátnych registrov (data/vs/skoly.json) a programy, ktorých predmety poznáme.
 // Celé predmety programov (/data/vs/d/) aj hotové stránky programov (/data/vs/s/) sú po dieloch, aby počet súborov ostal pod
 // limitom Cloudflare; stránku z dielu podáva Worker. Stránka má zoznam predmetov v HTML a podrobnosti si vypýta z API.
+Bun.gc(true);
 const programy = await nacitajProgramy();
 const skolyVs = (await Bun.file("data/vs/skoly.json").json()) as VsSkola[];
 {
@@ -231,7 +233,10 @@ const skolyVs = (await Bun.file("data/vs/skoly.json").json()) as VsSkola[];
   const doDielu = (priecinok: "d" | "s", id: string, riadok: object) => { const d = `/data/vs/${priecinok}/${dielVs(id)}.ndjson`; if (!diely.has(d)) diely.set(d, []); diely.get(d)!.push(JSON.stringify(riadok)); };
   await zapis("/data/vs/programy.json", JSON.stringify(kratke));
   await zapis("/data/vs/skoly.json", JSON.stringify(skolyVs));
+  // Údaje a stránky idú na disk zvlášť, aby oboje naraz nestálo v pamäti (spolu sú to stovky MB).
+  const zapisDiely = async () => { for (const [d, z] of diely) await zapis(d, z.join("\n")); diely.clear(); Bun.gc(true); };
   for (const { id, ...p } of programy) doDielu("d", id, { id, ...p });
+  await zapisDiely();
   const cestaVs = (s: VsSkola) => `/vysoke-skoly/skola/${s.id}/`, podlaSkoly = skupiny(kratke, (p) => p.skola);
   const cudzie = [...podlaSkoly.keys()].filter((k) => !skolyVs.some((s) => s.nazov === k));
   if (cudzie.length) throw new Error(`programy školy, ktorá nie je v registri: ${cudzie.join("; ")}`);
@@ -249,7 +254,7 @@ const skolyVs = (await Bun.file("data/vs/skoly.json").json()) as VsSkola[];
       omrvinky, program: p, dataCesta: `/api/v1/programs/${p.id}`,
     }, (_cesta, html) => doDielu("s", p.id, { id: p.id, html }));
   }
-  for (const [d, z] of diely) await zapis(d, z.join("\n"));
+  await zapisDiely();
   // Index hľadania v prehliadači: školy a za každú jej programy [meno, stupeň, id programu s predmetmi alebo 0, fakulta].
   const fakulty = new Map<string, number>(), fakultaVs = (f: string) => { if (!fakulty.has(f)) fakulty.set(f, fakulty.size); return fakulty.get(f)!; };
   const zaznamy: [skola: number, nazov: string, stupen: number, id: string | 0, fakulta: number][] = [];
@@ -312,7 +317,7 @@ await zapis("/llms.txt", `# Rozvrhy škôl (rozvrh.dvoriste.xyz)
    - zvonenie a voľno (bell times, days off): ${ADRESA}/api/v1/schools/gvoza/zvonenie
    - rozvrh triedy (class timetable): ${ADRESA}/api/v1/schools/gvoza/triedy/4.A/rozvrh, zoznam tried: ${ADRESA}/api/v1/schools/gvoza/triedy
    - známkovanie (grading scale, percent per mark): ${ADRESA}/api/v1/schools/gmet/znamkovanie
-3. Vysoké školy (universities): program ${ADRESA}/api/v1/programs?q=informatika+FMFI+UK+bc, jeho predmety ${ADRESA}/api/v1/programs/uk-fmfi-informatika-bc
+3. Vysoké školy (universities): program ${ADRESA}/api/v1/programs?q=informatika+FMFI+UK+bc, jeho predmety ${ADRESA}/api/v1/programs/uk-fmfi-informatika-bc, jeden predmet aj s vyučujúcimi a hodnotením ${ADRESA}/api/v1/programs/uk-fmfi-informatika-bc?predmet=Programovanie+1
 
 Stránka školy má to isté v HTML, vrátane rozvrhov všetkých tried: ${ADRESA}/skola/gymnazium-zilina-100009276/
 Ako zdroj uveď odkaz z poľa \`stranka\`.
