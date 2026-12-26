@@ -147,8 +147,15 @@ const desatinne = (n: number) => String(n).replace(".", ",");
 /** Rozsah známky priamo v pruhu: vedľa farebnej časti na tej strane, kde je viac miesta; keď ho nie je nikde dosť, v nej. */
 const pasZnamky = (l: number, w: number, text: string, navyse = "") =>
   `<div class="pas" style="--l:${+l.toFixed(4)};--w:${+w.toFixed(4)}"><span class="${Math.max(l, 1 - l - w) < 0.4 ? "vnutri" : l >= 1 - l - w ? "vlavo" : "vpravo"}">${text}</span>${navyse}</div>`;
+/** Na čo stupnica je. Keď to dokument nehovorí, povie sa aj to: inak by vyzerala ako jedna pre celú školu. */
+export function naCo(s: Stupnica): string {
+  const cast = (s.pre ?? []).filter((p) => /stupeň|ročník|cyklus/.test(p)), ine = (s.pre ?? []).filter((p) => !cast.includes(p));
+  const co = s.vsetky ? "všetky predmety" : ine.join(", ");
+  if (!co && !cast.length) return "Dokument nepíše, pre ktoré predmety";
+  return `Pre: ${[cast.join(", "), co].filter(Boolean).join(" – ")}${s.ajInde ? ". Dokument ju má aj bez predmetu." : ""}`;
+}
 /** Stupnica známok: pruh ukazuje, akú časť celku známka zaberá, a nesie aj jej rozsah. */
-const stupnica = (s: Stupnica, spolu: number) => `<table class="stupnica"><caption>${s.pre ? `Pre: ${esc(s.pre.join(", "))}` : spolu > 1 ? "Bez určenia predmetu" : `<span class="vh">Stupnica známok</span>`}</caption>
+const stupnica = (s: Stupnica) => `<table class="stupnica"><caption>${esc(naCo(s))}</caption>
 <thead class="vh"><tr><th scope="col">Známka</th><th scope="col">Rozsah</th></tr></thead><tbody>${s.riadky.map((r) =>
   `<tr><th scope="row"><b>${r.znamka}</b> ${ZNAMKY[r.znamka - 1]}</th><td>${pasZnamky(r.od / s.max, (r.do - r.od) / s.max, `${r.menejAko ? `menej ako ${desatinne(r.do)}` : `${desatinne(r.do)} – ${desatinne(r.od)}`} ${s.jednotka === "%" ? "%" : "b."}`)}</td></tr>`).join("")}</tbody></table>`;
 
@@ -220,7 +227,7 @@ export const skola = (d: StrankaSkoly) => {
   const vidno = zn && zn.stupnice.length > 4 ? 3 : 4;
   const znamkovanie = zn ? `<section id="znamkovanie"><h2>Známkovanie <span class="beta-znak">beta</span></h2>
 ${zn.aktualne ? "" : `<p class="neoverene"><b>Neoverené, zo školského roka ${esc(zn.skolskyRok)}.</b> Z dokumentu nevyplýva, že platí aj teraz. Opýtajte sa školy.</p>`}
-<div class="dvoje"><div>${zn.stupnice.slice(0, vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}${zn.stupnice.length > vidno ? `<details class="dalsie"><summary>Ďalšie stupnice z dokumentu (${zn.stupnice.length - vidno})</summary>${zn.stupnice.slice(vidno).map((x) => stupnica(x, zn.stupnice.length)).join("")}</details>` : ""}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
+<div class="dvoje"><div>${zn.stupnice.slice(0, vidno).map((x) => stupnica(x)).join("")}${zn.stupnice.length > vidno ? `<details class="dalsie"><summary>Ďalšie stupnice z dokumentu (${zn.stupnice.length - vidno})</summary>${zn.stupnice.slice(vidno).map((x) => stupnica(x)).join("")}</details>` : ""}${zn.slovne ? `<blockquote class="slovne"><p>${esc(zn.slovne)}</p></blockquote>` : ""}</div>
 <dl class="udaje"><dt>Zdroj</dt><dd><a href="${esc(zn.url)}" rel="nofollow noopener ugc">${esc(zn.dokument)}</a></dd><dt>Školský rok</dt><dd>${esc(zn.skolskyRok)}${zn.podlaSuboru ? " <small>podľa dátumu súboru</small>" : ""}</dd>${zn.platiOd ? `<dt>Platí od</dt><dd>${datum(zn.platiOd)}</dd>` : ""}<dt>Skontrolované</dt><dd>${datum(zn.skontrolovane)}</dd></dl></div></section>` : s.znamkovanieOdhad ? odhadStupnice(s.znamkovanieOdhad, s.stupen) : "";
   const rz = s.rozvrh, textom = rozvrhTextom(s);
   const fakt = (co: string, kolko: string | number) => `<div><dt>${co}</dt><dd>${kolko}</dd></div>`;

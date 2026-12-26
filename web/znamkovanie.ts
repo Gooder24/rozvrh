@@ -1,7 +1,7 @@
 // Známkovanie školy pre web a API zo zberu (data/znamkovanie.json, prieskum/znamkovanie.ts).
 // Či je poriadok aktuálny, sa počíta pri každom zostavení: po auguste sa vlaňajší sám zmení na „neoverené“.
 import type { Zaznam } from "../prieskum/znamkovanie";
-import { pouzitieDokumentu, zrozumitelnaVeta } from "../prieskum/stupnica";
+import { pouzitieDokumentu, sDokumentom, zrozumitelnaVeta } from "../prieskum/stupnica";
 import { cisty, meno } from "./sukromie";
 import type { OdhadZnamkovania, Skola, Stupnica, Znamkovanie } from "./typy";
 
@@ -10,6 +10,14 @@ const NAJVIAC_ROKOV = 2;
 const BEZ_POCTOV = { ucitelia: new Set<string>(), vyskyt: new Map<string, number>() };
 const rokSlovom = (r: number) => `${r}/${r + 1}`;
 
+/** Dve podoby tej istej stupnice (89 a 89,99): platí pre predmety oboch. */
+function spoj(a: Stupnica, b: Stupnica): Stupnica {
+  const { pre: _p, ajInde: _i, vsetky: _v, ...s } = a;
+  const pre = [...new Set([...(a.pre ?? []), ...(b.pre ?? [])])];
+  const vsetky = a.vsetky || b.vsetky, ajInde = [a, b].some((x) => x.ajInde || (!x.pre && !x.vsetky));
+  return { ...s, ...(pre.length ? { pre } : {}), ...(vsetky ? { vsetky } : pre.length && ajInde ? { ajInde: true as const } : {}) };
+}
+
 export function znamkovanieSkoly(z: Zaznam | undefined, terajsi: number, bezpecnaUrl: (u: string) => string | null): Znamkovanie | null {
   if (!z?.rok || !z.url || z.rok > terajsi || terajsi - z.rok > NAJVIAC_ROKOV) return null;
   const url = bezpecnaUrl(z.url);
@@ -17,9 +25,10 @@ export function znamkovanieSkoly(z: Zaznam | undefined, terajsi: number, bezpecn
   const pre = pouzitieDokumentu(z.dokument ?? "");
   const podla = new Map<string, Stupnica>();
   for (const x of z.stupnice ?? []) {
+    // Údaj zo zberu už názov dokumentu zohľadnil; opakovanie nič nepridá.
     const k = `${x.jednotka}|${x.max}|${x.riadky.map((r) => r.od)}`, skor = podla.get(k);
-    if (!skor) podla.set(k, x.pre || !pre.length ? x : { ...x, pre });
-    else if (skor.pre && !x.pre) podla.set(k, x);
+    const y = sDokumentom(x, pre);
+    podla.set(k, skor ? spoj(skor, y) : y);
   }
   const stupnice = [...podla.values()];
   // Veta z dokumentu ani jeho názov nesmú niesť meno.
@@ -41,7 +50,7 @@ export function odhadStupnice(skoly: Pick<Skola, "znamkovanie">[]): OdhadZnamkov
   let zo = 0;
   for (const s of skoly) {
     const z = s.znamkovanie?.stupnice.filter((x) => x.jednotka === "%") ?? [];
-    const hranice = (z.find((x) => !x.pre) ?? z[0])?.riadky.map((r) => Math.round(r.od));
+    const hranice = (z.find((x) => x.vsetky) ?? z.find((x) => !x.pre) ?? z[0])?.riadky.map((r) => Math.round(r.od));
     if (hranice?.length !== 5) continue;
     zo++;
     const k = hranice.slice(0, 3).join("/");

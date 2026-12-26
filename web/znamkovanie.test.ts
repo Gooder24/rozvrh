@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+import { naCo } from "./ui/render";
 import type { Skola } from "./typy";
 import { doplnOdhady, odhadStupnice } from "./znamkovanie";
 
@@ -16,4 +17,12 @@ test("odhad nedostane škola s vlastným údajom, aj starým, ani špeciálna", 
   const s = [...zname.map((z, i) => skola(`z${i}`, z)), skola("bez"), skola("stara"), skola("slovne"), skola("spec", { nazov: "Špeciálna základná škola" }), skola("konz", { druh: "Hud. a dram. konzervatórium" })];
   doplnOdhady(s, { stara: { skusane: "", stav: "stupnica", rok: 2015, stupnice: zname[0]!.znamkovanie!.stupnice }, slovne: { skusane: "", stav: "slovne", slovne: "Hodnotíme slovne." } });
   expect(s.filter((x) => x.znamkovanieOdhad).map((x) => x.id)).toEqual(["bez"]);
+});
+
+test("pri stupnici stojí, na čo je, aj keď to dokument nehovorí", () => {
+  const s = zn([90, 75, 50, 30, 0]).znamkovanie!.stupnice[0]!;
+  expect(naCo(s)).toBe("Dokument nepíše, pre ktoré predmety");
+  expect(naCo({ ...s, vsetky: true })).toBe("Pre: všetky predmety");
+  expect(naCo({ ...s, pre: ["1. cyklus", "matematika", "prvouka"] })).toBe("Pre: 1. cyklus – matematika, prvouka");
+  expect(naCo({ ...s, pre: ["fyzika"], ajInde: true })).toBe("Pre: fyzika. Dokument ju má aj bez predmetu.");
 });

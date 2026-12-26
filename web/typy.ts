@@ -15,8 +15,12 @@ export type Trieda = { nazov: string; bloky: Blok[] };
 /** Stupnica známok z klasifikačného poriadku: riadky 1 až 5, rozsah vrátane oboch hraníc tak, ako je v dokumente. */
 export type Stupnica = {
   jednotka: "%" | "body"; max: number; riadky: { znamka: number; od: number; do: number; /** „menej ako do“: horná hranica už do známky nepatrí. */ menejAko?: true }[];
-  /** Predmety, pri ktorých ju dokument uvádza; bez poľa je bez určenia predmetu. */
+  /** Predmety, ročníky alebo stupeň, pri ktorých ju dokument uvádza; bez poľa dokument nehovorí, na čo je. */
   pre?: string[];
+  /** Tú istú stupnicu má dokument aj na mieste, kde predmet nie je určený: „pre“ nemusí byť úplné. */
+  ajInde?: true;
+  /** Dokument výslovne píše, že platí pre všetky predmety. */
+  vsetky?: true;
 };
 /** Ako škola známkuje, z jej zverejneného poriadku. `aktualne`: z dokumentu vyplýva, že platí v tomto školskom roku. */
 export type Znamkovanie = {

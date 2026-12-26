@@ -13,7 +13,7 @@ import { meno } from "../web/sukromie";
 import type { Stupnica } from "../web/typy";
 import { cezDen } from "./historia";
 import { bezDiakritiky, dekoduj, nastavStrany, nastavUA, poziadavky, skolskyRok, UA_DOKUMENTY, vlastnyWeb, zablokovane, zamkni, zhodaAdresy, type Skola } from "./sonda";
-import { bezMenu, pouzitieDokumentu, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
+import { bezMenu, pouzitieDokumentu, sDokumentom, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
 
 const SUBOR = "data/znamkovanie.json";
 /** rok: začiatok školského roka dokumentu; aktuálny je, len keď sedí s dnešným (počíta sa až pri zostavení webu). */
@@ -110,7 +110,7 @@ async function preskumaj(s: Skola, webUrl: string | null, rok: number, kontrola:
     // „TU“ či „Príloha č. 2“ nepovie nič, vtedy hovorí názov súboru.
     const subor = new URL(o.url).pathname.split("/").at(-1)!;
     const pre = [o.text, p.pdf ? subor : ""].map(pouzitieDokumentu).find((x) => x.length) ?? [];
-    const stupnice = stupniceZTextu(text).map((x) => (x.pre || !pre.length ? x : { ...x, pre }));
+    const stupnice = stupniceZTextu(text).map((x) => sDokumentom(x, pre));
     const veta = slovneZTextu(text), slovne = veta && bezMena(veta);
     if (o.vaha < 3 && (p.pdf || stupnice.length)) videne.push(`${o.text.slice(0, 80)} | ${o.url}`);
     if (stupnice.length || (slovne && o.vaha < 3)) nalezy.push({ ...(r ? { rok: r.rok, od: r.od } : zoSuboru ? { rok: zoSuboru, od: null, podlaSuboru: true as const } : {}), stupnice, slovne, dokument: bezMena(o.text.slice(0, 120)) ?? "", url: o.url });

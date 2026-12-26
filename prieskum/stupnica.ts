@@ -173,31 +173,122 @@ function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
 }
 
 /** Predmety a druhy prác, ktoré v nadpise nad stupnicou povedia, na čo je. */
+const JAZYKY: [string, string][] = [["slovensk", "slovenský"], ["anglick", "anglický"], ["nemeck", "nemecký"], ["rusk", "ruský"], ["francuzsk", "francúzsky"], ["spanielsk", "španielsky"], ["taliansk", "taliansky"], ["madarsk", "maďarský"], ["ukrajinsk", "ukrajinský"]];
 const POPISY: [RegExp, string][] = [
-  [/slovensk\S* jazyk|(?<![a-z])sjl(?![a-z])/, "slovenský jazyk"], [/cudz\S* jazy|anglick\S* jazy|nemeck\S* jazy/, "cudzie jazyky"], [/matemati/, "matematika"],
-  [/informatik/, "informatika"], [/fyzik/, "fyzika"], [/chemi/, "chémia"], [/biologi/, "biológia"], [/dejepis/, "dejepis"], [/geografi/, "geografia"],
-  [/prirodoved/, "prírodoveda"], [/vlastived/, "vlastiveda"], [/obcianska nauka/, "občianska náuka"], [/telesn\S* a sport/, "telesná a športová výchova"],
-  [/hudobn\S* vychov/, "hudobná výchova"], [/vytvarn\S* vychov/, "výtvarná výchova"], [/ekonomik/, "ekonomika"], [/uctovnictv/, "účtovníctvo"], [/odborn\S* (?:vyucovac\S* )?predmet/, "odborné predmety"], [/nabozen/, "náboženská výchova"],
-  [/diktat/, "diktáty"], [/pravopisn/, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast)/, "praktická časť"], [/komisional/, "komisionálne skúšky"],
+  ...JAZYKY.map(([k, p]): [RegExp, string] => [new RegExp(`(?<![a-z])${k}\\S* jazyk\\S*(?: a (?:slovensk\\S* )?literatur\\S*)?|(?<![a-z])jazyk\\S* ${k}\\S*`, "g"), `${p} jazyk`]),
+  [/(?<![a-z])sjl(?![a-z])/g, "slovenský jazyk"], [/cudz\S* jazy\S*/g, "cudzie jazyky"], [/matemati\S*/g, "matematika"],
+  [/informatik\S*/g, "informatika"], [/fyzik\S*/g, "fyzika"], [/chemi\S*/g, "chémia"], [/biologi\S*/g, "biológia"], [/dejepis\S*/g, "dejepis"], [/geografi\S*/g, "geografia"],
+  [/prirodoved(?!n)\S*/g, "prírodoveda"], [/vlastived\S*/g, "vlastiveda"], [/prvouk\S*/g, "prvouka"], [/obcian\S* (?:nauk|vychov)\S*/g, "občianska náuka"], [/telesn\S* (?:a sport\S* )?vychov\S*/g, "telesná a športová výchova"],
+  [/hudobn\S* vychov\S*/g, "hudobná výchova"], [/vytvarn\S* vychov\S*/g, "výtvarná výchova"], [/eticka vychova|etickej vychov\S*|eticku vychovu/g, "etická výchova"], [/ekonomik\S*/g, "ekonomika"], [/uctovnictv\S*/g, "účtovníctvo"],
+  [/odborn\S* (?:vyucovac\S* )?predmet\S*/g, "odborné predmety"], [/odborn\S* vycvik\S*/g, "odborný výcvik"], [/nabozen\S*(?: vychov\S*)?/g, "náboženská výchova"],
+  [/humanitn\S* (?:vyucovac\S* )?predmet\S*/g, "humanitné predmety"], [/prirodovedn\S* (?:vyucovac\S* )?predmet\S*/g, "prírodovedné predmety"], [/spolocenskovedn\S* (?:vyucovac\S* )?predmet\S*/g, "spoločenskovedné predmety"], [/vychovn\S* (?:vyucovac\S* )?predmet\S*/g, "výchovy"],
+  [/diktat\S*/g, "diktáty"], [/pravopisn\S*/g, "pravopisné cvičenia"], [/praktick\S* (?:maturit|skus|cast)\S*/g, "praktická časť"], [/komisional\S*/g, "komisionálne skúšky"],
 ];
-const predmety = (t: string) => POPISY.filter(([r]) => r.test(bez(t))).map(([, p]) => p);
-function popis(riadky: string[], i: number): string | null {
-  // Len skutočný nadpis v troch najbližších riadkoch: krátky, bez stĺpcov tabuľky, nie veta. „Všetky predmety“ či
-  // „diktáty, previerky a kontrolné práce“ znamená, že stupnica nie je len pre jeden z nich.
-  const nad = riadky.slice(0, i).map((l) => l.trim()).filter(Boolean).slice(-3);
-  if (nad.some((l) => /vsetk|vseobecno|previerok|previerk|kontroln\S* prac|pisomn\S* prac/.test(bez(l)))) return null;
-  const najdene = nad.filter((l) => l.length < 80 && !/[.;,]$|\S\s{3,}\S/.test(l)).flatMap(predmety);
-  return najdene.length ? [...new Set(najdene)].slice(0, 4).join(", ") : null;
+const len = (najdene: string[]) => {
+  const p = [...new Set(najdene)];
+  // „Anglický jazyk ako 1. cudzí jazyk“ je angličtina, nie všetky cudzie jazyky.
+  return p.some((x) => / jazyk$/.test(x) && x !== "slovenský jazyk") ? p.filter((x) => x !== "cudzie jazyky") : p;
+};
+const predmety = (t: string) => len(POPISY.filter(([r]) => bez(t).search(r) >= 0).map(([, p]) => p));
+
+// Slová, ktoré sú predmetom len v nadpise („Technika“); vo vete znamenajú hocičo.
+const V_NADPISE: [RegExp, string][] = [[/(?<![a-z])technik[auy]?(?![a-z])/g, "technika"], [/clovek\S* a prirod\S*/g, "človek a príroda"], [/clovek\S* a spolocnos\S*/g, "človek a spoločnosť"], [/clovek\S* a (?:svet\S* prac\S*)/g, "človek a svet práce"],
+  [/svet\S* prace/g, "svet práce"], [/pracovn\S* vyucovan\S*/g, "pracovné vyučovanie"], [/psychologi\S*/g, "psychológia"], [/odborn\S* prax\S*/g, "odborná prax"], [/umeni\S* a kultur\S*/g, "umenie a kultúra"]];
+const SKRATKY: Record<string, string> = { SJL: "slovenský jazyk", ANJ: "anglický jazyk", AJ: "anglický jazyk", NEJ: "nemecký jazyk", NJ: "nemecký jazyk", RUJ: "ruský jazyk", MAT: "matematika", INF: "informatika", FYZ: "fyzika", CHE: "chémia", BIO: "biológia",
+  DEJ: "dejepis", GEO: "geografia", OBN: "občianska náuka", VLA: "vlastiveda", PRV: "prvouka", PVO: "prírodoveda", PDA: "prírodoveda", THD: "technika", TSV: "telesná a športová výchova", HUV: "hudobná výchova", VYV: "výtvarná výchova", ETV: "etická výchova", NBV: "náboženská výchova" };
+const VYPLN = /^(?:predmet\S*|vyucovac\S*|hodnot\S*|klasifik\S*|kriteri\S*|system\S*|sposob\S*|konkretizaci\S*|ziak\S*|ziac\S*|stupn\S*|stupen|rocnik\S*|roc|cykl\S*|isced|literatur\S*|seminar\S*|podmienk\S*|specifik\S*|zasad\S*|pravidl\S*|pisomn\S*|kontroln\S*|prac[aeiu]?|ako|prv\S*|druh\S*|[a-z]|vo|zo|so|pre|na|aj|zs|ss|gym\S*|[ivx]+|\d+)$/;
+const PREDMETOVE = new Set([...POPISY.map(([, p]) => p), ...V_NADPISE.map(([, p]) => p)].filter((p) => !/diktáty|pravopisné|praktická|komisionálne/.test(p)));
+
+/** Predmety z riadka, ktorý je celý len nadpisom predmetu („3.2 Hodnotenie v predmete fyzika“); veta ani odrážka nie je. */
+function nadpisPredmetu(riadok: string): string[] {
+  const l = riadok.trim();
+  if (!l || l.length > 100 || /^[•·●○▪➢✓*–-]|^[^\p{L}\d(]|[;,]$|\S\s{3,}\S|\.{3}/u.test(l)) return [];
+  let t = bez(l);
+  const p: string[] = [];
+  for (const [r, nazov] of [...POPISY, ...V_NADPISE]) t = t.replace(r, () => (PREDMETOVE.has(nazov) && p.push(nazov), " "));
+  const zvysok = t.split(/[^a-z\d]+/).filter(Boolean);
+  const velke = new Set(l.split(/[^\p{L}]+/u));
+  for (const w of zvysok) {
+    const s = SKRATKY[w.toUpperCase()];
+    if (s && velke.has(w.toUpperCase())) p.push(s);
+    else if (!VYPLN.test(w)) return [];
+  }
+  return len(p);
 }
+
+const VSETKY = /(?:vo |v ramci |pre |na )(?:vsetk\S*|kazd\S*)(?: \S+){0,2} predmet|(?:v|pre) kazd\S*(?: \S+)? predmet/;
+const JEDNOTNA = /jednotn\S*(?: \S+){0,2} (?:stupnic|hodnotiac|klasifikac)/;
+const VYNIMKA = /s vynimkou|okrem|ak (?:nie|v|to)|inak/;
+/** Predmet, nie druh prác, stupeň ani ročník. */
+export const jePredmet = (p: string) => PREDMETOVE.has(p);
+/** Zoznam skratiek v riadku nad stupnicou („Stupnica hodnotenia: SJL, DEJ, OBN“); jediná skratka môže byť čokoľvek. */
+function zoSkratiek(l: string): string[] {
+  const p = l.split(/[^\p{L}]+/u).flatMap((w) => SKRATKY[w] ?? []);
+  return p.length > 1 ? p : [];
+}
+/** Najviac toľko neprázdnych riadkov môže byť medzi nadpisom predmetu a jeho stupnicou. */
+const NAJDALEJ = 45;
+/** Číslo kapitoly („3.2“, „B.1.4“) po častiach; prázdne, keď riadok číslovaný nie je. */
+const cislovanie = (l: string) => l.trim().match(/^((?:[A-Z]\.)?\d{1,2}(?:\.\d{1,2})*)\.?\s+\p{Lu}/u)?.[1]!.split(".") ?? [];
+/** Začala medzi nadpisom predmetu a stupnicou iná kapitola? „1. Písomné práce“ pod nadpisom je len zoznam. */
+const inaKapitola = (predmet: string[], medzi: string[]) => medzi.length < 2
+  ? predmet.length === 1 && Number(medzi[0]) === Number(predmet[0]) + 1
+  : !predmet.length || medzi.length <= predmet.length;
+
+/** Predmet z nadpisu kapitoly, v ktorej stupnica je. Keď po ňom začala iná kapitola, na stupnicu sa už nevzťahuje. */
+function zKapitoly(riadky: string[], i: number): string[] | null {
+  const kapitoly: string[][] = [];
+  for (let j = i - 1, n = 0; j >= 0 && n < NAJDALEJ; j--) {
+    const l = riadky[j]!.trim();
+    if (!l) continue;
+    n++;
+    const p = nadpisPredmetu(l);
+    if (p.length) {
+      const susedia = [riadky.slice(0, j).findLast((x) => x.trim()), riadky.slice(j + 1, i).find((x) => x.trim())];
+      // Viac predmetov pod sebou je zoznam alebo obsah, nie nadpis.
+      if (susedia.some((x) => x && nadpisPredmetu(x).length)) return null;
+      return kapitoly.some((k) => inaKapitola(cislovanie(l), k)) ? null : p;
+    }
+    const t = bez(l), c = cislovanie(l);
+    if (/^(?:clanok|cl\.|priloha|§|cast )|^(?:[ivx]+\.|\d+\.?)? ?(?:vseobecn|zaverecn|spolocn)\S* (?:ustanoven|hodnoten|zasad|klasifik|kriteri)|vsetk\S*(?: \S+){0,2} predmet|vychovn\S* opatren|hodnoten\S*(?: a klasifik\S*)? spravan/.test(t)) return null;
+    if (c.length && l.length < 90) kapitoly.push(c);
+  }
+  return null;
+}
+
+/** Na čo je stupnica: „vsetky“, keď to dokument výslovne píše, predmety z nadpisu, alebo null, keď to nepovie. */
+function popis(riadky: string[], i: number): string[] | "vsetky" | null {
+  // Najprv nadpis v troch najbližších riadkoch: krátky, bez stĺpcov tabuľky, nie veta. „Diktáty, previerky a kontrolné
+  // práce“ znamená, že stupnica nie je len pre jeden druh prác; predmet vtedy môže povedať už len nadpis kapitoly.
+  const nad = riadky.slice(0, i).map((l) => l.trim()).filter(Boolean).slice(-3);
+  const spolu = bez(nad.join(" ").replace(/\s+/g, " "));
+  const vsetky = spolu.match(VSETKY);
+  if (vsetky) return VYNIMKA.test(spolu.slice(vsetky.index)) ? ["všetky predmety okrem výnimiek"] : "vsetky";
+  if (/ostatn\S*(?: \S+)? predmet/.test(spolu)) return ["ostatné predmety"];
+  if (/vsetk|vseobecno/.test(spolu)) return null;
+  if (!/previerok|previerk|kontroln\S* prac|pisomn\S* prac/.test(spolu)) {
+    const najdene = len(nad.filter((l) => l.length < 80 && !/[.;,]$|\S\s{3,}\S/.test(l)).flatMap((l) => [...predmety(l), ...zoSkratiek(l)]));
+    if (najdene.length) return najdene;
+  }
+  return zKapitoly(riadky, i) ?? (JEDNOTNA.test(spolu) ? "vsetky" : null);
+}
+
 /** Na čo je celý dokument podľa názvu odkazu („ruský jazyk“, „Kritériá hodnotenia ANJ“, „2. stupeň“). */
 export function pouzitieDokumentu(nazov: string): string[] {
   const t = nazov.replace(/[_+-]/g, " "), n = bez(t);
-  const skratky: [RegExp, string][] = [[/\bMAT\b/, "matematika"], [/\bSJL\b/, "slovenský jazyk"], [/\b(?:ANJ|CUJ|NEJ|CJ|PKCJ)\b/, "cudzie jazyky"], [/\bINF\b/, "informatika"]];
+  const skratky: [RegExp, string][] = [[/\bMAT\b/, "matematika"], [/\bSJL\b/, "slovenský jazyk"], [/\bANJ\b/, "anglický jazyk"], [/\bNEJ\b/, "nemecký jazyk"], [/\b(?:CUJ|CJ|PKCJ)\b/, "cudzie jazyky"], [/\bINF\b/, "informatika"]];
   // „1. a 2. stupeň“ je celá škola, nie jeden stupeň.
   const stupen = n.match(/(?<![a-z\d])(?<!\d\.? ?(?:a|,|–) ?)(ii|i|[12])(?:\. ?| )stup[ne]/)?.[1], cyklus = n.match(/(?<![a-z\d.])(?<!\d\.? ?(?:a|,|–) ?)(iii|ii|i|[123])(?:\. ?| )cykl/)?.[1];
   const roc = n.match(/(?<![\d.])([1-9])\.? ?(?:(-|–| |az?) ?([1-9])\.? ?)?(?:r\.|roc)/);
-  return [...new Set([...predmety(t), ...skratky.filter(([r]) => r.test(t)).map(([, p]) => p), ...(/rusk\S* jazy|spanielsk\S* jazy|francuzsk\S* jazy/.test(n) ? ["cudzie jazyky"] : []),
+  return [...new Set([...predmety(t), ...skratky.filter(([r]) => r.test(t)).map(([, p]) => p),
     ...(stupen ? [`${{ i: 1, ii: 2 }[stupen] ?? stupen}. stupeň`] : []), ...(/jazyk a komunikacia/.test(n) && !predmety(t).length ? ["jazyk a komunikácia"] : []), ...(roc ? [roc[3] ? `${roc[1]}. ${roc[2] === "a" ? "a" : "–"} ${roc[3]}. ročník` : `${roc[1]}. ročník`] : []), ...(cyklus ? [`${{ i: 1, ii: 2, iii: 3 }[cyklus] ?? cyklus}. cyklus`] : [])])];
+}
+
+/** Stupnica z dokumentu, ktorý je podľa názvu len pre predmet, stupeň či ročník („Hodnotenie 1. cyklus“). */
+export function sDokumentom(s: Stupnica, pre: string[]): Stupnica {
+  if (!pre.length) return s;
+  if (pre.some(jePredmet)) { const { vsetky: _v, ajInde: _i, ...x } = s; return { ...x, pre: x.pre?.some(jePredmet) ? x.pre : pre }; }
+  return { ...s, pre: [...new Set([...pre, ...(s.pre ?? [])])] };
 }
 
 const kluc = (s: Stupnica) => `${s.jednotka}|${s.max}|${s.riadky.map((r) => `${r.od}-${r.do}`).join(",")}`;
@@ -205,7 +296,7 @@ const kluc = (s: Stupnica) => `${s.jednotka}|${s.max}|${s.riadky.map((r) => `${r
 /** Rôzne stupnice dokumentu, najčastejšia prvá; „pre“ hovorí, pri akých predmetoch ich dokument uvádza. */
 export function stupniceZTextu(text: string): Stupnica[] {
   const riadky = text.split(/\r?\n/);
-  const podla = new Map<string, { s: Stupnica; popisy: (string | null)[] }>();
+  const podla = new Map<string, { s: Stupnica; popisy: ReturnType<typeof popis>[] }>();
   for (const { stupnica, riadok } of najdi(text)) {
     // Bodovanie maturitnej, záverečnej či prijímacej skúšky nehovorí nič o známkach počas roka.
     if (stupnica.jednotka === "body" && /maturit|zaverecn\S* skus|prijimac/.test(bez(riadky.slice(Math.max(0, riadok - 40), riadok).join(" ").replace(/\s+/g, " ").slice(-700)))) continue;
@@ -214,8 +305,9 @@ export function stupniceZTextu(text: string): Stupnica[] {
     podla.get(k)!.popisy.push(popis(riadky, riadok));
   }
   return [...podla.values()].sort((a, b) => b.popisy.length - a.popisy.length).map(({ s, popisy }) => {
-    const pre = popisy.some((p) => !p) ? [] : [...new Set(popisy.flatMap((p) => p!.split(", ")))];
-    return pre.length ? { ...s, pre: pre.slice(0, 8) } : s;
+    if (popisy.includes("vsetky")) return { ...s, vsetky: true as const };
+    const pre = len(popisy.flatMap((p) => (Array.isArray(p) ? p : [])));
+    return pre.length ? { ...s, pre, ...(popisy.includes(null) ? { ajInde: true as const } : {}) } : s;
   });
 }
 

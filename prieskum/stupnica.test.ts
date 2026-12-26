@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { bezMenu, pouzitieDokumentu, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
+import { bezMenu, pouzitieDokumentu, sDokumentom, rokDokumentu, rokNazvu, slovneZTextu, stupniceZTextu } from "./stupnica";
 import { textStranky } from "./znamkovanie";
 
 const hranice = (t: string) => stupniceZTextu(t).map((s) => `${s.jednotka} ${s.riadky.map((r) => `${r.od}-${r.do}`).join(" ")}${s.pre ? ` (${s.pre})` : ""}`);
@@ -85,7 +85,7 @@ test("popis predmetu len z nadpisu, nie z vety ani z tabuľky", () => {
   expect(hranice(`Ročník sa ukončí účasťou na praktickom vyučovaní.${st}`)).toEqual(BEZNA);
   expect(hranice(`HODNOTIACA STUPNICA DIKTÁTOV, PREVIEROK A KONTROLNÝCH PRÁC${st}`)).toEqual(BEZNA);
   expect(hranice(`Matematika a práca    MAT, INF, STEM    SEN${st}`)).toEqual(BEZNA);
-  expect(pouzitieDokumentu("Kritériá hodnotenia ANJ")).toEqual(["cudzie jazyky"]);
+  expect(pouzitieDokumentu("Kritériá hodnotenia ANJ")).toEqual(["anglický jazyk"]);
   expect(pouzitieDokumentu("Hodnotenie jednotlivých predmetov 1.stupeň")).toEqual(["1. stupeň"]);
   expect(pouzitieDokumentu("Hodnotenie sk. rok 25-26 - I. cyklus.docx")).toEqual(["1. cyklus"]);
   expect(pouzitieDokumentu("Klasifikačný poriadok 2026/2027.pdf")).toEqual([]);
@@ -128,4 +128,27 @@ test("bodovanie maturitnej skúšky nie je stupnica školy, percentá za ňou á
   expect(stupniceZTextu(body)).toHaveLength(1);
   expect(stupniceZTextu(`Maturitná komisia hodnotí praktickú časť.\n${body}`)).toEqual([]);
   expect(hranice(`Maturitná komisia hodnotí praktickú časť.\nTesty:\n1   100 – 90 %\n2   89 – 75 %\n3   74 – 50 %\n4   49 – 30 %\n5   29 – 0 %\n`)).toEqual(BEZNA);
+});
+
+test("na čo je stupnica: predmet z nadpisu kapitoly, všetky predmety len keď to dokument píše", () => {
+  const st = "\n1 90-100 %\n2 75-89 %\n3 50-74 %\n4 30-49 %\n5 0-29 %\n";
+  const co = (t: string) => { const s = stupniceZTextu(t + st)[0]!; return s.vsetky ? "vsetky" : s.pre ?? null; };
+  const veta = "Žiaci sú hodnotení ústne aj písomne, každá práca má vopred určený počet bodov.\n";
+  expect(co(`3.2 Hodnotenie v predmete fyzika\n${veta.repeat(6)}1. Písomné práce\nStupnica:`)).toEqual(["fyzika"]);
+  expect(co(`Dejepis, geografia, občianska náuka\n${veta.repeat(4)}Kontrolné práce:`)).toEqual(["dejepis", "geografia", "občianska náuka"]);
+  expect(co("Hodnotiace stupnice humanitných predmetov na druhom stupni:\nStupnica hodnotenia písomných prác:")).toEqual(["humanitné predmety"]);
+  expect(co("Stupnica hodnotenia: SJL, SSJ, DEJ, OBN")).toEqual(["slovenský jazyk", "dejepis", "občianska náuka"]);
+  expect(co("NEMECKÝ JAZYK AKO 2. CUDZÍ JAZYK")).toEqual(["nemecký jazyk"]);
+  // Po predmete začala iná kapitola, je to zoznam predmetov alebo veta: predmet nepoznáme.
+  expect(co(`3.2 Fyzika\n${veta}3.3 Písomné práce\n${veta}`)).toBeNull();
+  expect(co(`Náboženská výchova\n${veta}B.1.5 Percentuálna klasifikačná stupnica\n${veta}`)).toBeNull();
+  expect(co(`Matematika\nFyzika\nChémia\n${veta.repeat(4)}`)).toBeNull();
+  expect(co(`${veta}Záujem žiaka o predmet matematika sa prejavuje aj doma.\n${veta.repeat(4)}`)).toBeNull();
+  expect(co("Škola uplatňuje jednotnú stupnicu pri všetkých písomných\nprácach v každom vzdelávacom predmete:")).toBe("vsetky");
+  expect(co("Stupnica pre všetky predmety s výnimkou predmetov v bilingválnej sekcii:")).toEqual(["všetky predmety okrem výnimiek"]);
+  // Tá istá stupnica pri predmete aj bez neho: predmety nemusia byť úplné.
+  expect(stupniceZTextu(`Matematika${st}${"Iný text o škole.\n".repeat(50)}${st}`)[0]).toMatchObject({ pre: ["matematika"], ajInde: true });
+  const s = stupniceZTextu(`Pre všetky predmety:${st}`)[0]!;
+  expect(sDokumentom(s, ["1. cyklus"])).toMatchObject({ pre: ["1. cyklus"], vsetky: true });
+  expect(sDokumentom(s, ["matematika"]).vsetky).toBeUndefined();
 });
