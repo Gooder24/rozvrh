@@ -24,6 +24,12 @@ programmes and courses of Slovak and Czech universities. Free website, REST API 
 Známkovanie (`prieskum/znamkovanie.ts`) je z klasifikačných poriadkov, ktoré školy zverejnili. Stupnica sa ukáže, len keď sa
 dá prečítať celá; dokument, z ktorého nevyplýva, že platí tento školský rok, je označený ako neoverený.
 
+Na čo je ktorá stupnica (predmety, stupeň), zistil agent prečítaním každého miesta v dokumente, výsledok je v
+`data/znamkovanie-precitane.json` a platí, len kým má škola ten istý dokument. Po zbere nových dokumentov treba prečítať nové:
+`bun prieskum/precitane.ts balik` pripraví výňatky do `data/tmp/citanie`, agent ku každému miestu `@riadok` zapíše do
+`vysledok-1.txt` riadok `id@riadok|predmety alebo VSETKY|časť školy|druh prác|svvp, skuska, nie alebo vynimky` a
+`bun prieskum/precitane.ts spoj` to zapíše. Čo z textu nevyplýva, ostáva prázdne. Dovtedy priraďuje predmety program a web to povie.
+
 Vysoké školy (beta): zoznam všetkých škôl SR a ČR a ich akreditovaných programov je zo štátnych registrov (`bun prieskum/vs-registre.ts`),
 predmety zbiera `bun prieskum/vs-zber.ts` z verejných systémov škôl (AIS2, IS/STAG, SIS a katalógy; raz ročne na jeseň, pár hodín).
 Školy, ktoré automatické čítanie zakazujú, majú len zoznam programov; dôvod je na stránke školy (`web/vs.ts`). Podrobnejšie sú Strojnícka

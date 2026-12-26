@@ -23,6 +23,6 @@ test("pri stupnici stojí, na čo je, aj keď to dokument nehovorí", () => {
   const s = zn([90, 75, 50, 30, 0]).znamkovanie!.stupnice[0]!;
   expect(naCo(s)).toBe("Dokument nepíše, pre ktoré predmety");
   expect(naCo({ ...s, vsetky: true })).toBe("Pre: všetky predmety");
-  expect(naCo({ ...s, pre: ["1. cyklus", "matematika", "prvouka"] })).toBe("Pre: 1. cyklus – matematika, prvouka");
+  expect(naCo({ ...s, cast: "1. cyklus", pre: ["matematika", "prvouka"] })).toBe("Pre: 1. cyklus – matematika, prvouka");
   expect(naCo({ ...s, pre: ["fyzika"], ajInde: true })).toBe("Pre: fyzika. Dokument ju má aj bez predmetu.");
 });

@@ -36,6 +36,9 @@ function rozsahy(povodny: string): Rozsah[] {
 /** Známka zo zvyšku riadka bez rozsahu: slovo (výborný) alebo samostatná číslica 1–5; nejasný riadok = null. */
 function znamka(zvysok: string): number | null {
   const t = bez(zvysok);
+  // „chválitebný (2) – dobrá úroveň“: platí slovo, pri ktorom stojí jeho číslo, ďalšie slová ho len vysvetľujú.
+  for (const m of t.matchAll(/(?<![a-z])(vyborn|chvalitebn|dobr|dostatocn|nedostatocn)[a-z]{1,3}\s*\(\s*([1-5])\s*\)|(?<![\d.,%])([1-5])\s*(?:\(|[-–])\s*(vyborn|chvalitebn|dobr|dostatocn|nedostatocn)[a-z]{1,3}(?![a-z])/g))
+    if (SLOVA.find(([r]) => r.test(`${m[1] ?? m[4]}y`))?.[1] === Number(m[2] ?? m[3])) return Number(m[2] ?? m[3]);
   const slova = [...new Set(SLOVA.filter(([r]) => r.test(t)).map(([, n]) => n))];
   const cisla = [...new Set([...t.matchAll(/(?<![\d.,%/-])([1-5])(?![\d%/]|[.,]\d)/g)].map((m) => Number(m[1])))];
   if (slova.length > 1) return null;
@@ -128,10 +131,35 @@ function zaSebou(povodny: string): { stupnica: Stupnica; riadok: number }[] {
   return out;
 }
 
+/** e) Len spodné hranice pod sebou: „od 90 % – výborný“ … „menej ako 25 % – nedostatočný“. */
+function odHranice(povodne: string[]): { stupnica: Stupnica; riadok: number }[] {
+  const out: { stupnica: Stupnica; riadok: number }[] = [];
+  const h = povodne.map((l) => {
+    const t = bez(l).replace(/(?<=%\s*)do menej (?:ako|nez) \d{1,2}\s*%/, " ").replace(/(\d{1,2})\s*%\s*a viac/, "od $1 %");
+    const m = t.match(/(?:(?<![a-z])(?:od|do|nad|viac ako|aspon|min\S*)|>=?|≥)\s*(\d{1,2}(?:[.,]\d)?)\s*%/);
+    const pod = t.match(/(?:menej ako|menej nez|pod|<)\s*(\d{1,2}(?:[.,]\d)?)\s*%|(\d{1,2}(?:[.,]\d)?)\s*%\s*a menej/);
+    const x = pod ?? m;
+    if (!x || (t.match(/%/g) ?? []).length !== 1) return null;
+    const z = znamka(t.replace(x[0], " ; "));
+    return z ? { z, od: cislo((x[1] ?? x[2])!), pod: !!pod } : null;
+  });
+  for (let i = 0; i + 5 <= h.length; i++) {
+    const p = h.slice(i, i + 5);
+    if (!p.every((x, n) => x && x.z === n + 1 && x.pod === (n === 4))) continue;
+    const od = p.map((x) => x!.od);
+    // Piata známka sa musí začínať tesne pod štvrtou, inak čísla znamenajú niečo iné.
+    if (od[0]! < 80 || od.slice(1, 4).some((x, n) => x >= od[n]!) || od[3]! - od[4]! > 1 || od[4]! > od[3]!) continue;
+    const presne = od[4] === od[3];
+    out.push({ riadok: i, stupnica: { jednotka: "%", max: 100, riadky: p.map((_, n) => n === 4 ? { znamka: 5, od: 0, do: od[4]!, ...(presne ? { menejAko: true as const } : {}) }
+      : { znamka: n + 1, od: od[n]!, do: n ? od[n - 1]! : 100, ...(n ? { menejAko: true as const } : {}) }) } });
+  }
+  return out;
+}
+
 /** Všetky platné stupnice v texte, v poradí výskytu, s číslom riadka, kde začínajú (na popis z nadpisu). */
-function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
+export function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
   // Bodkované vodiace čiary („100% - 90% .....1“) sú len medzera.
-  text = text.replace(/\.{2,}|…/g, (x) => " ".repeat(x.length));
+  text = text.replace(/\.{2,}|…/g, (x) => " ".repeat(x.length)).replace(/[‐‑‒―]/g, "–");
   const riadky = text.split(/\r?\n/);
   const out: { stupnica: Stupnica; riadok: number }[] = [];
   // a) Známka na riadok („90 – 100 %   výborný (1)“).
@@ -168,7 +196,7 @@ function najdi(text: string): { stupnica: Stupnica; riadok: number }[] {
       if (s) { out.push({ stupnica: s, riadok: Math.min(i, k) }); return; }
     }
   });
-  out.push(...vStlpcoch(riadky), ...zaSebou(text));
+  out.push(...vStlpcoch(riadky), ...zaSebou(text), ...odHranice(riadky));
   return out.sort((a, b) => a.riadok - b.riadok);
 }
 

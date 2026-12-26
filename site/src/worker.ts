@@ -131,7 +131,7 @@ function mcpServer(env: Env) {
   });
   server.registerTool("znamkovanie", {
     title: "Známkovanie školy (grading scale)",
-    description: "Grading scale of one school: percent needed for each mark, 1 best to 5 worst. Ako škola známkuje podľa svojho zverejneného poriadku: stupnica (percentá alebo body na známku), slovné hodnotenie, školský rok dokumentu a odkaz. aktualne=false znamená, že z dokumentu nevyplýva platnosť v tomto školskom roku; null, že sme poriadok nenašli. Stupnica platí pre predmety alebo ročníky v poli pre, pre všetky predmety len pri vsetky=true; bez oboch dokument predmet neuvádza, povedz to. Pole odhad nie je údaj školy: je to najčastejšia stupnica medzi školami rovnakého stupňa a tak ho treba aj povedať.",
+    description: "Grading scale of one school: percent needed for each mark, 1 best to 5 worst. Ako škola známkuje podľa svojho zverejneného poriadku: stupnica (percentá alebo body na známku), slovné hodnotenie, školský rok dokumentu a odkaz. aktualne=false znamená, že z dokumentu nevyplýva platnosť v tomto školskom roku; null, že sme poriadok nenašli. Stupnica platí pre predmety v poli pre a časť školy v poli cast, pre všetky predmety len pri vsetky=true; bez nich dokument predmet neuvádza, povedz to. Pole odhad nie je údaj školy: je to najčastejšia stupnica medzi školami rovnakého stupňa a tak ho treba aj povedať.",
     inputSchema: z.object({ skola: idSchema }), annotations: { readOnlyHint: true },
   }, async ({ skola }) => {
     const s = await najdi(env, skola, false);

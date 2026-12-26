@@ -9,7 +9,7 @@ import { celaObec } from "./obce";
 import { cisty, meno, nazovTriedy, SPECIALNE, zlozene, type Kontext } from "./sukromie";
 import { skolskyRok } from "../prieskum/sonda";
 import type { Zaznam } from "../prieskum/znamkovanie";
-import { doplnOdhady, znamkovanieSkoly } from "./znamkovanie";
+import { doplnOdhady, type Precitane, znamkovanieSkoly } from "./znamkovanie";
 import type { Blok, Hodina, Skola, Volno, SkolaKratko, Stav, Trieda } from "./typy";
 export type * from "./typy";
 
@@ -167,6 +167,7 @@ export async function nacitajSkolyAKontext(): Promise<{ skoly: Skola[]; kontext:
   // Školy, ktoré si neželajú byť v prehľade: data/vyradene.json { eduid: dôvod }.
   const vyradene = (await Bun.file("data/vyradene.json").json().catch(() => ({}))) as Record<string, string>;
   const znamkovanie = (await Bun.file("data/znamkovanie.json").json().catch(() => ({}))) as Record<string, Zaznam>;
+  const precitane = (await Bun.file("data/znamkovanie-precitane.json").json().catch(() => ({}))) as Record<string, Precitane>;
   const skoly: Skola[] = [];
   const ucitelia = new Map<string, Set<string>>();
   const pouziteSlugy = new Set<string>();
@@ -211,7 +212,7 @@ export async function nacitajSkolyAKontext(): Promise<{ skoly: Skola[]; kontext:
           nazov: v.rozvrh.nazov, od: v.rozvrh.od, dni, triedy: v.rozvrh.triedy, ucebne: v.rozvrh.ucebne,
           lekcie: v.rozvrh.lekcie, karty: v.rozvrh.karty, dvojhodiny: v.rozvrh.dvojhodiny,
         } : null,
-        triedy, znamkovanie: znamkovanieSkoly(znamkovanie[r.eduid], skolskyRok(), bezpecnaUrl), ...(v.volno ? { volno: v.volno } : {}), skontrolovane: v.skontrolovane,
+        triedy, znamkovanie: znamkovanieSkoly(znamkovanie[r.eduid], skolskyRok(), bezpecnaUrl, precitane[r.eduid]), ...(v.volno ? { volno: v.volno } : {}), skontrolovane: v.skontrolovane,
       });
       ucitelia.set(r.eduid, uc);
     }

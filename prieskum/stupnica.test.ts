@@ -152,3 +152,14 @@ test("na čo je stupnica: predmet z nadpisu kapitoly, všetky predmety len keď 
   expect(sDokumentom(s, ["1. cyklus"])).toMatchObject({ pre: ["1. cyklus"], vsetky: true });
   expect(sDokumentom(s, ["matematika"]).vsetky).toBeUndefined();
 });
+
+test("známka s vysvetlením, iná pomlčka a stupnica len zo spodných hraníc", () => {
+  expect(hranice("100 % – 90 % stupeň výborný (1) – veľmi dobrá úroveň\n89 % – 75 % stupeň chválitebný (2) – dobrá úroveň\n74 % – 50 % stupeň dobrý (3) – priemerná úroveň\n49 % – 30 % stupeň dostatočný (4) – málo vyhovujúca úroveň\n29 % - 0 % stupeň nedostatočný (5) – nevyhovujúca úroveň")).toEqual(BEZNA);
+  expect(hranice("1 (výborný) 100% – 90%\n2 (chválitebný) 89% ‐ 75%\n3 (dobrý) 74% ‐ 50%\n4 (dostatočný) 49% ‐ 30%\n5 (nedostatočný) 29% ‐ 0%")).toEqual(BEZNA);
+  const od = stupniceZTextu("od 90% - výborný\nod 70% - chválitebný\nod 45% - dobrý\nod 25% - dostatočný\nmenej ako 25% - nedostatočný");
+  expect(od[0]?.riadky.map((r) => r.od)).toEqual([90, 70, 45, 25, 0]);
+  expect(od[0]?.riadky[1]).toEqual({ znamka: 2, od: 70, do: 90, menejAko: true });
+  expect(stupniceZTextu("1 – výborný 90 % a viac\n2 – chválitebný od 75 % do menej ako 90 %\n3 – dobrý od 50 % do menej ako 75 %\n4 – dostatočný od 35 % do menej ako 50 %\n5 – nedostatočný menej ako 35 %")[0]?.riadky.map((r) => r.od)).toEqual([90, 75, 50, 35, 0]);
+  expect(hranice("100 % - 90 %  1 - výborný  veľmi dobrá úroveň\n89 % - 75 %  2 - chválitebný  dobrá úroveň\n74 % - 50 %  3 - dobrý  priemerná úroveň\n49 % - 30 %  4 - dostatočný  málo vyhovujúca úroveň\n29 % - 0 %  5 - nedostatočný  nevyhovujúca úroveň")).toEqual(BEZNA);
+  expect(stupniceZTextu("od 90% - výborný\nod 70% - chválitebný\nod 45% - dobrý\nod 25% - dostatočný\nmenej ako 10% - nedostatočný")).toEqual([]);
+});

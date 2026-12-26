@@ -330,7 +330,7 @@ Ako zdroj uveď odkaz z poľa \`stranka\`.
 ## Čo údaje znamenajú
 
 - \`null\` znamená, že údaj nepoznáme, nie že neexistuje. Pole \`poznamka\` povie prečo.
-- Stupnica známok platí pre predmety v poli \`pre\`, pre všetky len pri \`vsetky: true\`. Bez oboch dokument predmet neuvádza. Povedz to. (A scale applies to the subjects in \`pre\`; without \`pre\` or \`vsetky\` the document does not say.)
+- Stupnica známok platí pre predmety v poli \`pre\`, pre všetky len pri \`vsetky: true\`; pole \`cast\` je časť školy (stupeň, ročník). Bez nich dokument predmet neuvádza. Povedz to. (A scale applies to the subjects in \`pre\` and the part of school in \`cast\`; without \`pre\`, \`cast\` or \`vsetky\` the document does not say.)
 - Pole \`odhad\` pri známkovaní nie je údaj školy, len najčastejšia stupnica podobných škôl. Povedz to. (\`odhad\` is an estimate, not the school's own data.)
 - \`aktualne: false\` je starší poriadok, pri ktorom nevieme, či ešte platí.
 - Známky na ZŠ a SŠ: 1 je najlepšia, 5 najhoršia. Časy sú miestne (Europe/Bratislava).
