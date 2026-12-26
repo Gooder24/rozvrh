@@ -9,15 +9,15 @@ import { vObci } from "./obce";
 import { predmetySkoly, slovnik } from "./predmety";
 import { openapi } from "./openapi";
 import { meno } from "./sukromie";
-import { nacitajProgramy } from "./vs";
-import { textyHladania } from "../site/src/texty";
+import { dovodVs, kratkoVs, nacitajProgramy, riadkySkoly } from "./vs";
+import { slovaSkoly } from "./vs-skratky";
+import type { VsSkola } from "./typy";
+import { bezDiakritiky, dielVs, HLAVICKY_STRANKY, textyHladania } from "../site/src/texty";
 
 const render: Render = ui;
 const VON = "site/public";
 const vytvorene = new Date().toISOString();
 const INDEXNOW_KLUC = "3f6c1e0b9a7d4c2e8b5a1f0d6e9c7b24";
-/** Dlaždice mapy: OpenFreeMap (zadarmo, bez kľúča, údaje OpenStreetMap). */
-const DLAZDICE = "https://tiles.openfreemap.org";
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const jsonLd = (o: unknown) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
@@ -127,8 +127,8 @@ const zmenene: string[] = [];
 const vzhlad = new Bun.CryptoHasher("sha256");
 for (const f of [...new Bun.Glob("web/ui/**/*").scanSync()].sort()) vzhlad.update(await Bun.file(f).arrayBuffer());
 const verziaVzhladu = vzhlad.digest("hex");
-async function stranka<T>(cesta: string, f: (d: T) => string, data: T) {
-  await zapis(cesta, f(data));
+async function stranka<T>(cesta: string, f: (d: T) => string, data: T, uloz: (cesta: string, html: string) => unknown = zapis) {
+  await uloz(cesta, f(data));
   sitemap.push(cesta);
   const hash = new Bun.CryptoHasher("sha256").update(verziaVzhladu + JSON.stringify(data, (k, v) => k === "vytvorene" ? undefined : v)).digest("hex");
   if (zmeny[cesta]?.hash !== hash) { zmeny[cesta] = { hash, datum: vytvorene.slice(0, 10) }; zmenene.push(cesta); }
@@ -198,23 +198,54 @@ await stranka("/", render.domov, {
 });
 await stranka("/api/", render.api, { hlava: hlava("API a MCP: rozvrhy a zvonenie slovenských škôl", "Otvorené API bez kľúča a MCP server so zvonením a rozvrhmi tried základných a stredných škôl na Slovensku.", "/api/") });
 await stranka("/o-projekte/", render.oProjekte, { hlava: hlava("O projekte: odkiaľ sú údaje o rozvrhoch škôl", "Ako zbierame zvonenie a rozvrhy škôl, ako často sa obnovujú a ako školu z prehľadu vyradiť.", "/o-projekte/"), vytvorene, celkom });
-// Vysoké školy (beta): študijné programy z data/vs/*.json, plánovač rozvrhu je v klientovi.
+// Vysoké školy (beta): všetky školy SR a ČR zo štátnych registrov (data/vs/skoly.json) a programy, ktorých predmety poznáme.
+// Celé predmety programov (/data/vs/d/) aj hotové stránky programov (/data/vs/s/) sú po dieloch, aby počet súborov ostal pod
+// limitom Cloudflare; stránku z dielu podáva Worker. Stránka má zoznam predmetov v HTML a podrobnosti si vypýta z API.
 const programy = await nacitajProgramy();
-await mkdir(`${VON}/data/vs`, { recursive: true });
-// Malý index programov pre API, MCP a zoznam (bez predmetov).
-await zapis("/data/vs/programy.json", JSON.stringify(programy.map(({ predmety, ...p }) => ({ ...p, pocetPredmetov: predmety.length, cesta: `/vysoke-skoly/${p.id}/` }))));
-const omrVs = [{ nazov: "Slovensko", cesta: "/" }, { nazov: "Vysoké školy (beta)", cesta: "/vysoke-skoly/" }];
-for (const p of programy) {
-  await Bun.write(`${VON}/data/vs/${p.id}.json`, JSON.stringify(p));
-  await stranka(`/vysoke-skoly/${p.id}/`, render.vsProgram, {
-    hlava: hlava(`${p.program} (${p.skratkaSkoly}): predmety a skúšobný rozvrh`, `Predmety študijného programu ${p.program}, ${p.fakulta} ${p.skratkaSkoly}: kredity, semestre a týždenný rozsah. Skúšobne si z nich poskladajte rozvrh (beta).`, `/vysoke-skoly/${p.id}/`),
-    omrvinky: omrVs, program: p, dataCesta: `/data/vs/${p.id}.json`,
+const skolyVs = (await Bun.file("data/vs/skoly.json").json()) as VsSkola[];
+{
+  const kratke = programy.map(kratkoVs), diely = new Map<string, string[]>();
+  const doDielu = (priecinok: "d" | "s", id: string, riadok: object) => { const d = `/data/vs/${priecinok}/${dielVs(id)}.ndjson`; if (!diely.has(d)) diely.set(d, []); diely.get(d)!.push(JSON.stringify(riadok)); };
+  await zapis("/data/vs/programy.json", JSON.stringify(kratke));
+  await zapis("/data/vs/skoly.json", JSON.stringify(skolyVs));
+  for (const { id, ...p } of programy) doDielu("d", id, { id, ...p });
+  const cestaVs = (s: VsSkola) => `/vysoke-skoly/skola/${s.id}/`, podlaSkoly = skupiny(kratke, (p) => p.skola);
+  const cudzie = [...podlaSkoly.keys()].filter((k) => !skolyVs.some((s) => s.nazov === k));
+  if (cudzie.length) throw new Error(`programy školy, ktorá nie je v registri: ${cudzie.join("; ")}`);
+  const omrVs = [{ nazov: "Slovensko", cesta: "/" }, { nazov: "Vysoké školy (beta)", cesta: "/vysoke-skoly/" }];
+  const skolaPodlaMena = new Map(skolyVs.map((s) => [s.nazov, s]));
+  await zapis("/data/vs/api-hladanie.txt", kratke.map((p) => `${bezDiakritiky(`${p.skola} ${p.skratkaSkoly} ${slovaSkoly(skolaPodlaMena.get(p.skola)!)} ${p.fakulta} ${p.program} ${p.stupen}`).replace(/\s+/g, " ")}\t${JSON.stringify(p)}`).join("\n"));
+  for (const p of programy) {
+    const s = skolaPodlaMena.get(p.skola)!;
+    await stranka(`/vysoke-skoly/${p.id}/`, render.vsProgram, {
+      hlava: hlava(`${p.program} (${p.skratkaSkoly}): predmety a skúšobný rozvrh`, `Predmety študijného programu ${p.program}, ${p.fakulta} ${p.skratkaSkoly}: ročníky, semestre, kredity a týždenný rozsah. Skúšobne si z nich poskladajte rozvrh (beta).`, `/vysoke-skoly/${p.id}/`),
+      omrvinky: [...omrVs, { nazov: s.nazov, cesta: cestaVs(s) }], program: p, dataCesta: `/api/v1/programs/${p.id}`,
+    }, (_cesta, html) => doDielu("s", p.id, { id: p.id, html }));
+  }
+  for (const [d, z] of diely) await zapis(d, z.join("\n"));
+  // Index hľadania v prehliadači: školy a za každú jej programy [meno, stupeň, id programu s predmetmi alebo 0, fakulta].
+  const fakulty = new Map<string, number>(), fakultaVs = (f: string) => { if (!fakulty.has(f)) fakulty.set(f, fakulty.size); return fakulty.get(f)!; };
+  const zaznamy: [skola: number, nazov: string, stupen: number, id: string | 0, fakulta: number][] = [];
+  const prehlad = [];
+  for (const [n, s] of skolyVs.entries()) {
+    const riadky = riadkySkoly(s, podlaSkoly.get(s.nazov) ?? []), sPredmetmi = riadky.filter((r) => r.programy.length).length;
+    for (const r of riadky) {
+      if (!r.programy.length) zaznamy.push([n, r.nazov, r.stupen, 0, fakultaVs(r.fakulta)]);
+      for (const p of r.programy) zaznamy.push([n, p.program, r.stupen, p.id, fakultaVs(r.fakulta)]);
+    }
+    prehlad.push({ nazov: s.nazov, stat: s.stat, cesta: cestaVs(s), programov: riadky.length, sPredmetmi });
+    await stranka(cestaVs(s), render.vsSkola, {
+      hlava: hlava(`${s.nazov}: študijné programy a predmety`, `${s.nazov}: ${riadky.length} študijných programov zo štátneho registra podľa fakúlt a stupňa${sPredmetmi ? `, pri ${sPredmetmi} aj predmety po semestroch` : ""}.`, cestaVs(s)),
+      omrvinky: omrVs, skola: s, riadky, dovod: riadky.some((r) => r.stupen !== 3 && !r.programy.length) ? dovodVs(s.id, sPredmetmi) : "",
+    });
+  }
+  await zapis("/data/vs/hladanie.json", JSON.stringify({ skoly: skolyVs.map((s) => [s.nazov, s.stat, s.id, slovaSkoly(s)]), fakulty: [...fakulty.keys()], programy: zaznamy }));
+  await stranka("/vysoke-skoly/", render.vysokeSkoly, {
+    hlava: hlava("Vysoké školy na Slovensku a v Česku: programy, predmety a skúšobný rozvrh", `Všetky študijné programy ${skolyVs.length} vysokých škôl na Slovensku a v Česku, pri ${programy.length} aj predmety po semestroch a skúšobný týždeň. Skúšobná verzia.`, "/vysoke-skoly/"),
+    omrvinky: [{ nazov: "Slovensko", cesta: "/" }], skoly: prehlad, programovSPredmetmi: programy.length, hladanie: "/data/vs/hladanie.json",
   });
+  console.log(`vysoké školy: ${skolyVs.length} škôl, ${prehlad.reduce((x, s) => x + s.programov, 0)} programov, s predmetmi ${programy.length}, bez predmetov úplne ${prehlad.filter((s) => !s.sPredmetmi).length} škôl`);
 }
-await stranka("/vysoke-skoly/", render.vysokeSkoly, {
-  hlava: hlava("Vysoké školy (beta): predmety programu a skúšobný rozvrh", "Aké predmety má študijný program vysokej školy v ktorom semestri a ako by mohol vyzerať váš týždeň, keby vás prijali. Skúšobná verzia.", "/vysoke-skoly/"),
-  omrvinky: [{ nazov: "Slovensko", cesta: "/" }], programy: programy.map((p) => ({ ...p, cesta: `/vysoke-skoly/${p.id}/` })),
-});
 await zapis("/404.html", render.chyba404({ hlava: hlava("Stránka sa nenašla", "Táto stránka neexistuje.", "/404") }));
 
 // Vzhľad: statické súbory a klient.
@@ -253,14 +284,14 @@ Mená učiteľov a žiakov základných a stredných škôl tu nie sú. Pri pred
 - Hľadanie školy: ${ADRESA}/api/v1/schools?q=<názov alebo obec>&stupen=SŠ|ZŠ&kraj=<kraj>
 - Zvonenie školy: ${ADRESA}/api/v1/schools/<id>/zvonenie (id z hľadania)
 - Známkovanie školy (stupnica, školský rok poriadku, odkaz): ${ADRESA}/api/v1/schools/<id>/znamkovanie
-- Vysoké školy: programy ${ADRESA}/api/v1/programs?q=<slová>, predmety programu ${ADRESA}/api/v1/programs/<id> (kto učí, ako predmet prebieha, stupnica, zdroj)
+- Vysoké školy: programy ${ADRESA}/api/v1/programs?q=<slová>, predmety programu ${ADRESA}/api/v1/programs/<id> (kto učí, ako predmet prebieha, stupnica, zdroj); všetky akreditované programy SR a ČR vrátane tých bez predmetov: ${ADRESA}/data/vs/skoly.json
 - Triedy a rozvrh triedy: ${ADRESA}/api/v1/schools/<id>/triedy, ${ADRESA}/api/v1/schools/<id>/triedy/<trieda>/rozvrh
 
 ## Stránky
 
 - [Úvod a súhrn po krajoch](${ADRESA}/)
 - Stránka školy: ${ADRESA}/skola/<slug>/ (zvonenie, začiatok a koniec vyučovania, rozvrhy tried); kraj: ${ADRESA}/kraj/<kraj>/
-- [Vysoké školy (beta)](${ADRESA}/vysoke-skoly/): predmety študijného programu a skúšobný týždenný rozvrh
+- [Vysoké školy (beta)](${ADRESA}/vysoke-skoly/): všetky vysoké školy SR a ČR a ich programy, pri mnohých aj predmety a skúšobný týždenný rozvrh
 - [API a MCP](${ADRESA}/api/), [O projekte a zdroje údajov](${ADRESA}/o-projekte/)
 - [Sitemap](${ADRESA}/sitemap.xml)
 `);
@@ -268,13 +299,7 @@ await zapis(`/${INDEXNOW_KLUC}.txt`, INDEXNOW_KLUC);
 await zapis("/openapi.json", JSON.stringify(openapi, null, 1));
 // Hlavičky statických súborov (Cloudflare Workers static assets, súbor _headers).
 await zapis("/_headers", `/*
-  X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' ${DLAZDICE}; worker-src 'self' blob:; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'
-  X-Frame-Options: DENY
-  Strict-Transport-Security: max-age=31536000
-/data/*
+${Object.entries(HLAVICKY_STRANKY).map(([k, v]) => `  ${k}: ${v}\n`).join("")}/data/*
   Access-Control-Allow-Origin: *
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=3600
@@ -288,4 +313,10 @@ await zapis("/_headers", `/*
 // Zmenené stránky čakajú na nasadenie; zmeny.json sa uloží až po úspešnom nasadení (web/nasad.ts).
 await Bun.write("site/indexnow.json", JSON.stringify({ kluc: INDEXNOW_KLUC, cesty: zmenene }));
 await Bun.write("site/zmeny.novy.json", JSON.stringify(zmeny));
+{
+  // Cloudflare (zadarmo) vezme najviac 20 000 súborov na verziu; radšej zlyhá zostavenie ako nasadenie.
+  const suborov = [...new Bun.Glob("**/*").scanSync(VON)].length;
+  if (suborov > 19_500) throw new Error(`web má ${suborov} súborov, limit je 20 000`);
+  console.log(`súborov ${suborov} z 20 000`);
+}
 console.log(`${skoly.length} škôl, ${sitemap.length} stránok v sitemap (zmenených ${zmenene.length}), ${podlaMesta.size} miest`);

@@ -49,13 +49,13 @@ export type Skola = SkolaKratko & {
 
 /** Riadok indexu študijných programov (/data/vs/programy.json). */
 export type VsKratko = { id: string; skola: string; skratkaSkoly: string; fakulta: string; program: string; stupen: string; forma: string;
-  roky: number; akademickyRok?: string; zdroj: string; stiahnute: string; pocetPredmetov: number; cesta: string };
+  roky: number; akademickyRok?: string; jazyk?: string; pocetPredmetov: number; cesta: string };
 
 /** Kto predmet učí, presne ako v informačnom liste (meno s titulmi a úloha). Mená sú len pri vysokých školách. */
 export type VsOsoba = { meno: string; uloha: string };
 /** Vysoká škola (beta): študijný program z informačných listov predmetov, data/vs/<id>.json (prieskum/vs.ts). */
 export type VsPredmet = { kod: string; nazov: string; skratka: string | null; typ: "povinný" | "povinne voliteľný" | "výberový";
-  ukoncenie: string; kredity: number; rocnik: number; semester: "zimný" | "letný"; /** Týždenne: prednáška, cvičenie, laboratórne cvičenie, seminár, kurz (prednáška s cvičením); null = list ich neuvádza. */
+  ukoncenie: string; /** null = zdroj kredity neuvádza. */ kredity: number | null; /** 0 = plán ročník neurčuje. */ rocnik: number; semester: "zimný" | "letný"; /** Týždenne: prednáška, cvičenie, laboratórne cvičenie, seminár, kurz (prednáška s cvičením); null = list ich neuvádza. */
   hodiny: { P: number; C: number; L: number; S?: number; K?: number } | null;
   /** Informačný list predmetu a deň jeho poslednej zmeny (RRRR-MM-DD). */
   url?: string; zmenene?: string | null;
@@ -67,6 +67,21 @@ export type VsPredmet = { kod: string; nazov: string; skratka: string | null; ty
   stupnica?: { znamka: string; rozsah: string }[];
   ucia?: VsOsoba[] };
 export type VsProgram = { id: string; skola: string; skratkaSkoly: string; fakulta: string; program: string; stupen: string;
-  forma: string; roky: number; zdroj: string; stiahnute: string; /** Akademický rok študijného plánu, keď ho zdroj uvádza. */ akademickyRok?: string;
+  forma: string; roky: number; jazyk?: string; zdroj: string; stiahnute: string; /** Akademický rok študijného plánu, keď ho zdroj uvádza. */ akademickyRok?: string;
   /** Študijný plán, keď je v inom dokumente ako informačné listy (zdroj). */
   plan?: string; poznamka?: string; predmety: VsPredmet[] };
+
+/** Program v štátnom registri: stupeň 1 Bc., 2 Mgr./Ing., 3 PhD., 12 spojený 1. a 2. (magisterské po maturite). */
+export type VsVRegistri = { nazov: string; fakulta: string; stupen: number; formy: string[]; roky: number; jazyk: string };
+/** Vysoká škola zo štátneho registra so všetkými akreditovanými programami (prieskum/vs-registre.ts, data/vs/skoly.json). */
+export type VsSkola = { id: string; stat: "SK" | "CZ"; nazov: string; web?: string; programy: VsVRegistri[] };
+
+/** Zber predmetov jednej školy (data/vs/zber/<id>.json.gz, prieskum/vs-spolocne.ts). Predmet je tam raz, program ho uvádza kódom. */
+export type VsZberPredmet = Pick<VsPredmet, "nazov"> & Partial<Pick<VsPredmet, "skratka" | "ukoncenie" | "kredity" | "hodiny" | "url" | "zmenene" | "podmienky" | "vahy">>;
+/** Riadok plánu: kód, typ (A povinný, B povinne voliteľný, C výberový), ročník (0 = neurčený), semester. */
+export type VsZberRiadok = [kod: string, typ: "A" | "B" | "C", rocnik: number, semester: "Z" | "L"];
+export type VsZberProgram = { id: string; fakulta: string; program: string; /** Ako v registri: 1, 2, 12. */ stupen: number; forma: string; roky: number;
+  akademickyRok: string; jazyk?: string; plan: string; predmety: VsZberRiadok[] };
+export type VsZber = { id: string; skola: string; skratka: string; zdroj: string; stiahnute: string; programy: VsZberProgram[]; predmety: Record<string, VsZberPredmet> };
+/** Riadok stránky školy: program z registra a jeho programy s predmetmi (špecializácie, formy); `programy` prázdne = predmety nemáme. */
+export type VsRiadokSkoly = VsVRegistri & { programy: VsKratko[] };

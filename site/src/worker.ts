@@ -1,10 +1,12 @@
-// Worker pre rozvrh.dvoriste.xyz: API /api/v1/… a MCP /mcp. Všetko ostatné sú statické súbory (site/public).
+// Worker pre rozvrh.dvoriste.xyz: API /api/v1/…, MCP /mcp a stránky programov vysokých škôl /vysoke-skoly/<id>/ (hotové HTML
+// v dieloch, lebo každá zvlášť by prekročila limit počtu súborov). Všetko ostatné sú statické súbory (site/public).
 // Limit: 60 požiadaviek za minútu na IP (IPv6 na celú /64) pre API aj MCP (väzba LIMIT, počíta sa v každom mieste
 // Cloudflare zvlášť). Pred Workerom stojí ešte pravidlo WAF (web/cloudflare.ts), ktoré záplavu zastaví bez behu Workera.
 import { Hono } from "hono";
 import { createMcpHandler, McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
-import { hladaj, hladajProgramy, kluc, najdi, porovnanie, predmetyProgramu, program, rozvrhTriedy, znamkovanie, zvonenie, ID, type Env } from "./logika";
+import { hladaj, hladajProgramy, kluc, najdi, porovnanie, predmetyProgramu, program, rozvrhTriedy, strankaProgramu, znamkovanie, zvonenie, ID, type Env } from "./logika";
+import { HLAVICKY_STRANKY } from "./texty";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -193,6 +195,12 @@ app.all("/mcp", async (c) => {
   h.set("cache-control", "no-store");
   return new Response(r.body, { status: r.status, headers: h });
 });
+
+app.get("/vysoke-skoly/:id/", async (c) => {
+  const html = await strankaProgramu(c.env, c.req.param("id"));
+  return html ? new Response(html, { headers: { ...HLAVICKY_STRANKY, "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=0, must-revalidate" } }) : c.env.ASSETS.fetch(c.req.raw);
+});
+app.get("/vysoke-skoly/:id", (c) => c.redirect(`/vysoke-skoly/${encodeURIComponent(c.req.param("id"))}/`, 307));
 
 app.notFound((c) => c.env.ASSETS.fetch(c.req.raw));
 app.onError((e) => { console.error(e); return chyba(500, "Chyba servera."); });

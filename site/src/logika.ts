@@ -1,6 +1,6 @@
 // Spoločná logika API a MCP: údaje sa čítajú zo statických súborov webu (/data/…) cez väzbu ASSETS.
 import type { Skola, SkolaKratko, Stav, Stupen, VsKratko, VsProgram } from "../../web/typy";
-import { bezDiakritiky, textyHladania, type TextyHladania } from "./texty";
+import { bezDiakritiky, dielVs, riadokVs, textyHladania, type TextyHladania } from "./texty";
 
 export type Env = {
   ASSETS: Fetcher;
@@ -30,7 +30,7 @@ function nacitajHladanie(env: Env, i: Index) {
   return hladanie;
 }
 
-export const ID = /^[a-z0-9-]{1,100}$/i;
+export const ID = /^[a-z0-9-]{1,160}$/i;
 
 // IPv6: jeden pripojený počítač má celú /64, limit sa počíta na ňu (aj pri skrátenom zápise 2001:db8::1).
 export function kluc(ip: string) {
@@ -105,13 +105,25 @@ export const porovnanie = (z: Skola[]) => z.map((s) => ({
 }));
 
 /** Študijné programy vysokých škôl; `q` sú slová zo školy, fakulty, programu alebo stupňa. */
+let programyVs: Promise<string[]> | null = null;
 export async function hladajProgramy(env: Env, q?: string, limit = 50) {
-  const vsetky = (await nacitaj<VsKratko[]>(env, "/data/vs/programy.json")) ?? [];
+  // Riadok je „text na hľadanie<tab>JSON“: rozoberú sa len nájdené programy, celý súbor by stál vyše 10 ms CPU.
+  programyVs ??= env.ASSETS.fetch(new Request(`${ZAKLAD}/data/vs/api-hladanie.txt`)).then(async (r) => {
+    if (!r.ok) throw new Error("index programov chýba");
+    return (await r.text()).split("\n");
+  }).catch((e: unknown) => { programyVs = null; throw e; });
   const slova = q ? bezDiakritiky(q).split(/\s+/).filter(Boolean) : [];
-  const z = vsetky.filter((p) => { const t = bezDiakritiky(`${p.skola} ${p.skratkaSkoly} ${p.fakulta} ${p.program} ${p.stupen}`); return slova.every((w) => t.includes(w)); });
-  return { pocet: z.length, programy: z.slice(0, limit) };
+  const z = (await programyVs).filter((r) => { const k = r.indexOf("\t"); return k > 0 && slova.every((w) => { const i = r.indexOf(w); return i >= 0 && i + w.length <= k; }); });
+  return { pocet: z.length, programy: z.slice(0, limit).map((r) => JSON.parse(r.slice(r.indexOf("\t") + 1)) as VsKratko), poznamka: "Sú tu programy, ktorých predmety poznáme. Všetky akreditované programy všetkých vysokých škôl SR a ČR sú v /data/vs/skoly.json." };
 }
-export const program = (env: Env, id: string) => (ID.test(id) && id !== "programy" ? nacitaj<VsProgram>(env, `/data/vs/${id.toLowerCase()}.json`) : Promise.resolve(null));
+async function zDielu<T>(env: Env, priecinok: "d" | "s", id: string): Promise<T | null> {
+  if (!ID.test(id)) return null;
+  const k = id.toLowerCase(), r = await env.ASSETS.fetch(new Request(`${ZAKLAD}/data/vs/${priecinok}/${dielVs(k)}.ndjson`));
+  const riadok = r.ok ? riadokVs(await r.text(), k) : null;
+  return riadok ? (JSON.parse(riadok) as T) : null;
+}
+export const program = (env: Env, id: string) => zDielu<VsProgram>(env, "d", id);
+export const strankaProgramu = async (env: Env, id: string) => (await zDielu<{ html: string }>(env, "s", id))?.html ?? null;
 /** Predmety programu bez dlhých textov; jeden predmet (kód) celý. */
 export const predmetyProgramu = (p: VsProgram, kod?: string) => {
   const { predmety, ...o } = p;

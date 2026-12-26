@@ -136,8 +136,10 @@ async function povoleneRobots(url: string) {
     return zakazy;
   })());
   const zakazy = await robots.get(u.origin)!;
-  return !zakazy.some((z) => (u.pathname + u.search).startsWith(z.replace(/\*.*$/, "")));
+  return !zakazy.some((z) => zakazRobots(z).test(u.pathname + u.search));
 }
+/** Pravidlo Disallow ako regulárny výraz: „*“ je čokoľvek a „$“ koniec adresy (RFC 9309), inak platí začiatok adresy. */
+export const zakazRobots = (z: string) => new RegExp("^" + z.replace(/\$$/, "").split("*").map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(".*") + (z.endsWith("$") ? "$" : ""));
 
 /** Telo odpovede najviac `max` bajtov, inak null (aj gzip bomba sa zastaví na limite, fetch rozbaľuje priebežne). */
 async function citaj(res: Response, max: number): Promise<Uint8Array | null> {
@@ -191,7 +193,7 @@ export async function stiahni(url: string, init: RequestInit = {}) {
       const typ = res.headers.get("content-type") ?? "";
       const pdf = /pdf/i.test(typ) || /\.pdf($|\?)/i.test(ciel);
       const docx = /wordprocessingml/i.test(typ) || /\.docx($|\?)/i.test(ciel);
-      const data = await citaj(res, pdf || docx ? 20_000_000 : 5_000_000);
+      const data = await citaj(res, /json|xml$/i.test(typ.split(";")[0]!) ? 40_000_000 : pdf || docx ? 20_000_000 : 5_000_000);
       if (!data) return nic("odpoveď je priveľká");
       const text = pdf ? await textPdf(data) : docx ? await textDocx(data) : new TextDecoder().decode(data);
       return { ok: res.ok, status: res.status, url: ciel, text, pdf: pdf || docx, data };

@@ -14,8 +14,8 @@ export const openapi = {
   },
   servers: [{ url: ADRESA }],
   paths: {
-    "/api/v1/programs": { get: { summary: "Študijné programy vysokých škôl (beta)", parameters: [{ name: "q", in: "query", schema: { type: "string", maxLength: 100 }, description: "Slová zo školy, fakulty, programu alebo stupňa" }], responses: { 200: ok("{ pocet, programy[] }"), 400: chyba, 429: limit } } },
-    "/api/v1/programs/{id}": { get: { summary: "Predmety programu z informačných listov: kredity, hodiny, kto učí, priebežné a záverečné hodnotenie, stupnica, odkaz na zdroj", parameters: [{ name: "id", in: "path", required: true, description: "id programu z /api/v1/programs", schema: { type: "string", pattern: "^[a-z0-9-]{1,100}$" } }], responses: { 200: ok("Program a jeho predmety"), 404: chyba, 429: limit } } },
+    "/api/v1/programs": { get: { summary: "Študijné programy vysokých škôl SR a ČR, ktorých predmety poznáme (beta); všetky akreditované programy sú v /data/vs/skoly.json", parameters: [{ name: "q", in: "query", schema: { type: "string", maxLength: 100 }, description: "Slová zo školy, fakulty, programu alebo stupňa" }], responses: { 200: ok("{ pocet, programy[] }"), 400: chyba, 429: limit } } },
+    "/api/v1/programs/{id}": { get: { summary: "Predmety programu z informačných listov: kredity, hodiny, kto učí, priebežné a záverečné hodnotenie, stupnica, odkaz na zdroj", parameters: [{ name: "id", in: "path", required: true, description: "id programu z /api/v1/programs", schema: { type: "string", pattern: "^[a-z0-9-]{1,160}$" } }], responses: { 200: ok("Program a jeho predmety"), 404: chyba, 429: limit } } },
     "/api/v1/schools": { get: {
       summary: "Hľadanie škôl", parameters: [
         { name: "q", in: "query", schema: { type: "string", maxLength: 100 }, description: "Slová z názvu, obce alebo okresu" },

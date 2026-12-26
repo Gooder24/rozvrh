@@ -574,9 +574,9 @@ ${t.dni.map((d) => `<section class="mr-den"><${h}>${esc(d.nazov)}</${h}><ul>${d.
 // Vysoké školy (beta): skúšobný rozvrh zo zvolených predmetov --------------------------------------------------
 // Predmet dá bloky (prednáška, cvičenie, laboratórne cvičenie) s dĺžkou podľa informačného listu. Čas bloku volí
 // človek (alebo „Rozložiť za mňa“); výber sa pamätá v tomto prehliadači pre každý program zvlášť.
-const planovac = document.querySelector<HTMLElement>("#planovac");
-if (planovac?.dataset.src) {
-  const zdroj = planovac.dataset.src;
+const planovac = document.querySelector<HTMLElement>("#planovac"), predmetyVs = document.querySelector<HTMLElement>("#vs-predmety");
+if (predmetyVs?.dataset.src) {
+  const zdroj = predmetyVs.dataset.src;
   const DNI = ["Pondelok", "Utorok", "Streda", "Štvrtok", "Piatok"];
   const OD = 7, DO = 20; // hodiny v mriežke 7:00–20:00
   const DRUHY = [["P", "prednáška"], ["C", "cvičenie"], ["L", "laboratórne cvičenie"], ["S", "seminár"], ["K", "kurz"]] as const;
@@ -584,20 +584,25 @@ if (planovac?.dataset.src) {
   const tyzdenne1 = (x: VsPredmet, k: Druh) => x.hodiny?.[k] ?? 0;
   type BlokVs = { id: string; predmet: VsPredmet; druh: Druh; dlzka: number };
   type Stav = { sem: string; vybrane: string[]; casy: Record<string, { den: number; od: number }> };
-  const pamat = `vs:${zdroj}`;
+  // Kľúč ostal z prvej verzie (adresa starého súboru), aby výber ľudí po zmene nezmizol.
+  const pamat = `vs:/data/vs/${zdroj.split("/").pop()}.json`;
   const kredity = (n: number) => sklonuj(n, "kredit", "kredity", "kreditov");
   const hodiny = (n: number) => sklonuj(n, "hodina", "hodiny", "hodín");
 
-  const zobraz = (p: VsProgram) => {
-    const semestre = [...new Set(p.predmety.map((x) => `${x.rocnik}|${x.semester}`))]
+  const zobraz = (p: VsProgram, planovac: HTMLElement) => {
+    // Predmety bez určeného ročníka sa dajú zvoliť v každom ročníku; vlastný semester majú, len keď plán ročníky neurčuje vôbec.
+    const maRocniky = p.predmety.some((x) => x.rocnik);
+    const semestre = [...new Set(p.predmety.filter((x) => x.rocnik || !maRocniky).map((x) => `${x.rocnik}|${x.semester}`))]
       .sort((a, b) => Number(a[0]) - Number(b[0]) || Number(a.endsWith("letný")) - Number(b.endsWith("letný")));
     let stav: Stav = { sem: semestre[0]!, vybrane: [], casy: {} };
     try { stav = { ...stav, ...(JSON.parse(localStorage.getItem(pamat) ?? "{}") as Partial<Stav>) }; } catch { /* nový výber */ }
     if (!semestre.includes(stav.sem)) stav.sem = semestre[0]!;
     const uloz = () => { try { localStorage.setItem(pamat, JSON.stringify(stav)); } catch { /* súkromné okno */ } };
 
-    const vSemestri = () => p.predmety.filter((x) => `${x.rocnik}|${x.semester}` === stav.sem);
-    const zvolene = () => vSemestri().filter((x) => x.typ === "povinný" || stav.vybrane.includes(x.kod));
+    const vSemestri = () => p.predmety.filter((x) => `${x.rocnik}|${x.semester}` === stav.sem || (maRocniky && !x.rocnik && stav.sem.endsWith(x.semester)));
+    /** Povinný a so známym ročníkom je v semestri vždy; povinný bez ročníka si človek zaradí sám. */
+    const pevny = (x: VsPredmet) => x.typ === "povinný" && x.rocnik > 0;
+    const zvolene = () => vSemestri().filter((x) => pevny(x) || stav.vybrane.includes(x.kod));
     const bloky = (): BlokVs[] => zvolene().flatMap((x) => DRUHY.filter(([k]) => tyzdenne1(x, k) > 0)
       .map(([k]) => ({ id: `${x.kod}:${k}`, predmet: x, druh: k, dlzka: Math.max(1, Math.round(tyzdenne1(x, k))) })));
     const kolizie = (b: BlokVs[]) => {
@@ -633,10 +638,10 @@ if (planovac?.dataset.src) {
 
     const vykresli = () => {
       const v = vSemestri(), z = zvolene(), b = bloky(), zle = kolizie(b);
-      const sucet = z.reduce((s, x) => s + x.kredity, 0);
+      const sucet = Math.round(z.reduce((s, x) => s + (x.kredity ?? 0), 0) * 10) / 10;
       const tyzdenne = b.reduce((s, x) => s + x.dlzka, 0);
       const bezCasu = b.filter((x) => !stav.casy[x.id]).length;
-      const nazovSem = (k: string) => { const [r, s] = k.split("|"); return `${r}. ročník, ${s}`; };
+      const nazovSem = (k: string) => { const [r, s] = k.split("|"); return r === "0" ? `${s} semester` : `${r}. ročník, ${s}`; };
       const meno = (x: VsPredmet) => x.skratka ?? x.nazov;
       const druh = (k: Druh) => DRUHY.find(([d]) => d === k)![1];
       const casText = (h: number) => `${h}:00`;
@@ -649,7 +654,7 @@ if (planovac?.dataset.src) {
 <div class="pl-meter" aria-hidden="true"><i style="--p:${Math.min(sucet / 30, 1.2)}"></i></div>
 ${([["povinný", "Povinné"], ["povinne voliteľný", "Povinne voliteľné"], ["výberový", "Výberové"]] as const).map(([typ, nadpis]) => {
         const z2 = v.filter((x) => x.typ === typ);
-        return z2.length ? `<h3>${nadpis}</h3><ul class="pl-zoznam">${z2.map((x) => `<li><label><input type="checkbox" data-kod="${esc(x.kod)}"${typ === "povinný" || stav.vybrane.includes(x.kod) ? " checked" : ""}${typ === "povinný" ? " disabled" : ""}> <span>${esc(x.nazov)}<small>${x.kredity} kr · ${DRUHY.filter(([k]) => tyzdenne1(x, k) > 0).map(([k]) => `${k}${tyzdenne1(x, k)}`).join(" ") || (x.hodiny ? "bez výučby" : "rozsah neuvedený")}${x.ukoncenie ? ` · ${esc(x.ukoncenie.toLowerCase())}` : ""}</small></span></label></li>`).join("")}</ul>` : "";
+        return z2.length ? `<h3>${nadpis}</h3><ul class="pl-zoznam">${z2.map((x) => `<li><label><input type="checkbox" data-kod="${esc(x.kod)}"${pevny(x) || stav.vybrane.includes(x.kod) ? " checked" : ""}${pevny(x) ? " disabled" : ""}> <span>${esc(x.nazov)}<small>${x.kredity === null ? "" : `${x.kredity} kr · `}${DRUHY.filter(([k]) => tyzdenne1(x, k) > 0).map(([k]) => `${k}${tyzdenne1(x, k)}`).join(" ") || (x.hodiny ? "bez výučby" : "rozsah neuvedený")}${x.ukoncenie ? ` · ${esc(x.ukoncenie.toLowerCase())}` : ""}</small></span></label></li>`).join("")}</ul>` : "";
       }).join("")}
 </div>
 <div class="pl-casy"><h3>Časy blokov</h3>
@@ -701,8 +706,70 @@ ${DNI.map((n, d) => {
     vykresli();
   };
 
-  fetch(zdroj).then(async (o) => {
+  /** Text z informačného listu: odseky a odrážky tak, ako ich fakulta napísala. */
+  const odseky = (t: string) => {
+    let zoznam: string[] = [], out = "";
+    const zavri = () => { if (zoznam.length) out += `<ul>${zoznam.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`; zoznam = []; };
+    for (const r of t.split("\n").map((x) => x.trim()).filter(Boolean)) {
+      const o = r.match(/^[-•–▪*]\s*(.+)$/);
+      if (o) zoznam.push(o[1]!); else { zavri(); out += `<p>${esc(r)}</p>`; }
+    }
+    zavri();
+    return out;
+  };
+  const cast = (nadpis: string, telo: string) => `<section><h4>${nadpis}</h4>${telo}</section>`;
+  const podrobnosti = (x: VsPredmet) => [
+    x.ucia?.length ? cast("Kto predmet učí", `<dl class="udaje" data-nosnippet>${[...new Set(x.ucia.map((o) => o.uloha))].map((u) => `<dt>${esc(u[0]!.toUpperCase() + u.slice(1))}</dt><dd>${x.ucia!.filter((o) => o.uloha === u).map((o) => esc(o.meno)).join("<br>")}</dd>`).join("")}</dl>`) : "",
+    x.podmienky ? cast("Podmienky", odseky(x.podmienky)) : "", x.priebezne ? cast("Počas semestra", odseky(x.priebezne)) : "", x.zaverecne ? cast("Na konci", odseky(x.zaverecne)) : "",
+    x.vahy?.length ? cast("Z čoho je známka", `<ul class="vahy">${x.vahy.map((v) => `<li><span>${esc(v.co)}</span><b>${String(v.percent).replace(".", ",")} %</b><i aria-hidden="true" style="--p:${Math.min(v.percent, 100) / 100}"></i></li>`).join("")}</ul>`) : "",
+    x.stupnica?.length ? cast("Stupnica", `<dl class="stup">${x.stupnica.map((r) => `<div><dt>${esc(r.znamka)}</dt><dd>${esc(r.rozsah)}</dd></div>`).join("")}</dl>`) : "",
+  ].join("");
+  const program = fetch(zdroj).then(async (o) => {
     if (!o.ok) throw new Error(String(o.status));
-    zobraz((await o.json()) as VsProgram);
-  }).catch(() => planovac.insertAdjacentHTML("beforeend", `<p class="stav-nacitania">Predmety sa nepodarilo načítať. Sú v tabuľkách nižšie.</p>`));
+    return (await o.json()) as VsProgram;
+  });
+  program.then((p) => {
+    if (planovac) zobraz(p, planovac);
+    // Podrobnosti predmetu idú do stránky hneď, aby ich našlo aj hľadanie v prehliadači; rozkliknutie ich už len ukáže.
+    const podla = new Map(p.predmety.map((x) => [x.kod, x]));
+    for (const d of predmetyVs.querySelectorAll<HTMLDetailsElement>("details[data-kod]")) {
+      const x = podla.get(d.dataset.kod!), kam = d.querySelector(".il");
+      if (x && kam) kam.insertAdjacentHTML("afterbegin", podrobnosti(x) || `<p>Kto predmet učí a ako prebieha, zdroj neuvádza${x.url ? ", pozrite stránku predmetu" : ""}.</p>`);
+    }
+  }).catch(() => (planovac ?? predmetyVs.querySelector("p"))?.insertAdjacentHTML(planovac ? "beforeend" : "afterend", `<p class="stav-nacitania">Podrobnosti predmetov sa nepodarilo načítať. Zoznam predmetov je nižšie.</p>`));
+}
+
+// Vysoké školy (beta): hľadanie programu alebo školy --------------------------------------------------------------
+const vsFormular = document.querySelector<HTMLFormElement>("#vs-hladanie"), vsPole = document.querySelector<HTMLInputElement>("#vs-q"), vsKam = document.querySelector<HTMLElement>("#vs-vysledky"), vsStav = document.querySelector<HTMLElement>("#vs-stav");
+if (vsFormular && vsPole && vsKam && vsStav) {
+  type Data = { skoly: [nazov: string, stat: string, id: string, slova: string][]; fakulty: string[]; programy: [skola: number, nazov: string, stupen: number, id: string | 0, fakulta: number][] };
+  type Zaznam = { text: string; nazov: string; kde: string; cesta: string; stav: string; vaha: number };
+  const STUPEN: Record<number, string> = { 1: "Bc.", 2: "Mgr./Ing.", 12: "Mgr. po maturite", 3: "PhD." }, NAJVIAC = 40;
+  let zaznamy: Promise<Zaznam[]> | null = null;
+  const nacitaj = () => (zaznamy ??= fetch(vsFormular.dataset.src!).then(async (o) => {
+    if (!o.ok) throw new Error(String(o.status));
+    const d = (await o.json()) as Data, skoly = d.skoly.map(([n, stat, , slova]) => bezDiakritiky(`${n} ${slova} ${stat === "SK" ? "slovensko" : "cesko"}`));
+    // Fakulta sa nájde aj podľa začiatočných písmen: „Fakulta informatiky a informačných technológií“ je FIIT.
+    const fakulty = d.fakulty.map((f) => `${bezDiakritiky(f)} ${bezDiakritiky(f.split(/[\s,-]+/).filter((w) => w.length > 2 || /^\d/.test(w)).map((w) => w[0]).join(""))}`);
+    return [
+      ...d.skoly.map(([nazov, stat, id], i): Zaznam => ({ text: skoly[i]!, nazov, kde: stat === "SK" ? "Slovensko" : "Česko", cesta: `/vysoke-skoly/skola/${id}/`, stav: "škola", vaha: 0 })),
+      ...d.programy.map(([s, n, st, id, f]): Zaznam => ({ text: `${bezDiakritiky(`${n} ${STUPEN[st] ?? ""}`)} ${skoly[s]} ${fakulty[f]}`, nazov: n[0]!.toUpperCase() + n.slice(1), kde: [STUPEN[st], d.skoly[s]![0], d.fakulty[f] === d.skoly[s]![0] ? "" : d.fakulty[f]].filter(Boolean).join(", "), cesta: id ? `/vysoke-skoly/${id}/` : `/vysoke-skoly/skola/${d.skoly[s]![2]}/`, stav: id ? "predmety" : "len názov", vaha: id ? 1 : 2 })),
+    ];
+  }).catch((e: unknown) => { zaznamy = null; throw e; }));
+  const hladaj = async () => {
+    const q = vsPole.value, slova = bezDiakritiky(q).split(/[\s,]+/).filter(Boolean);
+    if (slova.join("").length < 2) { vsKam.innerHTML = ""; vsStav.textContent = ""; return; }
+    let z: Zaznam[];
+    try { z = await nacitaj(); } catch { vsStav.textContent = "Hľadanie sa nepodarilo načítať, skúste to znova."; return; }
+    if (vsPole.value !== q) return; // medzitým sa písalo ďalej
+    // Prvé sú školy, potom programy, ktorých meno začína hľadaným slovom, a z nich najprv tie s predmetmi.
+    const prve = (x: Zaznam) => (x.vaha && slova.some((w) => bezDiakritiky(x.nazov).startsWith(w)) ? 0 : 1);
+    const zhoda = z.filter((x) => slova.every((w) => x.text.includes(w))).sort((a, b) => Number(a.vaha > 0) - Number(b.vaha > 0) || prve(a) - prve(b) || a.vaha - b.vaha || a.nazov.length - b.nazov.length);
+    vsStav.textContent = zhoda.length ? `${sklonuj(zhoda.length, "výsledok", "výsledky", "výsledkov")}${zhoda.length > NAJVIAC ? `, zobrazených prvých ${NAJVIAC}. Pridajte školu alebo mesto.` : ""}` : "Nič sa nenašlo. Skúste kratšie slovo alebo názov školy.";
+    vsKam.innerHTML = zhoda.length ? `<ul class="najdene">${zhoda.slice(0, NAJVIAC).map((x) => `<li><a href="${esc(x.cesta)}"><b>${zvyrazni(x.nazov, slova)}</b><small>${x.stav}</small><span class="kde">${zvyrazni(x.kde, slova)}</span></a></li>`).join("")}</ul>` : "";
+  };
+  vsPole.addEventListener("focus", () => void nacitaj().catch(() => {}), { once: true });
+  vsPole.addEventListener("input", () => void hladaj());
+  vsFormular.addEventListener("submit", (e) => { e.preventDefault(); void hladaj(); });
+  if (vsPole.value) void hladaj();
 }

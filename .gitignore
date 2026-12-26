@@ -13,6 +13,7 @@ site/zmeny.novy.json
 *.predosly
 data/obnova/
 data/.zber.lock
+data/.vs-*.lock
 data/prieskum/
 data/zs/prieskum/
 data/vs/zdroj/
