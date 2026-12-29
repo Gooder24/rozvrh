@@ -1,12 +1,12 @@
 # Prieskum rozvrhov stredných a základných škôl SR
 
-Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 23. 12. 2026 8:04:34. Zozbierané SŠ 727 z 727, ZŠ 2013 z 2013.
+Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 29. 12. 2026 16:52:04. Zozbierané SŠ 727 z 727, ZŠ 2013 z 2013.
 
 **Pokrytie** je podiel škôl, pri ktorých poznáme aspoň skutočné zvonenie (z verejného rozvrhu tried alebo samotné). Verejný rozvrh, ktorý má v EduPage len predvolené zvonenie (8:00, 9:00, 10:00…), sa do pokrytia neráta. „Nenájdené“ znamená, že zberač nenašiel verejný rozvrh ani zvonenie, nie že ich škola nikde nezverejňuje.
 
 - **Stredné školy:** 727 škôl, verejný rozvrh 322 (44 %), len zvonenie 215, nenájdené 190. **Pokrytie 74 %** (535 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 2).
-- **Základné školy:** 2013 škôl, verejný rozvrh 1134 (56 %), len zvonenie 479, nenájdené 400. **Pokrytie 78 %** (1563 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 50).
-- **Spolu:** 2740 škôl, verejný rozvrh 1456 (53 %), len zvonenie 694, nenájdené 590. **Pokrytie 77 %** (2098 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 52).
+- **Základné školy:** 2013 škôl, verejný rozvrh 1135 (56 %), len zvonenie 478, nenájdené 400. **Pokrytie 78 %** (1563 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 50).
+- **Spolu:** 2740 škôl, verejný rozvrh 1457 (53 %), len zvonenie 693, nenájdené 590. **Pokrytie 77 %** (2098 škôl; nerátajú sa verejné rozvrhy len s predvoleným zvonením EduPage: 52).
 
 ## Po krajoch (pokrytie)
 | Kraj | SŠ | ZŠ | Spolu | Verejný rozvrh spolu |
@@ -23,7 +23,7 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 ## Podľa typu
 | Skupina | Škôl | Verejný rozvrh | Len zvonenie | Nenájdené | Pokrytie |
 |---|---|---|---|---|---|
-| ZŠ základná | 2013 | 1134 (56 %) | 479 | 400 | 78 % |
+| ZŠ základná | 2013 | 1135 (56 %) | 478 | 400 | 78 % |
 | SŠ odborná | 377 | 195 (52 %) | 103 | 79 | 79 % |
 | SŠ gymnázium / športová | 222 | 84 (38 %) | 70 | 68 | 69 % |
 | SŠ špeciálna | 112 | 39 (35 %) | 36 | 37 | 65 % |
@@ -32,7 +32,7 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 ## Podľa zriaďovateľa
 | Skupina | Škôl | Verejný rozvrh | Len zvonenie | Nenájdené | Pokrytie |
 |---|---|---|---|---|---|
-| ZŠ obecná | 1776 | 1021 (57 %) | 439 | 316 | 80 % |
+| ZŠ obecná | 1776 | 1022 (58 %) | 438 | 316 | 80 % |
 | SŠ krajská | 389 | 194 (50 %) | 118 | 77 | 80 % |
 | SŠ súkromná | 134 | 49 (37 %) | 29 | 56 | 57 % |
 | SŠ štátna | 119 | 42 (35 %) | 42 | 35 | 70 % |
@@ -48,17 +48,17 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 | Mesiac | SŠ | ZŠ |
 |---|---|---|
 | 2026-08 | 1 | 1 |
-| 2026-09 | 128 | 739 |
+| 2026-09 | 128 | 740 |
 | 2026-10 | 44 | 109 |
-| 2026-11 | 86 | 180 |
-| 2026-12 | 60 | 105 |
-| 2027-01 | 3 | 0 |
+| 2026-11 | 84 | 179 |
+| 2026-12 | 61 | 106 |
+| 2027-01 | 4 | 0 |
 
 ## Odkiaľ je zvonenie
-- EduPage API (rozvrh): 1456
+- EduPage API (rozvrh): 1457
 - nenájdené: 590
-- EduPage widget na titulke: 494
-- text stránky na EduPage (súbor): 107
+- EduPage widget na titulke: 492
+- text stránky na EduPage (súbor): 108
 - text stránky na EduPage: 53
 - web školy: 12
 - text podstránky webu školy (súbor): 11
@@ -68,8 +68,8 @@ Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z;
 - widget na webe školy: 1
 
 ## Stav rozvrhu v EduPage
-- verejny: 1456
-- len_prihlasenie: 1000
+- verejny: 1457
+- len_prihlasenie: 999
 - bez_rozvrhu: 152
 - bez_edupage: 123
 - prazdny_rozvrh: 9

@@ -1,5 +1,5 @@
 {
- "vytvorene": "2026-12-23T07:04:34.156Z",
+ "vytvorene": "2026-12-29T15:52:04.398Z",
  "zozbierane": {
   "SŠ": "727 z 727",
   "ZŠ": "2013 z 2013"
@@ -15,16 +15,16 @@
   },
   "ZŠ": {
    "spolu": 2013,
-   "verejný rozvrh": 1134,
-   "len zvonenie": 479,
+   "verejný rozvrh": 1135,
+   "len zvonenie": 478,
    "nenájdené": 400,
    "predvolene": 50,
    "pokrytie": 1563
   },
   "spolu": {
    "spolu": 2740,
-   "verejný rozvrh": 1456,
-   "len zvonenie": 694,
+   "verejný rozvrh": 1457,
+   "len zvonenie": 693,
    "nenájdené": 590,
    "predvolene": 52,
    "pokrytie": 2098
@@ -70,16 +70,16 @@
    },
    "ZŠ": {
     "spolu": 183,
-    "verejný rozvrh": 128,
-    "len zvonenie": 32,
+    "verejný rozvrh": 129,
+    "len zvonenie": 31,
     "nenájdené": 23,
     "predvolene": 0,
     "pokrytie": 160
    },
    "spolu": {
     "spolu": 245,
-    "verejný rozvrh": 161,
-    "len zvonenie": 49,
+    "verejný rozvrh": 162,
+    "len zvonenie": 48,
     "nenájdené": 35,
     "predvolene": 0,
     "pokrytie": 210
@@ -251,8 +251,8 @@
  "poTypoch": {
   "ZŠ základná": {
    "spolu": 2013,
-   "verejný rozvrh": 1134,
-   "len zvonenie": 479,
+   "verejný rozvrh": 1135,
+   "len zvonenie": 478,
    "nenájdené": 400,
    "predvolene": 50,
    "pokrytie": 1563
@@ -293,8 +293,8 @@
  "zriadovatel": {
   "ZŠ obecná": {
    "spolu": 1776,
-   "verejný rozvrh": 1021,
-   "len zvonenie": 439,
+   "verejný rozvrh": 1022,
+   "len zvonenie": 438,
    "nenájdené": 316,
    "predvolene": 47,
    "pokrytie": 1413
@@ -382,12 +382,12 @@
  },
  "zdrojeZvonenia": {
   "EduPage API (rozvrh)": {
-   "spolu": 1456,
-   "verejný rozvrh": 1456,
+   "spolu": 1457,
+   "verejný rozvrh": 1457,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1404
+   "pokrytie": 1405
   },
   "nenájdené": {
    "spolu": 590,
@@ -398,20 +398,20 @@
    "pokrytie": 0
   },
   "EduPage widget na titulke": {
-   "spolu": 494,
+   "spolu": 492,
    "verejný rozvrh": 0,
-   "len zvonenie": 494,
+   "len zvonenie": 492,
    "nenájdené": 0,
    "predvolene": 0,
-   "pokrytie": 494
+   "pokrytie": 492
   },
   "text stránky na EduPage (súbor)": {
-   "spolu": 107,
+   "spolu": 108,
    "verejný rozvrh": 0,
-   "len zvonenie": 107,
+   "len zvonenie": 108,
    "nenájdené": 0,
    "predvolene": 0,
-   "pokrytie": 107
+   "pokrytie": 108
   },
   "text stránky na EduPage": {
    "spolu": 53,
@@ -472,20 +472,20 @@
  },
  "stavy": {
   "verejny": {
-   "spolu": 1456,
-   "verejný rozvrh": 1456,
+   "spolu": 1457,
+   "verejný rozvrh": 1457,
    "len zvonenie": 0,
    "nenájdené": 0,
    "predvolene": 52,
-   "pokrytie": 1404
+   "pokrytie": 1405
   },
   "len_prihlasenie": {
-   "spolu": 1000,
+   "spolu": 999,
    "verejný rozvrh": 0,
-   "len zvonenie": 619,
+   "len zvonenie": 618,
    "nenájdené": 381,
    "predvolene": 0,
-   "pokrytie": 619
+   "pokrytie": 618
   },
   "bez_rozvrhu": {
    "spolu": 152,
