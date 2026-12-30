@@ -1,6 +1,6 @@
 # Prieskum rozvrhov stredných a základných škôl SR
 
-Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 29. 12. 2026 16:52:04. Zozbierané SŠ 727 z 727, ZŠ 2013 z 2013.
+Zdroj zoznamov: register CVTI SR (stredné školy GYM_Z, KON_Z, SOS_Z, SPECSS_Z; základné školy zoznam_zakladne-skoly). Súhrn 30. 12. 2026 17:33:20. Zozbierané SŠ 727 z 727, ZŠ 2013 z 2013.
 
 **Pokrytie** je podiel škôl, pri ktorých poznáme aspoň skutočné zvonenie (z verejného rozvrhu tried alebo samotné). Verejný rozvrh, ktorý má v EduPage len predvolené zvonenie (8:00, 9:00, 10:00…), sa do pokrytia neráta. „Nenájdené“ znamená, že zberač nenašiel verejný rozvrh ani zvonenie, nie že ich škola nikde nezverejňuje.
 
